@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFDI Brug for hjælp</title>
+
+    <!-- Google Fonts: Chakra Petch og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/behandling.css">
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/behandling.js" defer></script>
+</head>
+
+
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="top">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="header-logo">
+                TFDI
+            </a>
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="behandling.html" aria-current="page">Brug for hjælp</a>
+                <a href="faggrupper.html">Faggrupper</a>
+                <a href="historier.html">Historier</a>
+                <a href="om-tfdi.html">Om os</a>
+            </nav>
+
+            <!-- Knapper og ikoner -->
+            <div class="header-actions">
+                <a href="akut_hjaelp.html" class="button button-orange">Akut hjælp</a>
+                <a href="stoet.html" class="button button-lyseblaa">Støt</a>
+
+                <button class="search-button" aria-label="Søg">
+
+                    <!-- Søgeikon indsættes senere -->
+                </button>
+
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="behandling.html" aria-current="page">Brug for hjælp</a>
+            <a href="faggrupper.html">Faggrupper</a>
+            <a href="historier.html">Historier</a>
+            <a href="om-tfdi.html">Om os</a>
+        </nav>
+    </header>
+
+
+
+    <main>
+
+
+        <!-- HERO – BRUG FOR HJÆLP -->
+        <section class="bh-hero">
+
+            <div class="bh-indre">
+
+                <p class="bh-haandskrift">Du skal ikke stå alene.</p>
+
+                <h1 class="bh-h1">Brug for<br>hjælp?</h1>
+
+                <p class="bh-hero-lead">
+                    Vi hjælper frontpersonale og deres familier med behandling og støtte. Hurtigt, uden ventetid,
+                    af folk der kender din hverdag, <br>og det er helt gratis for dig.
+                </p>
+
+                <div class="bh-knapper">
+                    <a href="#faa-hjaelp-nu" class="button bh-knap bh-knap-stor button-orange">Få hjælp nu</a>
+                    <a href="#kontakt" class="button bh-knap bh-knap-stor button-lyseblaa">Kontakt os</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: HVILKEN HJÆLP TILBYDER TFDI -->
+        <section class="bh-sektion bh-behandling bh-prikker bh-prikker-lyseblaa">
+
+            <div class="bh-indre">
+
+                <p class="bh-eyebrow">Hvilken hjælp tilbyder TFDI</p>
+
+                <h2 class="bh-h2 tekst-moerkeblaa">Vi finder den hjælp, der passer til dig</h2>
+
+                <p class="bh-lead tekst-moerkeblaa bh-lead-dempet">
+                    Vi sammensætter et forløb ud fra dine behov. Det er ikke et krav, at du har en diagnose.
+                </p>
+
+                <!-- Behandlingskort -->
+                <div class="behandling-grid">
+
+                    <!-- Kropsterapi -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            Kropsterapi
+                        </h3>
+                        <p class="behandling-kort-tekst">Når uroen sidder i kroppen.</p>
+                        <p class="behandling-lang-tekst" id="tekst-kropsterapi" hidden>
+                            Belastninger sætter sig ofte i kroppen som spændinger, uro eller smerter. Kropsterapi
+                            hjælper dig med at mærke kroppens signaler og falde til ro, så nervesystemet kan komme ud
+                            af alarmberedskabet.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-kropsterapi">Læs mere +</button>
+                    </article>
+
+                    <!-- Floating -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            Floating
+                        </h3>
+                        <p class="behandling-kort-tekst">Dyb hvile i varmt vand.</p>
+                        <p class="behandling-lang-tekst" id="tekst-floating" hidden>
+                            Du flyder vægtløst i varmt saltvand eller ligger på en dry float-briks uden lyd og lys.
+                            Den dybe hvile kan sænke stressniveauet, løsne spændte muskler og dæmpe smerter.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-floating">Læs mere +</button>
+                    </article>
+
+                    <!-- Psykoterapi -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            Psykoterapi
+                        </h3>
+                        <p class="behandling-kort-tekst">Samtaler om det, du har oplevet.</p>
+                        <p class="behandling-lang-tekst" id="tekst-psykoterapi" hidden>
+                            Samtaler med en terapeut, der kender til belastningsreaktioner og PTSD. Terapien hjælper
+                            dig med at bearbejde det, du har oplevet, så tankemylder, mareridt og uro fylder mindre i
+                            hverdagen.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-psykoterapi">Læs mere +</button>
+                    </article>
+
+                    <!-- Fysioterapi -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            Fysioterapi
+                        </h3>
+                        <p class="behandling-kort-tekst">Lindring af smerter.</p>
+                        <p class="behandling-lang-tekst" id="tekst-fysioterapi" hidden>
+                            Belastninger kan give smerter, spændinger og træthed i kroppen. En fysioterapeut hjælper
+                            dig med øvelser og bevægelse, som kan lindre smerterne og dæmpe stress og uro.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-fysioterapi">Læs mere +</button>
+                    </article>
+
+                    <!-- Pårørende og familie -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            Pårørende og familie
+                        </h3>
+                        <p class="behandling-kort-tekst">Støtte til partner og børn.</p>
+                        <p class="behandling-lang-tekst" id="tekst-paaroerende" hidden>
+                            Når én i familien er ramt, mærker partner og børn det også. Familieterapi og støtte giver
+                            jer et sted at tale sammen, forstå reaktionerne og finde ro som familie.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-paaroerende">Læs mere +</button>
+                    </article>
+
+                    <!-- SGB -->
+                    <article class="behandling-card">
+                        <h3 class="card-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                            SGB
+                        </h3>
+                        <p class="behandling-kort-tekst">Medicinsk behandling af uro.</p>
+                        <p class="behandling-lang-tekst" id="tekst-sgb" hidden>
+                            En medicinsk behandling, der kan dæmpe kroppens kamp-eller-flugt-reaktion, når
+                            nervesystemet er gået i konstant alarmberedskab. Målet er mere ro, bedre søvn og mindre
+                            uro. Det er den behandling, vi oftest giver.
+                        </p>
+                        <button type="button" class="button bh-knap bh-knap-lille button-lyseblaa laes-mere-knap"
+                            aria-expanded="false" aria-controls="tekst-sgb">Læs mere +</button>
+                    </article>
+
+                </div>
+
+                <!-- Afslutning -->
+                <div class="behandling-afslutning">
+                    <p class="tekst-moerkeblaa">
+                        Du kan selv vælge, hvem du vil gå hos, eller få hjælp til at finde den rette behandler.
+                        <br>Har du brug for noget andet, finder vi en løsning sammen.
+                    </p>
+
+                    <a href="#kontakt" class="button bh-knap bh-knap-stor button-orange">Få hjælp</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: VORES PROCES -->
+        <section class="bh-sektion bh-proces">
+
+            <div class="bh-indre">
+
+                <!-- Gratis-badge -->
+                <div class="gratis-badge" aria-hidden="true">
+                    <span class="gratis-badge-titel">Gratis</span>
+                    <span class="gratis-badge-tekst">for dig og<br>din familie</span>
+                </div>
+
+                <p class="bh-eyebrow">Vores proces</p>
+
+                <h2 class="bh-h2 tekst-hvid">Sådan foregår det</h2>
+
+                <p class="bh-lead tekst-hvid">
+                    Det koster ikke noget at få hjælp hos os. Hverken samtaler eller behandling.
+                </p>
+
+                <!-- Trin -->
+                <ol class="proces-trin">
+
+                    <li class="trin">
+                        <span class="trin-nummer">1</span>
+                        <div class="trin-tekst">
+                            <h3>Du kontakter os</h3>
+                            <p>Udfyld kontaktformularen. Du kan også skrive anonymt.</p>
+                        </div>
+                    </li>
+
+                    <li class="trin">
+                        <span class="trin-nummer">2</span>
+                        <div class="trin-tekst">
+                            <h3>Vi lytter</h3>
+                            <p>En samtale med en, der kender din hverdag.</p>
+                        </div>
+                    </li>
+
+                    <li class="trin">
+                        <span class="trin-nummer">3</span>
+                        <div class="trin-tekst">
+                            <h3>En plan</h3>
+                            <p>Sammen finder vi den rette behandling.</p>
+                        </div>
+                    </li>
+
+                    <li class="trin trin-sidste">
+                        <span class="trin-nummer">4</span>
+                        <div class="trin-tekst">
+                            <h3>Behandling</h3>
+                            <p>Du kommer i gang, og vi følger op.</p>
+                        </div>
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: KONTAKTFORMULAR -->
+        <section class="bh-sektion bh-kontakt bh-prikker bh-prikker-orange" id="kontakt">
+
+            <div class="bh-indre kontakt-container">
+
+                <!-- Tekst og billede -->
+                <div class="kontakt-tekst">
+
+                    <p class="bh-eyebrow">Få hjælp</p>
+
+                    <h2 class="bh-h2 tekst-moerkeblaa">Kontakt os her</h2>
+
+                    <p class="kontakt-intro tekst-moerkeblaa">
+                        Send os en email, så vender vi tilbage til dig hurtigst muligt.
+                        Udfyld formularen eller kontakt os direkte.
+                    </p>
+
+                    <a href="mailto:info@takfordinindsats.dk" class="kontakt-mail tekst-moerkeblaa">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <div class="kontakt-foto">
+                        <img src="../images/billeder/brug-for-hjaelp-baggrund.webp" alt="">
+                    </div>
+
+                    <p class="kontakt-akut tekst-moerkeblaa">
+                        <strong class="tekst-orange">Kan det ikke vente?</strong><br>
+                        Ring 112, lægevagten eller Livslinien på 70 201 201.
+                    </p>
+
+                </div>
+
+                <!-- Formular -->
+                <form class="kontakt-formular">
+
+                    <label class="anonym-valg">
+                        <input type="checkbox" name="anonym" id="anonym">
+                        Jeg vil være anonym
+                    </label>
+
+                    <div class="formular-raekke">
+                        <div class="formular-felt">
+                            <label for="navn">Navn</label>
+                            <input type="text" id="navn" name="navn" placeholder="Dit fulde navn">
+                        </div>
+
+                        <div class="formular-felt">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="din@email.dk">
+                        </div>
+                    </div>
+
+                    <div class="formular-felt">
+                        <label for="emne">Emne</label>
+                        <select id="emne" name="emne">
+                            <option value="soeg-hjaelp">Søg hjælp</option>
+                            <option value="paaroerende">Pårørende</option>
+                            <option value="andet">Andet</option>
+                        </select>
+                    </div>
+
+                    <div class="formular-felt">
+                        <label for="besked">Besked</label>
+                        <textarea id="besked" name="besked" placeholder="Hvordan kan vi hjælpe dig?"></textarea>
+                    </div>
+
+                    <button type="submit" class="button bh-knap bh-knap-stor button-orange">Send besked</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: FÅ HJÆLP NU -->
+        <section class="bh-sektion bh-akut" id="faa-hjaelp-nu">
+
+            <div class="bh-indre">
+
+                <p class="bh-eyebrow">Akut hjælp</p>
+
+                <h2 class="bh-h2 tekst-hvid">Få hjælp nu</h2>
+
+                <p class="bh-lead tekst-hvid akut-lead">
+                    Kan det ikke vente? Vi svarer så hurtigt, vi kan, men vi er ikke en akuttelefon.
+                    Her kan du få hjælp med det samme.
+                </p>
+
+                <div class="akut-grid">
+
+                    <!-- Lægevagten -->
+                    <article class="akut-card">
+                        <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                        <div class="akut-tekst">
+                            <h3>Lægevagten</h3>
+                            <p>
+                                Ved akut psykisk krise, hele døgnet. Ring 1813 i Region Hovedstaden og 1818 i
+                                Region Sjælland. I resten af landet ringer du til lægevagten i din region.
+                            </p>
+                        </div>
+                        <span class="akut-pil" aria-hidden="true">›</span>
+                    </article>
+
+                    <!-- Livslinien -->
+                    <article class="akut-card">
+                        <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                        <div class="akut-tekst">
+                            <h3>Livslinien: 70 201 201</h3>
+                            <p>
+                                Anonym samtale ved krise eller tanker om selvmord.<br>
+                                Åbent alle dage fra kl. 9 til kl. 5 om natten.
+                            </p>
+                        </div>
+                        <span class="akut-pil" aria-hidden="true">›</span>
+                    </article>
+
+                    <!-- 112 -->
+                    <article class="akut-card">
+                        <img src="../images/grafik/ikon-radio-valgt.svg" alt="" class="card-icon">
+                        <div class="akut-tekst">
+                            <h3>112</h3>
+                            <p>Hvis du eller andre er i livstruende fare.</p>
+                        </div>
+                        <span class="akut-pil" aria-hidden="true">›</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <!-- Logo og beskrivelse -->
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    LOGO HER
+                </a>
+
+                <h3>Tak for din indsats</h3>
+                <p>Vi arbejder for dem, der hver dag passer på Danmark.</p>
+
+                <div class="footer-social">
+                    <h4>Følg os</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="LinkedIn">IN</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kontakt -->
+            <div class="footer-contact">
+                <h3>Kontakt</h3>
+                <a href="mailto:info@takfordinindsats.dk">info@takfordinindsats.dk</a>
+                <a href="mailto:behandling@takfordinindsats.dk">behandling@takfordinindsats.dk</a>
+                <p>Gælder for hele Danmark</p>
+            </div>
+
+            <!-- Genveje -->
+            <div class="footer-links">
+                <h3>Genveje</h3>
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="viden.html">Viden</a>
+                <a href="stoet.html">Støt os</a>
+                <a href="oekonomi.html">Økonomi og regnskab</a>
+            </div>
+
+            <!-- Nyhedsbrev -->
+            <div class="footer-newsletter">
+                <h3>Nyhedsbrev</h3>
+                <p>Få nyheder og viden direkte i din indbakke.</p>
+
+                <form class="newsletter-form">
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+                    <button type="submit">Tilmeld</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Bundlinje -->
+        <div class="footer-bottom">
+            <p>CVR-nr: 44823616 · © 2026 Tak for din indsats. Alle rettigheder forbeholdes.</p>
+
+            <div class="footer-bottom-links">
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,963 @@
+/* ================================================
+   TFDI — behandling.css
+   ------------------------------------------------
+   Styling til siden "Brug for hjælp".
+   Målene følger prototypen i Figma:
+   desktop (1440 px) og mobil (390 px).
+
+   Indhold:
+   1. Fælles for siden
+   2. Hero
+   3. Hvilken hjælp tilbyder TFDI (behandlingskort)
+   4. Vores proces (trin)
+   5. Kontaktformular
+   6. Få hjælp nu (akut-kort)
+   7. Tablet
+   8. Mobil
+
+   Farver og fonte kommer fra general.css.
+   Knappernes farver (.button-orange og
+   .button-lyseblaa) kommer fra layout.css.
+   ================================================ */
+
+/* ------------------------------------------------
+   1. FÆLLES FOR SIDEN
+   ------------------------------------------------ */
+
+/* Indholdet er 1200 px bredt, som i prototypen */
+.bh-indre {
+  position: relative;
+  width: min(1200px, calc(100% - 80px));
+  margin: 0 auto;
+}
+
+/* Sektionerne har 96 px luft i top og bund */
+.bh-sektion {
+  position: relative;
+  padding: 96px 0;
+  overflow: hidden;
+}
+
+/* Fjerner standard-afstanden fra general.css,
+   så afstandene styres af gap i stedet */
+.bh-hero p,
+.bh-sektion p,
+.bh-sektion h2,
+.bh-sektion h3 {
+  margin: 0;
+}
+
+/* Eyebrow – Chakra Petch SemiBold 18 px */
+.bh-eyebrow {
+  font-family: var(--font-accent);
+  font-size: 18px;
+  font-weight: var(--font-semibold);
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+/* H2 – Inter Bold 48 px */
+.bh-h2 {
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+/* Lead – Inter Regular 20 px */
+.bh-lead {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.bh-lead-dempet {
+  opacity: 0.8;
+}
+
+/* Afstand mellem eyebrow, overskrift og tekst */
+.bh-sektion .bh-eyebrow,
+.bh-sektion .bh-h2 {
+  margin-bottom: 24px;
+}
+
+/* Knapper i to størrelser */
+.bh-knap {
+  font-weight: var(--font-semibold);
+  line-height: 1;
+  border-radius: 999px;
+}
+
+.bh-knap-stor {
+  height: 56px;
+  padding: 0 32px;
+  font-size: 17px;
+}
+
+.bh-knap-lille {
+  height: 40px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+/* Prikmønster øverst og nederst på de lyse sektioner */
+.bh-prikker::before,
+.bh-prikker::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 94px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+
+.bh-prikker::before {
+  top: 0;
+}
+
+.bh-prikker::after {
+  bottom: 0;
+  background-image: url("../images/grafik/prikmoenster-moerkeblaa.svg");
+}
+
+.bh-prikker-lyseblaa::before {
+  background-image: url("../images/grafik/prikmoenster-lyseblaa.svg");
+}
+
+.bh-prikker-orange::before {
+  background-image: url("../images/grafik/prikmoenster-orange.svg");
+}
+
+/* Ikonet foran overskrifterne på kortene */
+.card-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------------
+   2. HERO
+   ------------------------------------------------ */
+
+.bh-hero {
+  padding: 96px 0;
+  background: linear-gradient(180deg, #0d2548 0%, #0f2950 10%, #122f5a 20%, #163666 30%, #1e4377 40%, #29538c 50%, #37669f 60%, #487bb5 70%, #5a8ec7 80%, #6e9fd4 90%, #8cafd6 100%);
+}
+
+.bh-hero .bh-indre {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Håndskrift – Chakra Petch Medium Italic 28 px */
+.bh-haandskrift {
+  font-family: var(--font-accent);
+  font-size: 28px;
+  font-weight: var(--font-medium);
+  font-style: italic;
+  line-height: 1.2;
+  color: var(--fersken);
+}
+
+/* H1 undersider – Helvetica Bold 76 px */
+.bh-h1 {
+  font-size: 76px;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.bh-hero-lead {
+  max-width: 620px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--hvid);
+}
+
+.bh-knapper {
+  display: flex;
+  gap: 16px;
+  padding-top: 12px;
+}
+
+/* ------------------------------------------------
+   3. HVILKEN HJÆLP TILBYDER TFDI
+   ------------------------------------------------ */
+
+.bh-behandling {
+  background-color: var(--creme);
+}
+
+/* Seks kort, tre på hver række */
+.behandling-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start; /* kun det åbne kort bliver højere */
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.behandling-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 32px;
+  background-color: var(--moerkeblaa);
+  border-radius: 16px;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--hvid);
+}
+
+.behandling-kort-tekst,
+.behandling-lang-tekst {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--hvid);
+  opacity: 0.85;
+}
+
+/* Ekstra luft over knappen (4 px + 8 px, som i prototypen) */
+.behandling-card .laes-mere-knap {
+  margin-top: 12px;
+}
+
+/* Åbent kort på desktop: den lange tekst erstatter den korte */
+.behandling-card.aaben .behandling-kort-tekst {
+  display: none;
+}
+
+/* Teksten og knappen under kortene */
+.behandling-afslutning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-top: 40px;
+}
+
+.behandling-afslutning p {
+  max-width: 720px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------
+   4. VORES PROCES
+   ------------------------------------------------ */
+
+.bh-proces {
+  background: linear-gradient(180deg, #0d2548 0%, #0f284e 5%, #112d57 10%, #153462 15%, #193b6d 20%, #21477d 25%, #2c578f 30%, #3767a0 35%, #4679b3 40%, #568ac3 45%, #6699d0 50%, #7ba7d7 55%, #9ab3d4 60%, #bebbc6 65%, #d8bab2 70%, #e9b193 75%, #efa175 80%, #ee935d 85%, #ed8449 90%, #ec783a 95%, #eb7132 100%);
+}
+
+/* Den runde "Gratis"-badge */
+.gratis-badge {
+  position: absolute;
+  top: -34px;
+  right: -27px;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 50%;
+  background-color: var(--lyseblaa);
+  color: var(--moerkeblaa);
+  text-align: center;
+  transform: rotate(8deg);
+}
+
+.gratis-badge-titel {
+  font-size: 26px;
+  font-weight: var(--font-bold);
+  line-height: normal;
+}
+
+.gratis-badge-tekst {
+  font-size: 12px;
+  font-weight: var(--font-semibold);
+  line-height: 1.25;
+}
+
+/* De fire trin på række */
+.proces-trin {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 40px;
+  list-style: none;
+}
+
+/* Linjen der forbinder cirklerne */
+.proces-trin::before {
+  content: "";
+  position: absolute;
+  top: 98.5px;
+  left: calc((100% - 48px) / 8);
+  right: calc((100% - 48px) / 8);
+  height: 3px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.trin {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+/* Titel og tekst ligger direkte i trinnet på desktop */
+.trin-tekst {
+  display: contents;
+}
+
+.trin-nummer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: var(--moerkeblaa);
+  color: var(--hvid);
+  font-size: 48px;
+  font-weight: var(--font-bold);
+  line-height: 1.1;
+}
+
+/* Det sidste trin er orange */
+.trin-sidste .trin-nummer {
+  background-color: var(--orange);
+}
+
+.trin h3 {
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--hvid);
+}
+
+.trin p {
+  width: 220px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--hvid);
+  opacity: 0.8;
+}
+
+/* ------------------------------------------------
+   5. KONTAKTFORMULAR
+   ------------------------------------------------ */
+
+.bh-kontakt {
+  padding-bottom: 120px;
+  background-color: var(--creme);
+}
+
+/* To kolonner med 64 px imellem */
+.kontakt-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+
+.kontakt-tekst {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.bh-kontakt .kontakt-tekst .bh-eyebrow,
+.bh-kontakt .kontakt-tekst .bh-h2 {
+  margin-bottom: 0;
+}
+
+.kontakt-intro {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.kontakt-mail {
+  display: block;
+  min-height: 67px;
+  font-size: 18px;
+  font-weight: var(--font-semibold);
+  line-height: 1.5;
+}
+
+/* Billedet beskæres som i prototypen */
+.kontakt-foto {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 568 / 430;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.kontakt-foto img {
+  position: absolute;
+  top: -23.61%;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 196.71%;
+}
+
+.kontakt-akut {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.kontakt-akut strong {
+  font-weight: var(--font-semibold);
+}
+
+/* Formularen */
+.kontakt-formular {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding-top: 37px;
+}
+
+.anonym-valg {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--moerkeblaa);
+  font-size: 15px;
+  font-weight: var(--font-medium);
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+/* Firkantet afkrydsningsfelt med mørkeblå kant */
+.anonym-valg input {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: 2px solid var(--moerkeblaa);
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.anonym-valg input:checked {
+  background-color: var(--moerkeblaa);
+  box-shadow: inset 0 0 0 3px var(--creme);
+}
+
+/* Navn og e-mail står under hinanden på desktop */
+.formular-raekke {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.formular-felt {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.formular-felt label {
+  color: var(--moerkeblaa);
+  font-size: 14px;
+  font-weight: var(--font-semibold);
+  line-height: 1.5;
+}
+
+.formular-felt input,
+.formular-felt select,
+.formular-felt textarea {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid rgba(14, 35, 64, 0.2);
+  border-radius: 10px;
+  background-color: var(--hvid);
+  color: var(--moerkeblaa);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Rullemenu med pil til højre */
+.formular-felt select {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--moerkeblaa) 50%), linear-gradient(135deg, var(--moerkeblaa) 50%, transparent 50%);
+  background-position:
+    calc(100% - 20px) 50%,
+    calc(100% - 16px) 50%;
+  background-size: 4px 4px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.formular-felt textarea {
+  height: 200px;
+  padding-top: 14px;
+  resize: vertical;
+}
+
+.formular-felt input::placeholder,
+.formular-felt textarea::placeholder {
+  color: var(--moerkeblaa);
+  opacity: 0.55;
+}
+
+/* Tydelig markering når man er i et felt */
+.formular-felt input:focus-visible,
+.formular-felt select:focus-visible,
+.formular-felt textarea:focus-visible,
+.anonym-valg input:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 1px;
+}
+
+/* ------------------------------------------------
+   6. FÅ HJÆLP NU
+   ------------------------------------------------ */
+
+.bh-akut {
+  background: linear-gradient(180deg, #0d2548 0%, #0f2950 10%, #122f5a 20%, #163666 30%, #1e4377 40%, #29538c 50%, #37669f 60%, #487bb5 70%, #5a8ec7 80%, #6e9fd4 90%, #8cafd6 100%);
+}
+
+.akut-lead {
+  max-width: 900px;
+}
+
+/* Tre kort i forskellige bredder, som i prototypen */
+.akut-grid {
+  display: grid;
+  grid-template-columns: 467fr 414fr 270fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+/* Ikon og titel på første linje, teksten under */
+.akut-card {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  align-content: start;
+  column-gap: 10px;
+  row-gap: 8px;
+  min-height: 213px;
+  padding: 32px;
+  background-color: var(--moerkeblaa);
+  border-radius: 16px;
+}
+
+.akut-tekst {
+  display: contents;
+}
+
+.akut-card h3 {
+  align-self: center;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--hvid);
+}
+
+.akut-card p {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--hvid);
+  opacity: 0.85;
+}
+
+/* Pilen vises kun på mobil */
+.akut-pil {
+  display: none;
+}
+
+/* ------------------------------------------------
+   7. TABLET
+   Prototypen har kun desktop og mobil, så her
+   tilpasses desktop-layoutet til mindre skærme.
+   ------------------------------------------------ */
+
+@media (max-width: 1100px) {
+  .behandling-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .akut-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .akut-card {
+    min-height: 0;
+  }
+
+  .gratis-badge {
+    right: 0;
+  }
+
+  .trin p {
+    width: auto;
+  }
+}
+
+/* ------------------------------------------------
+   8. MOBIL (390 px i prototypen)
+   ------------------------------------------------ */
+
+@media (max-width: 767px) {
+  /* Fælles */
+  .bh-indre {
+    width: calc(100% - 32px);
+  }
+
+  .bh-sektion {
+    padding: 32px 0;
+  }
+
+  .bh-eyebrow {
+    font-size: 10px;
+  }
+
+  .bh-h2 {
+    font-size: 18px;
+  }
+
+  .bh-lead {
+    font-size: 12px;
+  }
+
+  .bh-sektion .bh-eyebrow,
+  .bh-sektion .bh-h2 {
+    margin-bottom: 12px;
+  }
+
+  .bh-knap-stor {
+    height: 28px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .bh-knap-lille {
+    height: 22px;
+    padding: 0 10px;
+    font-size: 9px;
+  }
+
+  /* Prikmønstrene er lavere på mobil og fylder hele bredden */
+  .bh-prikker::before,
+  .bh-prikker::after {
+    height: 30px;
+    background-size: cover;
+  }
+
+  .bh-prikker::before {
+    background-position: center top;
+  }
+
+  .bh-prikker::after {
+    background-position: center bottom;
+  }
+
+  /* Hero */
+  .bh-hero {
+    padding: 32px 0 40px;
+  }
+
+  .bh-hero .bh-indre {
+    gap: 14px;
+  }
+
+  .bh-haandskrift {
+    font-size: 14px;
+  }
+
+  .bh-h1 {
+    font-size: 24px;
+  }
+
+  .bh-hero-lead {
+    font-size: 12px;
+  }
+
+  .bh-knapper {
+    gap: 14px;
+  }
+
+  /* Behandlingskort – to kolonner */
+  .bh-behandling {
+    padding: 44px 0;
+  }
+
+  .behandling-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .behandling-card {
+    gap: 6px;
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .card-heading {
+    gap: 8px;
+    font-size: 12px;
+    font-weight: var(--font-semibold);
+    line-height: 1.35;
+  }
+
+  .behandling-card .card-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .behandling-kort-tekst {
+    font-size: 10px;
+    line-height: 1.35;
+    opacity: 0.75;
+  }
+
+  .behandling-lang-tekst {
+    font-size: 11px;
+    line-height: 1.35;
+    opacity: 0.9;
+  }
+
+  .behandling-card .laes-mere-knap {
+    margin-top: 0;
+  }
+
+  /* Åbent kort på mobil: den korte tekst bliver stående */
+  .behandling-card.aaben .behandling-kort-tekst {
+    display: block;
+  }
+
+  .behandling-afslutning {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 28px;
+  }
+
+  .behandling-afslutning p {
+    font-size: 12px;
+  }
+
+  /* Vores proces – trin som rækker */
+  .gratis-badge {
+    top: -18px;
+    right: -2px;
+    width: 60px;
+    height: 60px;
+    gap: 1px;
+  }
+
+  .gratis-badge-titel {
+    font-size: 12px;
+  }
+
+  .gratis-badge-tekst {
+    font-size: 8px;
+    line-height: 1.15;
+  }
+
+  .proces-trin {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 0;
+  }
+
+  .proces-trin::before {
+    display: none;
+  }
+
+  .trin {
+    flex-direction: row;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: var(--kort-blaa);
+    text-align: left;
+  }
+
+  .trin-tekst {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .trin-nummer,
+  .trin-sidste .trin-nummer {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background-color: var(--lyseblaa);
+    color: var(--moerkeblaa);
+    font-size: 11px;
+    line-height: 1;
+  }
+
+  .trin h3 {
+    font-size: 13px;
+    font-weight: var(--font-semibold);
+    line-height: 1.3;
+  }
+
+  .trin p {
+    width: auto;
+    font-size: 11px;
+    line-height: 1.3;
+    opacity: 0.75;
+  }
+
+  /* Kontaktformular – uden billede på mobil */
+  .bh-kontakt {
+    padding: 40px 0;
+  }
+
+  .kontakt-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .kontakt-tekst {
+    gap: 6px;
+  }
+
+  .kontakt-intro {
+    font-size: 12px;
+  }
+
+  .kontakt-mail {
+    min-height: 0;
+    font-size: 12px;
+  }
+
+  .kontakt-foto,
+  .kontakt-akut {
+    display: none;
+  }
+
+  .kontakt-formular {
+    gap: 10px;
+    padding-top: 0;
+  }
+
+  .anonym-valg {
+    font-size: 11px;
+  }
+
+  .anonym-valg input {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* Navn og e-mail står ved siden af hinanden */
+  .formular-raekke {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .formular-felt {
+    gap: 4px;
+  }
+
+  .formular-felt label {
+    font-size: 10px;
+  }
+
+  .formular-felt input,
+  .formular-felt select,
+  .formular-felt textarea {
+    height: 36px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .formular-felt select {
+    background-position:
+      calc(100% - 16px) 50%,
+      calc(100% - 12px) 50%;
+  }
+
+  .formular-felt textarea {
+    height: 72px;
+    padding-top: 8px;
+  }
+
+  .kontakt-formular .bh-knap {
+    margin-top: 14px;
+  }
+
+  /* Få hjælp nu – kort som rækker med pil */
+  .akut-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .akut-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 0;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: var(--kort-blaa);
+  }
+
+  .akut-tekst {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .akut-card h3 {
+    align-self: auto;
+    font-size: 13px;
+    font-weight: var(--font-semibold);
+    line-height: 1.3;
+  }
+
+  .akut-card p {
+    font-size: 11px;
+    line-height: 1.3;
+    opacity: 0.75;
+  }
+
+  .akut-pil {
+    display: block;
+    color: var(--lyseblaa);
+    font-size: 18px;
+    line-height: 1;
+  }
+}
