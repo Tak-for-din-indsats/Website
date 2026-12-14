@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TFDI Forside</title>
 
+    <!-- Google Fonts: Chakra Petch og Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -26,7 +27,7 @@
 <body>
 
     <!-- HEADER -->
-    <header class="header">
+    <header class="header" id="top">
         <div class="header-container">
 
             <!-- Logo -->
@@ -43,14 +44,15 @@
 
             <!-- Knapper og ikoner -->
             <div class="header-actions">
-                <a href="akut_hjaelp.html" class="button button-orange">Akut hjælp</a>
-                <a href="stoet.html" class="button button-blue">Støt</a>
+                <a href="akut_hjaelp.html" class="button button-primary">Akut hjælp</a>
+                <a href="stoet.html" class="button button-secondary">Støt</a>
 
                 <button class="search-button" aria-label="Søg">
+
                     <!-- Søgeikon indsættes senere -->
                 </button>
 
-                <button class="menu-button" aria-label="Åbn menu">
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -58,6 +60,14 @@
             </div>
 
         </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="behandling.html">Brug for hjælp</a>
+            <a href="faggrupper.html">Faggrupper</a>
+            <a href="historier.html">Historier</a>
+            <a href="om-tfdi.html">Om os</a>
+        </nav>
     </header>
 
 
@@ -67,9 +77,76 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <!-- Footer-indhold kommer her -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <!-- Logo og beskrivelse -->
+            <div class="footer-brand">
+                <!-- <a href="index.html" class="footer-logo">
+                    <img src="../images/tfdi-logo-hvid.svg" alt="TFDI – Tak for din indsats">
+                </a> -->
+                <a href="index.html" class="footer-logo">
+                    LOGO HER
+                </a>
+
+                <h3>Tak for din indsats</h3>
+                <p>Vi arbejder for dem, der hver dag passer på Danmark.</p>
+
+                <div class="footer-social">
+                    <h4>Følg os</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="LinkedIn">IN</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kontakt -->
+            <div class="footer-contact">
+                <h3>Kontakt</h3>
+                <a href="mailto:info@takfordinindsats.dk">info@takfordinindsats.dk</a>
+                <a href="mailto:behandling@takfordinindsats.dk">behandling@takfordinindsats.dk</a>
+                <p>Gælder for hele Danmark</p>
+            </div>
+
+            <!-- Genveje -->
+            <div class="footer-links">
+                <h3>Genveje</h3>
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="viden.html">Viden</a>
+                <a href="stoet.html">Støt os</a>
+                <a href="oekonomi.html">Økonomi og regnskab</a>
+            </div>
+
+            <!-- Nyhedsbrev -->
+            <div class="footer-newsletter">
+                <h3>Nyhedsbrev</h3>
+                <p>Få nyheder og viden direkte i din indbakke.</p>
+
+                <form class="newsletter-form">
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+                    <button type="submit">Tilmeld</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Bundlinje -->
+        <div class="footer-bottom">
+            <p>CVR-nr: 44823616 · © 2026 Tak for din indsats. Alle rettigheder forbeholdes.</p>
+
+            <div class="footer-bottom-links">
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+            </div>
+        </div>
     </footer>
+
 
 
 

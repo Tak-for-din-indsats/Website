@@ -1,0 +1,6 @@
+/* HERO PÅ MOBIL 
+bestemmer, hvordan baggrundsbilledet på forsiden placeres, når skærmen bliver mindre.*/
+
+.hero-home {
+  background-position: 65% center;
+}
