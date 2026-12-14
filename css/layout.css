@@ -8,9 +8,10 @@
    2. Header & navigation
    3. Hero-layout
    4. Main & sektioner
-   5. Knapper (CTA)
-   6. Footer
-   7. Responsivt layout
+   5. Mønster på sektioner
+   6. Knapper (CTA)
+   7. Footer
+   8. Responsivt layout
 
    Kun fælles elementer, der genbruges på flere
    sider, placeres her.
@@ -202,7 +203,59 @@ main {
 }
 
 /* ------------------------------------------------
-   5. KNAPPER (CTA)
+   5. MØNSTER PÅ SEKTIONER
+   Bruger TFDI's egne SVG-mønstre.
+   ------------------------------------------------ */
+
+.pattern-section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Fælles styling til mønstrene */
+.pattern-section::before,
+.pattern-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 45px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Mønster øverst */
+.pattern-section::before {
+  top: 0;
+}
+
+/* Mønster nederst */
+.pattern-section::after {
+  bottom: 0;
+  background-image: url("../images/pattern_bottom_moerkeblaa.svg");
+}
+
+/* Variant 1: Orange top */
+.pattern-orange::before {
+  background-image: url("../images/pattern_top_orange.svg");
+}
+
+/* Variant 2: Mellemblå top */
+.pattern-blue::before {
+  background-image: url("../images/pattern_top_mellemblaa.svg");
+}
+
+/* Indhold placeres over mønsteret */
+.pattern-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ------------------------------------------------
+   6. KNAPPER (CTA)
    Fælles knapsystem på tværs af hjemmesiden.
    ------------------------------------------------ */
 
@@ -302,7 +355,7 @@ main {
 }
 
 /* ================================================
-   6. FOOTER
+   7. FOOTER
    ================================================ */
 
 .footer {
@@ -513,7 +566,7 @@ main {
 }
 
 /* ------------------------------------------------
-   7. RESPONSIVT LAYOUT
+   8. RESPONSIVT LAYOUT
    Header på mobil
    ------------------------------------------------ */
 
