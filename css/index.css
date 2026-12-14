@@ -1,38 +1,30 @@
-/* HERO PÅ MOBIL 
-bestemmer, hvordan baggrundsbilledet på forsiden placeres, når skærmen bliver mindre.*/
+/* =================================================
+   FORSIDEN – MOBIL
+   Mobile First: Alle grundregler er til mobil.
+   Desktop tilføjes senere i en media query.
+   ================================================= */
 
-.hero-home {
-  background-position: 65% center;
-}
+/* -------------------------------------------------
+   1. HERO – FORSIDE
+   ------------------------------------------------- */
 
-/* FORSIDE HERO */
-/* .hero-home {
-  background-image: url("../images/billeder/forside-hero.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-} */
-
-/* FORSIDE HERO */
 .hero-home {
   position: relative;
   overflow: hidden;
   isolation: isolate;
+
+  background-image: linear-gradient(180deg, rgba(14, 35, 64, 0.3) 0%, rgba(14, 35, 64, 0.45) 45%, rgba(14, 35, 64, 0.75) 100%), url("../images/billeder/forside-hero.jpg");
+
+  background-size: cover;
+  background-position: 65% center;
+  background-repeat: no-repeat;
 }
 
 .hero-content {
   color: var(--hvid);
 }
 
-.hero-home {
-  background-image: linear-gradient(180deg, rgba(14, 35, 64, 0.3) 0%, rgba(14, 35, 64, 0.45) 45%, rgba(14, 35, 64, 0.75) 100%), url("../images/billeder/forside-hero.jpg");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-/* Baggrundsbillede – spejlvendt */
+/* Spejlvendt baggrundsbillede */
 .hero-home::before {
   content: "";
   position: absolute;
@@ -45,6 +37,10 @@ bestemmer, hvordan baggrundsbilledet på forsiden placeres, når skærmen bliver
   z-index: -1;
 }
 
+/* -------------------------------------------------
+   2. HJÆLP TIL ALLE I UNIFORM
+   ------------------------------------------------- */
+
 .help-section h2,
 .help-section p {
   color: var(--hvid);
@@ -52,4 +48,411 @@ bestemmer, hvordan baggrundsbilledet på forsiden placeres, når skærmen bliver
 
 .help-card h3 {
   color: var(--hvid);
+}
+
+/* -------------------------------------------------
+   3. PERSONLIGE HISTORIER
+   ------------------------------------------------- */
+
+.stories-section {
+  padding: var(--afstand-lg) 0;
+  color: var(--hvid);
+}
+
+.stories-container {
+  width: 100%;
+  max-width: var(--max-bredde);
+  margin: 0 auto;
+  padding-left: var(--side-padding);
+  padding-right: var(--side-padding);
+}
+
+/* Overskrift og introduktion */
+.stories-intro {
+  margin-bottom: 2rem;
+}
+
+.stories-intro h2,
+.stories-intro p {
+  color: var(--hvid);
+}
+
+.stories-intro h2 {
+  margin-bottom: 1rem;
+}
+
+.stories-intro p {
+  max-width: 700px;
+}
+
+/* Liste med historier */
+.stories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Historiekort */
+.story-card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem;
+  background-color: var(--kort-blaa);
+  border-radius: 1.5rem;
+  text-decoration: none;
+  color: var(--hvid);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-3px);
+  background-color: #244267;
+}
+
+/* Portrætbillede */
+.story-card img {
+  width: 65px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 1rem;
+  flex-shrink: 0;
+}
+
+/* Tekst i kortet */
+.story-content {
+  flex: 1;
+}
+
+.story-profession {
+  display: block;
+  color: var(--lyseblaa);
+  font-size: 0.8rem;
+  font-weight: var(--font-semibold);
+  margin-bottom: 0.35rem;
+}
+
+.story-content h3 {
+  color: var(--hvid);
+  margin-bottom: 0.25rem;
+}
+
+.story-content p {
+  color: var(--lyseblaa);
+  margin: 0;
+}
+
+/* Pil */
+.story-arrow {
+  color: var(--lyseblaa);
+  font-size: 1.5rem;
+  padding: 0 0.5rem;
+}
+
+/* CTA */
+.stories-cta {
+  margin-top: 1.5rem;
+}
+
+/* -------------------------------------------------
+   4. SÅDAN FÅR DU HJÆLP – PROCES
+   ------------------------------------------------- */
+
+.process-section {
+  position: relative;
+  padding: var(--afstand-lg) 0;
+}
+
+.process-container {
+  position: relative;
+  width: 100%;
+  max-width: var(--max-bredde);
+  margin: 0 auto;
+  padding-left: var(--side-padding);
+  padding-right: var(--side-padding);
+}
+
+/* Overskrift og introduktion */
+.process-intro {
+  max-width: 850px;
+  padding-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.process-intro .eyebrow {
+  display: block;
+  color: var(--orange);
+  margin-bottom: 1rem;
+}
+
+.process-intro h2 {
+  color: var(--moerkeblaa);
+  margin-bottom: 1.25rem;
+}
+
+.process-intro p {
+  color: var(--moerkeblaa);
+  opacity: 0.75;
+}
+
+/* Gratis-badge */
+.process-badge {
+  position: absolute;
+  top: 0;
+  right: var(--side-padding);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: var(--lyseblaa);
+  color: var(--moerkeblaa);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(8deg);
+}
+
+.process-badge strong {
+  font-size: 1.1rem;
+  font-weight: var(--font-bold);
+}
+
+.process-badge span {
+  font-size: 0.75rem;
+  line-height: 1.15;
+  font-weight: var(--font-semibold);
+}
+
+/* Procestrin */
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.process-step {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--kort-blaa);
+  border-radius: 1.25rem;
+}
+
+/* Nummer-cirkel */
+.process-number {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--lyseblaa);
+  color: var(--moerkeblaa);
+  font-size: 1.1rem;
+  font-weight: var(--font-bold);
+}
+
+/* Tekst i procestrin */
+.process-step-content h3 {
+  color: var(--hvid);
+  margin-bottom: 0.2rem;
+}
+
+.process-step-content p {
+  color: var(--lyseblaa);
+  margin: 0;
+}
+
+/* CTA */
+.process-cta {
+  margin-top: 1.5rem;
+}
+
+/* -------------------------------------------------
+   5. PERSONLIGT CITAT
+   ------------------------------------------------- */
+
+.quote-section {
+  background: var(--gradient-blaa-orange);
+  padding: 3.5rem var(--side-padding);
+  color: var(--hvid);
+  text-align: center;
+}
+
+.quote-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Citattegn */
+.quote-mark {
+  display: block;
+  color: var(--fersken);
+  font-family: var(--font-tekst);
+  font-size: 3.5rem;
+  font-weight: var(--font-bold);
+  line-height: 1;
+  margin-bottom: rem;
+}
+
+/* Selve citatet */
+.quote-text {
+  display: block;
+  max-width: 385px;
+  color: var(--hvid);
+  font-family: var(--font-tekst);
+  font-size: 1.5rem;
+  font-weight: var(--font-bold);
+  line-height: 1.3;
+  margin: 0 auto 1.5rem;
+}
+
+/* Navn og faggruppe */
+.quote-author {
+  color: var(--hvid);
+  font-size: 1.1rem;
+  font-weight: var(--font-regular);
+  margin: 0;
+}
+
+/* Indikatorprikker */
+.quote-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.quote-dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--hvid);
+  border-radius: 50%;
+  display: block;
+}
+
+.quote-dot.active {
+  background-color: var(--hvid);
+}
+
+/* -------------------------------------------------
+   6. STØT DEM DER STÅR I FRONT
+   ------------------------------------------------- */
+
+.support-section {
+  padding: var(--afstand-lg) 0;
+  color: var(--moerkeblaa);
+}
+
+.support-container {
+  width: 100%;
+  max-width: var(--max-bredde);
+  margin: 0 auto;
+  padding-left: var(--side-padding);
+  padding-right: var(--side-padding);
+}
+
+/* Intro */
+.support-intro {
+  margin-bottom: 2rem;
+}
+
+.support-intro .haandskrift {
+  color: var(--orange);
+  margin-bottom: 1.5rem;
+}
+
+.support-intro h2 {
+  color: var(--moerkeblaa);
+  margin-bottom: 1.5rem;
+}
+
+.support-intro > p:not(.haandskrift) {
+  color: var(--moerkeblaa);
+  opacity: 0.75;
+  margin-bottom: 1.5rem;
+}
+
+/* CTA-knapper */
+.support-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Statistik-kort */
+.support-stat-card {
+  position: relative;
+  min-height: 330px;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background-color: var(--moerkeblaa);
+}
+
+.support-stat-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Mørkt overlay over billedet */
+.support-stat-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 35, 64, 0.05) 0%, rgba(14, 35, 64, 0.4) 40%, rgba(14, 35, 64, 0.95) 100%);
+}
+
+/* Statistik-tekst */
+.support-stat-overlay {
+  position: absolute;
+  z-index: 1;
+  left: 1.25rem;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  color: var(--hvid);
+}
+
+.support-stat-number {
+  display: block;
+  color: var(--orange);
+  font-size: 1.8rem;
+  font-weight: var(--font-bold);
+  margin-bottom: 0.5rem;
+}
+
+.support-stat-overlay p {
+  color: var(--hvid);
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
+
+.support-stat-source {
+  display: block;
+  color: var(--lyseblaa);
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+/* =================================================
+   FORSIDEN – DESKTOP
+   ================================================= */
+
+@media (min-width: 768px) {
+  /* Desktopregler til HERO */
+
+  /* Desktopregler til personlige historier */
+
+  /* Desktopregler til processektionen */
 }

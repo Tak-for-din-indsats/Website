@@ -212,14 +212,6 @@
   max-width: 550px;
 }
 
-/* Knapper i hero */
-/* .hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 2rem;
-} */
-
 /* Hero gradient baggrund på undersider */
 .hero-subpage {
   background: var(--gradient-blaa-lyseblaa);
@@ -286,13 +278,13 @@ main {
 /* Mønster øverst */
 .pattern-section::before {
   top: 0;
-  background-position: center 3px;
+  background-position: center 5px;
 }
 
 /* Mønster nederst */
 .pattern-section::after {
-  bottom: 0;
-  background-image: url("../images/grafik/pattern_bottom_morkeblaa.svg");
+  bottom: 5px;
+  background-image: url("../images/grafik/pattern-bottom-morkeblaa.svg");
 }
 
 /* Orange top */
