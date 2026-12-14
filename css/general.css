@@ -38,7 +38,7 @@
   /* Gradienter */
   --gradient-blaa-orange: linear-gradient(180deg, #0e2340 0%, #1a3354 45%, #8ec6ea 75%, #e8692b 100%);
 
-  --gradient-blaa-lyseblaa: linear-gradient(180deg, #0e2340 0%, #1a3354 45%, #8ec6ea 100%);
+  --gradient-blaa-orange: linear-gradient(180deg, #0e2340 0%, #164675 28%, #4389bd 48%, #8cafd6 65%, #f2a078 78%, #ed7b3d 88%, #e8692b 100%);
 
   /* Tekstfarver */
   --tekst-moerk: var(--moerkeblaa);

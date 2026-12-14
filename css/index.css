@@ -4,3 +4,52 @@ bestemmer, hvordan baggrundsbilledet på forsiden placeres, når skærmen bliver
 .hero-home {
   background-position: 65% center;
 }
+
+/* FORSIDE HERO */
+/* .hero-home {
+  background-image: url("../images/billeder/forside-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
+
+/* FORSIDE HERO */
+.hero-home {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-content {
+  color: var(--hvid);
+}
+
+.hero-home {
+  background-image: linear-gradient(180deg, rgba(14, 35, 64, 0.3) 0%, rgba(14, 35, 64, 0.45) 45%, rgba(14, 35, 64, 0.75) 100%), url("../images/billeder/forside-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Baggrundsbillede – spejlvendt */
+.hero-home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/billeder/forside-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+
+.help-section h2,
+.help-section p {
+  color: var(--hvid);
+}
+
+.help-card h3 {
+  color: var(--hvid);
+}

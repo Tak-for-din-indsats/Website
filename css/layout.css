@@ -260,12 +260,15 @@ main {
    Bruger TFDI's egne SVG-mønstre.
    ------------------------------------------------ */
 
+/* Prikkede mønstre på sektioner */
 .pattern-section {
   position: relative;
+  width: 100%;
   overflow: hidden;
+  isolation: isolate;
 }
 
-/* Fælles styling til mønstrene */
+/* Fælles styling */
 .pattern-section::before,
 .pattern-section::after {
   content: "";
@@ -275,7 +278,7 @@ main {
   height: 45px;
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 100% 100%;
+  background-size: cover;
   pointer-events: none;
   z-index: 0;
 }
@@ -283,25 +286,25 @@ main {
 /* Mønster øverst */
 .pattern-section::before {
   top: 0;
+  background-position: center 3px;
 }
 
 /* Mønster nederst */
 .pattern-section::after {
   bottom: 0;
-  background-image: url("../images/pattern_bottom_moerkeblaa.svg");
+  background-image: url("../images/grafik/pattern_bottom_morkeblaa.svg");
 }
 
-/* Variant 1: Orange top */
+/* Orange top */
 .pattern-orange::before {
-  background-image: url("../images/pattern_top_orange.svg");
+  background-image: url("../images/grafik/pattern_top_orange.svg");
 }
 
-/* Variant 2: Mellemblå top */
+/* Mellemblå top */
 .pattern-blue::before {
-  background-image: url("../images/pattern_top_mellemblaa.svg");
+  background-image: url("../images/grafik/pattern_top_mellemblaa.svg");
 }
 
-/* Indhold placeres over mønsteret */
 .pattern-section > * {
   position: relative;
   z-index: 1;
