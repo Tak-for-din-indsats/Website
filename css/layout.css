@@ -443,6 +443,12 @@ main {
   line-height: 1;
   gap: 0.75rem;
 }
+
+/* 6. Små supportknapper */
+.button-support {
+  font-size: 0.688rem;
+  padding: 0 0.05rem;
+}
 /* FARVEVARIANTER */
 
 /* Orange knap */
@@ -487,7 +493,7 @@ main {
 }
 
 /* ================================================
-   7. FOOTER
+   7. FOOTER - FÆLLES MOBIL OG DESK
    ================================================ */
 
 .footer {
@@ -495,23 +501,49 @@ main {
   color: var(--hvid);
   padding: 4rem 0 1.5rem;
 }
-
 .footer-container {
   max-width: 1400px;
   margin: 0 auto;
   padding: 0 2rem;
   display: grid;
-  grid-template-columns: 1.2fr 1.1fr 2.2fr;
-  gap: 3rem;
-}
-
-/* Kontakt og genveje */
-.footer-info {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: 1.1fr 1fr 1fr 1.5fr;
   gap: 2rem;
   align-items: start;
-  min-width: 0;
+}
+
+/* Gør indholdet i footer-info til selvstændige grid-elementer */
+.footer-info {
+  display: contents;
+}
+
+/* Kolonne 1: Logo og brand */
+.footer-brand {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+/* Kolonne 2: Kontakt */
+.footer-contact {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Kolonne 3: Genveje */
+.footer-links {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+/* Kolonne 4: Nyhedsbrev */
+.footer-newsletter {
+  grid-column: 4;
+  grid-row: 1;
+}
+
+/* Sociale medier under logo og brand */
+.footer-social {
+  grid-column: 1;
+  grid-row: 2;
 }
 
 /* Logo og brand */
@@ -547,7 +579,7 @@ main {
   font-size: 2rem;
   font-weight: var(--font-bold);
   text-decoration: none;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .footer-logo img,
@@ -583,11 +615,6 @@ main {
 .footer-links a:hover,
 .footer-bottom a:hover {
   color: var(--lyseblaa);
-}
-
-/* Sociale medier */
-.footer-social {
-  margin-top: 2.5rem;
 }
 
 .footer-social h4 {
@@ -680,14 +707,6 @@ main {
   gap: 1rem 1.5rem;
 }
 
-/* Til toppen placeres på sin egen linje */
-.footer-bottom-links .back-to-top {
-  flex-basis: 100%;
-  width: fit-content;
-  justify-self: flex-start;
-  opacity: 1;
-}
-
 .back-to-top {
   border: 1px solid #53677f;
   border-radius: var(--radius-pill);
@@ -758,7 +777,7 @@ main {
 @media (max-width: 767px) {
   /* Header */
   .header-container {
-    padding: 0.5rem 1rem;
+    padding: 1rem 1.25rem;
   }
 
   .header-logo {
@@ -769,9 +788,14 @@ main {
     margin-left: 0.5rem;
   }
 
+  /* Opdeleing af sætningen Tak for din indsats i hero */
+  .ny-linje {
+    display: block;
+  }
+
   .header-logo img,
   .header-logo-ikon {
-    height: 36px;
+    height: 40px;
   }
 
   .header-logo span,
@@ -788,7 +812,7 @@ main {
 
   /* Små knapper i headeren, så logo, knapper og menu kan være der */
   .header-actions .button {
-    padding: 0.4rem 0.7rem;
+    padding: 0.5rem 0.8rem;
     font-size: 0.65rem;
   }
 
@@ -837,30 +861,51 @@ main {
     font-size: 0.5625rem; /* 9 px */
   }
 
-  /* Footer på mobil */
+  /* ------------------------------------------------
+  FOOTER PÅ MOBIL
+  ------------------------------------------------ */
+
+  /* FOOTER PÅ MOBIL */
 
   .footer {
-    padding: 2.5rem 0 1.5rem;
+    padding: 2rem 0 3rem;
   }
 
+  /* To kolonner */
   .footer-container {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
     padding: 0 1.25rem;
   }
 
-  /* Kontakt og genveje på mobil */
-  .footer-info {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 1rem;
+  /* Logo og brand */
+  .footer-brand {
+    grid-column: 1 / -1;
   }
 
-  .footer-contact a {
-    overflow-wrap: anywhere;
+  .footer-logo {
+    display: block;
+    margin-bottom: 0.8rem;
   }
 
-  .footer-social {
-    margin-top: 2rem;
+  .footer-logo img {
+    height: 64px;
+    width: auto;
+  }
+
+  .footer-brand h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Nyhedsbrev */
+  .footer-newsletter {
+    grid-column: 1 / -1;
+  }
+
+  .footer-newsletter h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
   }
 
   .newsletter-form {
@@ -877,26 +922,68 @@ main {
     white-space: nowrap;
   }
 
+  /* Kontakt og genveje på samme niveau */
+  .footer-info {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .footer-contact a {
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Sociale medier mobil under kontakt og genveje */
+  .footer-social {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .social-links a {
+    width: 42px;
+    height: 42px;
+  }
+
+  /* Bundlinje */
   .footer-bottom {
-    margin-top: 2.5rem;
+    margin-top: 2rem;
     padding: 1.5rem 1.25rem 0;
     flex-direction: column;
     align-items: flex-start;
   }
 
-  /* Footer bundlinje – mobil */
   .footer-bottom-links {
     display: grid;
     grid-template-columns: max-content max-content;
     justify-content: start;
     align-items: center;
-    gap: 1rem 1.5rem;
+    gap: 0.5rem 1rem;
   }
 
   .footer-bottom-links .back-to-top {
     grid-column: 1 / -1;
+    justify-self: start;
     width: fit-content;
-    padding: 0.5rem 1.2rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.5rem;
+    margin-top: 1rem;
+    border: 1px solid #53677f;
+    border-radius: var(--radius-pill);
+    white-space: nowrap;
     font-size: 0.875rem;
   }
 }

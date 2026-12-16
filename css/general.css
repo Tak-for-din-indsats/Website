@@ -337,5 +337,10 @@ video {
     --haandskrift: 0.875rem; /* 14 px */
 
     --radius-kort: 12px;
+
+    p {
+      line-height: 1rem;
+      margin-bottom: var(--afstand-sm);
+    }
   }
 }
