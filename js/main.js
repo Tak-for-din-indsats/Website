@@ -17,6 +17,65 @@ menuButton.addEventListener("click", function () {
   menuButton.setAttribute("aria-label", isOpen ? "Luk menu" : "Åbn menu");
 });
 
+// =========================================
+// CITATKARRUSEL – FORSIDE
+// =========================================
+
+const quotes = [
+  {
+    text: "Til sidst kunne jeg ikke genkende mig selv.",
+    author: "Søren, Ambulanceredder",
+  },
+  {
+    text: "Det var først, da jeg rakte ud, at jeg forstod, hvor meget jeg havde brug for hjælp.",
+    author: "Mikkel, Politibetjent",
+  },
+  {
+    text: "Man skal ikke vente, til det hele vælter.",
+    author: "Lars, Brandmand",
+  },
+  {
+    text: "Det er okay at bede om hjælp. Det gør dig ikke mindre stærk.",
+    author: "Anders, Soldat",
+  },
+];
+
+const quoteText = document.querySelector(".quote-text");
+const quoteAuthor = document.querySelector(".quote-author");
+const quoteDots = document.querySelectorAll(".quote-dot");
+
+let currentQuote = 0;
+
+function showQuote(index) {
+  quoteText.textContent = quotes[index].text;
+  quoteAuthor.textContent = quotes[index].author;
+
+  quoteDots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+
+    if (i === index) {
+      dot.setAttribute("aria-current", "true");
+    } else {
+      dot.removeAttribute("aria-current");
+    }
+  });
+
+  currentQuote = index;
+}
+
+// Klik på prikkerne
+quoteDots.forEach((dot, index) => {
+  dot.addEventListener("click", () => {
+    showQuote(index);
+  });
+});
+
+// Automatisk skift hvert 6. sekund
+setInterval(() => {
+  const nextQuote = (currentQuote + 1) % quotes.length;
+  showQuote(nextQuote);
+}, 2000);
+
 /* Beskrivelse af funktioner:
 querySelector       Finder burgermenu-knappen og navigationen i HTML
 addEventListener   Lytter efter klik på burgermenuen

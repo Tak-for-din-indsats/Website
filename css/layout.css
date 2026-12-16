@@ -1,6 +1,6 @@
 /* ================================================
    TFDI — layout.css
-   ------------------------------------------------
+
    Fælles layout og genbrugelige komponenter.
 
    Indhold:
@@ -15,14 +15,11 @@
 
    Kun fælles elementer, der genbruges på flere
    sider, placeres her.
-
-   Sidespecifik styling placeres i sidens egen CSS.
    ================================================ */
 
 /* ------------------------------------------------
-   1. GENERELT LAYOUT & CONTAINERE
-   Styrer sidens generelle bredde og placering.
-   ------------------------------------------------ */
+   1. GENERELT LAYOUT & CONTAINERE - både desktop og mobil
+------------------------------------------------ */
 
 .container {
   width: 100%;
@@ -33,10 +30,8 @@
 }
 
 /* ------------------------------------------------
-   2. HEADER & NAVIGATION
-   Fælles header på alle sider.
-   Headeren følger med ved scrolling.
-   ------------------------------------------------ */
+   2. HEADER & NAVIGATION - både desktop og mobil
+------------------------------------------------ */
 
 .header {
   position: sticky;
@@ -46,29 +41,65 @@
   background-color: var(--moerkeblaa);
 }
 
+/* ================================================
+   HEADER – DESKTOP
+================================================ */
+
 .header-container {
-  display: flex; /* placerer elementerne på en række */
-  align-items: center; /* centrerer dem lodret. */
-  justify-content: space-between; /* fordeler pladsen mellem dem. */
-  max-width: 1400px; /*holder headerens indhold inden for jeres maksimale bredde. */
-  margin: 0 auto; /* centrerer headerens indhold. */
-  padding: 1rem 2rem; /*giver luft omkring indholdet. */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  gap: 1.5rem;
 }
 
-/* Logo */
+/* LOGO */
+
 .header-logo {
-  color: var(--hvid);
-  font-family: var(--font-tekst);
-  font-size: 1.5rem;
-  font-weight: var(--font-bold);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
   text-decoration: none;
 }
 
-/* Navigation */
+.header-logo img {
+  display: block;
+  width: 65px;
+  height: auto;
+  max-width: 100%;
+}
+
+/* EYEBROW VED SIDEN AF LOGO */
+
+.header-eyebrow {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-left: 0.8rem;
+  margin-left: 0;
+  border-left: 2px solid rgba(255, 255, 255, 0.45);
+
+  color: var(--hvid);
+  font-family: var(--font-accent);
+  font-size: 0.9rem;
+  font-weight: var(--font-medium);
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* NAVIGATION */
+
 .navigation {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  justify-content: center;
+  gap: 1.5rem;
   margin-left: auto;
   margin-right: 1.5rem;
 }
@@ -76,14 +107,53 @@
 .navigation a {
   color: var(--hvid);
   font-family: var(--font-tekst);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: var(--font-medium);
   text-decoration: none;
-  text-transform: none;
+  white-space: nowrap;
+}
+
+.navigation a:hover {
+  color: var(--lyseblaa);
+}
+
+/* HEADER-KNAPPER */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  padding: 0;
+}
+
+.header-actions .button {
+  padding: 0.75rem 1.4rem;
+  font-size: 0.85rem;
+  font-weight: var(--font-semibold);
+  line-height: 1.2;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+/* BURGERMENU SKJULES PÅ DESKTOP */
+
+.menu-button {
+  display: none;
+}
+
+.burger-navigation {
+  display: none;
 }
 
 /* Søgeknap */
+
 .search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   background: none;
   border: none;
   color: var(--hvid);
@@ -91,13 +161,15 @@
   font-size: 1.2rem;
 }
 
-/* Burgermenu */
+/* Burgermenu – skjult på desktop */
+
 .menu-button {
-  display: flex;
+  display: none;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 5px;
+  flex-shrink: 0;
   margin-left: 1rem;
   padding: 5px;
   background: none;
@@ -113,13 +185,7 @@
   border-radius: 2px;
 }
 
-.menu-button span {
-  display: block;
-  width: 25px;
-  height: 2px;
-  background-color: var(--hvid);
-  border-radius: 2px;
-}
+/* Mobilnavigation – skjult som standard */
 
 .burger-navigation {
   display: none;
@@ -132,7 +198,7 @@
 }
 
 .burger-navigation.active {
-  display: flex;
+  display: none;
 }
 
 .burger-navigation a {
@@ -143,53 +209,10 @@
   text-decoration: none;
 }
 
-/* Headerens knapper */
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.8rem;
-  flex-shrink: 0;
-  padding: 0.7rem 1.1rem;
-  font-size: 0.95rem;
-  font-weight: var(--font-bold);
-  line-height: 1.2;
-  text-transform: uppercase;
-}
-
-.navigation {
-  gap: 2rem;
-  margin-left: auto;
-  margin-right: 1.5rem;
-}
-
-.navigation a {
-  font-size: 0.95rem;
-}
-
-/* Headerens knapper */
-.header-actions .button {
-  padding: 0.9rem 1.8rem;
-  font-size: 0.95rem;
-  font-weight: var(--font-semibold);
-  line-height: 1.2;
-  text-transform: uppercase;
-  border-radius: var(--radius-pill);
-}
-
-/* Søge- og menuknapper */
-.search-button,
-.menu-button {
-  flex-shrink: 0;
-}
-
 /* ------------------------------------------------
    3. HERO-LAYOUT
-   Fælles struktur til hero-sektioner.
-   ------------------------------------------------ */
+------------------------------------------------ */
 
-/* Fælles hero-container */
 .hero {
   position: relative;
   width: 100%;
@@ -197,7 +220,6 @@
   align-items: center;
 }
 
-/* Indholdets bredde og placering */
 .hero-container {
   width: 100%;
   max-width: var(--max-bredde);
@@ -207,12 +229,10 @@
   z-index: 2;
 }
 
-/* Tekstindhold */
 .hero-content {
   max-width: 550px;
 }
 
-/* Hero gradient baggrund på undersider */
 .hero-subpage {
   background: var(--gradient-blaa-lyseblaa);
   min-height: 400px;
@@ -220,8 +240,7 @@
 
 /* ------------------------------------------------
    4. MAIN & SEKTIONER
-   De forskellige baggrunde vi har.
-   ------------------------------------------------ */
+------------------------------------------------ */
 
 main {
   width: 100%;
@@ -249,10 +268,8 @@ main {
 
 /* ------------------------------------------------
    5. MØNSTER PÅ SEKTIONER
-   Bruger TFDI's egne SVG-mønstre.
-   ------------------------------------------------ */
+------------------------------------------------ */
 
-/* Prikkede mønstre på sektioner */
 .pattern-section {
   position: relative;
   width: 100%;
@@ -260,39 +277,42 @@ main {
   isolation: isolate;
 }
 
-/* Fælles styling */
 .pattern-section::before,
 .pattern-section::after {
   content: "";
   position: absolute;
   left: 0;
   width: 100%;
-  height: 45px;
+  height: 120px;
   background-repeat: no-repeat;
   background-position: center;
-  background-size: cover;
+  background-size: 100% auto;
   pointer-events: none;
   z-index: 0;
 }
 
 /* Mønster øverst */
+
 .pattern-section::before {
   top: 0;
   background-position: center 5px;
 }
 
 /* Mønster nederst */
+
 .pattern-section::after {
   bottom: 5px;
   background-image: url("../images/grafik/pattern-bottom-morkeblaa.svg");
 }
 
 /* Orange top */
+
 .pattern-orange::before {
   background-image: url("../images/grafik/pattern_top_orange.svg");
 }
 
 /* Mellemblå top */
+
 .pattern-blue::before {
   background-image: url("../images/grafik/pattern_top_mellemblaa.svg");
 }
@@ -304,10 +324,10 @@ main {
 
 /* ------------------------------------------------
    6. KNAPPER (CTA)
-   Fælles knapsystem på tværs af hjemmesiden.
-   ------------------------------------------------ */
+------------------------------------------------ */
 
-/* Grunddesign – fælles for alle knapper */
+/* Grunddesign */
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -327,65 +347,65 @@ main {
     transform 0.2s ease;
 }
 
-/* 1. HERO-KNAPPER */
+/* Hero-knapper */
+
 .button-hero {
   padding: 1rem 2rem;
   font-size: 1.1rem;
 }
 
-/* 2. CARD-KNAPPER */
+/* Card-knapper */
+
 .button-card {
   padding: 0.6rem 1.2rem;
   font-size: 0.85rem;
 }
 
-/* 3. CARD-KNAPPER MED PIL */
 .button-card-arrow {
   padding: 0.6rem 1.2rem;
   font-size: 0.85rem;
   gap: 0.6rem;
 }
 
-/* 4. ALMINDELIGE KNAPPER */
+/* Almindelige knapper */
+
 .button-standard {
   padding: 0.8rem 1.6rem;
   font-size: 0.95rem;
 }
 
-/* 5. ALMINDELIGE KNAPPER MED PIL */
 .button-standard-arrow {
   padding: 0.8rem 1.6rem;
   font-size: 0.95rem;
   gap: 0.75rem;
 }
-/* FARVEVARIANTER */
 
-/* Orange knap */
+/* Farvevarianter */
+
 .button-orange {
   background-color: var(--orange);
   color: var(--hvid);
 }
 
-/* Lyseblå knap */
 .button-lyseblaa {
   background-color: var(--lyseblaa);
   color: var(--moerkeblaa);
 }
 
-/* Outline – til brug på mørke baggrunde */
 .button-outline {
   background-color: transparent;
   border: 1px solid var(--hvid);
   color: var(--hvid);
 }
 
-/* HOVER */
-.button-primary:hover {
+/* Hover */
+
+.button-orange:hover {
   background-color: #d95d25;
   transform: translateY(-2px);
 }
 
-.button-secondary:hover {
+.button-lyseblaa:hover {
   background-color: #76b8e2;
   transform: translateY(-2px);
 }
@@ -395,19 +415,22 @@ main {
   transform: translateY(-2px);
 }
 
-/* FOKUS – tastaturvenlighed */
+/* Tastaturvenlighed */
+
 .button:focus-visible {
   outline: 3px solid var(--fersken);
   outline-offset: 3px;
 }
 
-/* ================================================
-   7. FOOTER
-   ================================================ */
+/* ------------------------------------------------
+   7. FOOTER – DESKTOP
+------------------------------------------------ */
+
+/* FOOTER GRUNDLÆGGENDE */
 
 .footer {
-  background-color: var(--moerkeblaa);
-  color: var(--hvid);
+  background-color: #0e2340;
+  color: #ffffff;
   padding: 4rem 0 1.5rem;
 }
 
@@ -415,19 +438,37 @@ main {
   max-width: 1400px;
   margin: 0 auto;
   padding: 0 2rem;
+
   display: grid;
-  grid-template-columns: 1.2fr 1.1fr 1.1fr 1.1fr;
+  grid-template-columns: 1.2fr 1.4fr 1fr 1fr;
   gap: 3rem;
 }
 
-/* Logo og brand */
+/* LOGO OG BRAND */
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.footer-logo img {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+}
 
 .footer h3 {
+  color: #ffffff;
   font-family: var(--font-tekst);
   font-size: 1.25rem;
   font-weight: var(--font-bold);
-  margin-bottom: 0.75rem;
+  line-height: 1.3;
+  margin: 0 0 0.75rem;
 }
+
+/* TEKST OG LINKS */
 
 .footer p,
 .footer a {
@@ -437,140 +478,139 @@ main {
 }
 
 .footer p {
-  color: var(--lyseblaa);
+  color: #f2b28c;
   margin: 0;
 }
 
 .footer a {
-  color: var(--hvid);
+  color: #ffffff;
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
-.footer-logo {
-  display: inline-block;
-  color: var(--hvid);
-  font-family: var(--font-tekst);
-  font-size: 2rem;
-  font-weight: var(--font-bold);
-  text-decoration: none;
-  margin-bottom: 1.5rem;
+.footer a:hover {
+  color: #8ec6ea;
 }
 
-/* Footer tekstfarver */
+/* KONTAKT OG GENVEJE */
 
-/* Ferskenfarvet tekst */
-.footer-brand > p,
-.footer-newsletter > p {
-  color: var(--fersken);
-}
-
-/* Hvid tekst */
-.footer-contact > p {
-  color: var(--hvid);
-  margin-top: 0.4rem;
-}
-
-/* Kontakt og genveje */
 .footer-contact,
 .footer-links {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.1rem;
+  gap: 0.35rem;
 }
 
-.footer-contact a:hover,
-.footer-links a:hover,
-.footer-bottom a:hover {
-  color: var(--lyseblaa);
+.footer-contact p {
+  color: #ffffff;
 }
 
-/* Sociale medier */
-.footer-social {
-  margin-top: 2.5rem;
-}
+/* NYHEDSBREV */
 
-.footer-social h4 {
-  font-size: 1rem;
-  margin-bottom: 1rem;
-}
-
-.social-links {
-  display: flex;
-  gap: 1rem;
-}
-
-.social-links a {
-  width: 50px;
-  height: 50px;
-  border: 2px solid var(--hvid);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: var(--font-semibold);
-}
-
-/* Nyhedsbrev */
-/*teksten i til newsletter*/
 .footer-newsletter p {
+  color: #f2b28c;
   margin-bottom: 1rem;
 }
 
 .newsletter-form {
   display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  align-items: stretch;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1rem;
 }
 
 .newsletter-form input {
+  flex: 1;
   width: 100%;
+  min-width: 0;
+  height: 68px;
   box-sizing: border-box;
-  padding: 0.75rem 1rem;
-  border: 1px solid #53677f;
-  border-radius: 0.75rem;
-  background-color: var(--kort-blaa);
-  color: var(--hvid);
+  padding: 0 1.5rem;
+  border: 1px solid #617995;
+  border-radius: var(--radius-pill);
+  background-color: #1a3354;
+  color: #ffffff;
   font-family: var(--font-tekst);
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .newsletter-form input::placeholder {
-  color: var(--hvid);
-  opacity: 0.5;
+  color: #a9bbd0;
+  opacity: 1;
 }
+
+/* Nyhedsbrev – CTA-knap */
 
 .newsletter-form button {
-  padding: 0.75rem 1.5rem;
+  min-width: 180px;
+  height: 68px;
+  box-sizing: border-box;
+  padding: 0 1.8rem;
   border: none;
   border-radius: var(--radius-pill);
-  background-color: var(--lyseblaa);
-  color: var(--moerkeblaa);
+  background-color: #8ec6ea;
+  color: #0e2340;
   font-family: var(--font-tekst);
-  font-size: 0.9rem;
-  font-weight: var(--font-bold);
+  font-size: 1rem;
+  font-weight: var(--font-semibold);
   cursor: pointer;
-  min-width: 100px;
+  white-space: nowrap;
 }
 
-/* Footer bundlinje */
+.newsletter-form button:hover {
+  background-color: #a9d7f2;
+}
+
+/* SOCIALE MEDIER */
+
+.footer-social {
+  margin-top: 1.5rem;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  font-family: var(--font-tekst);
+  font-size: 0.8rem;
+  font-weight: var(--font-semibold);
+}
+
+.social-links a:hover {
+  background-color: #ffffff;
+  color: #0e2340;
+}
+
+/* FOOTER BUNDLINJE */
 
 .footer-bottom {
   max-width: 1400px;
-  margin: 3rem auto 0;
+  margin: 2rem auto 0;
   padding: 1.5rem 2rem 0;
-  border-top: 1px solid #53677f;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.5rem;
-  box-sizing: border-box;
+  gap: 2rem;
 }
 
 .footer-bottom p {
-  margin: 0;
-  color: var(--hvid);
-  opacity: 0.5;
+  color: #a9bbd0;
+  font-size: 0.85rem;
 }
 
 .footer-bottom-links {
@@ -579,64 +619,101 @@ main {
   gap: 1.5rem;
 }
 
-.back-to-top {
-  border: 1px solid #53677f;
-  border-radius: var(--radius-pill);
-  padding: 0.6rem 1rem;
-  white-space: nowrap;
+.footer-bottom-links a {
+  color: #a9bbd0;
+  font-size: 0.85rem;
 }
 
-.footer-bottom-links .back-to-top {
-  opacity: 1;
-}
-
-/* Privatlivspolitik og cookies */
-.footer-bottom-links a:not(.back-to-top) {
-  opacity: 0.5;
-}
-
-/* Til toppen */
-.footer-bottom-links .back-to-top {
-  opacity: 1;
-}
-/* Skjult label, som stadig kan læses af skærmlæsere */
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+.footer-bottom-links a:hover {
+  color: #ffffff;
 }
 
 /* ------------------------------------------------
-   8. RESPONSIVT LAYOUT
-   Header på mobil
-   ------------------------------------------------ */
+   8. RESPONSIVT LAYOUT – MOBIL
+   Max 767px
+------------------------------------------------ */
 
 @media (max-width: 767px) {
-  /* Header */
-  .header-container {
-    padding: 0.8rem 1.25rem;
+  /* ================================================
+   HEADER – MOBIL
+================================================ */
+
+  .header {
+    width: 100%;
+    overflow-x: clip;
   }
+
+  .header-container {
+    width: 100%;
+    min-width: 0;
+    padding: 0.8rem 1.25rem;
+    gap: 0.75rem;
+  }
+
+  .header-logo {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .header-logo img {
+    width: 35px;
+  }
+
+  /* Header eyebrow – mobil */
+
+  .header-eyebrow {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 0.7rem;
+    margin-left: -7rem;
+    border-left: 2px solid rgba(255, 255, 255, 0.45);
+
+    color: var(--hvid);
+    font-family: var(--font-accent);
+    font-size: 0.8rem;
+    font-weight: var(--font-medium);
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  /* Desktopnavigation skjules */
 
   .navigation {
     display: none;
   }
 
-  .header-actions .button-secondary {
-    display: none;
+  /* Headerknapper */
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding: 0;
+    gap: 0.5rem;
+    flex-shrink: 0;
   }
 
-  .header-logo {
-    font-size: 1.25rem;
+  .header-actions .button {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  /* Burger menu vises på mobil */
+
+  .menu-button {
+    display: flex;
+    margin-left: 0.25rem;
   }
 
   /* Mobilnavigation */
+
   .burger-navigation {
+    display: none;
     flex-direction: column;
     align-items: flex-start;
     gap: 1.5rem;
@@ -644,53 +721,178 @@ main {
     background-color: var(--moerkeblaa);
   }
 
-  .menu-button {
+  .burger-navigation.active {
     display: flex;
   }
 
-  /* Footer på mobil */
+  /* ================================================
+   FOOTER – MOBIL
+================================================ */
 
   .footer {
-    padding: 2.5rem 0 1.5rem;
+    padding: 1.5rem 0 3rem;
   }
 
   .footer-container {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-    padding: 0 1.25rem;
-  }
-  /* 
-    .footer-logo img {
-      margin-bottom: 1rem;
-    } */
-
-  .footer-social {
-    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
+    padding: 0 1rem;
   }
 
+  /* Logo og brand */
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-logo img {
+    width: 45px;
+  }
+
+  .footer-brand h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-brand p {
+    color: #f2b28c;
+    font-size: 0.95rem;
+  }
+
+  /* Nyhedsbrev mobil – fuld bredde */
+
+  .footer-newsletter {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .footer-newsletter h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-newsletter p {
+    color: #f2b28c;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
   .newsletter-form {
-    flex-direction: row;
-    align-items: center;
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    gap: 0.5rem;
+    margin: 0;
+    margin-left: -0.5rem;
   }
 
   .newsletter-form input {
+    flex: 1 1 0;
+    width: 100%;
     min-width: 0;
-    border-radius: var(--radius-pill);
+    height: 45px;
+    box-sizing: border-box;
   }
 
   .newsletter-form button {
-    white-space: nowrap;
+    flex: 0 0 auto;
+    min-width: 120px;
+    height: 45px;
+    box-sizing: border-box;
+    padding: 0 1.2rem;
   }
 
+  /* KONTAKT OG GENVEJE */
+
+  .footer-contact,
+  .footer-links {
+    grid-column: span 1;
+    min-width: 0;
+  }
+
+  .footer-contact h3,
+  .footer-links h3 {
+    font-size: 1rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .footer-contact a,
+  .footer-contact p,
+  .footer-links a {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-contact p {
+    color: #ffffff;
+  }
+
+  /* SOCIALE MEDIER */
+
+  .footer-social {
+    margin-top: 1.5rem;
+  }
+
+  .social-links {
+    gap: 0.6rem;
+  }
+
+  .social-links a {
+    width: 40px;
+    height: 40px;
+    font-size: 0.75rem;
+  }
+
+  /* FOOTER BUNDLINJE – MOBIL */
+
   .footer-bottom {
-    margin-top: 2.5rem;
-    padding: 1.5rem 1.25rem 0;
+    margin-top: 1.5rem;
+    padding: 1.2rem 1rem 0;
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .footer-bottom p {
+    color: #a9bbd0;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    max-width: 100%;
   }
 
   .footer-bottom-links {
-    flex-wrap: wrap;
-    gap: 1rem;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.8rem;
+    row-gap: 0.8rem;
+  }
+
+  .footer-bottom-links a {
+    color: #a9bbd0;
+    font-size: 0.8rem;
+  }
+
+  /* Til toppen mobil - placeres på sin egen linje */
+
+  .footer-bottom-links .back-to-top {
+    grid-column: 1 / -1;
+    justify-self: start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.4rem;
+    padding: 0.65rem 1.3rem;
+    border: 1px solid #617995;
+    border-radius: var(--radius-pill);
+    color: #ffffff;
+    width: fit-content;
   }
 }
