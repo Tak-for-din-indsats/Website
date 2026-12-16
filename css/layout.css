@@ -55,13 +55,45 @@
   padding: 1rem 2rem; /*giver luft omkring indholdet. */
 }
 
-/* Logo */
+/* Logo med "Tak for din indsats" ved siden af */
 .header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
   color: var(--hvid);
-  font-family: var(--font-tekst);
-  font-size: 1.5rem;
-  font-weight: var(--font-bold);
   text-decoration: none;
+}
+
+.header-logo img,
+.header-logo-ikon {
+  height: 72px;
+  width: auto;
+}
+
+/* Teksten adskilles fra logoet med en tynd streg.
+   Virker både når teksten står i logoet (.header-logo-tekst)
+   og ved siden af logoet (.header-eyebrow). */
+.header-logo span,
+.header-logo-tekst,
+.header-eyebrow {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding-left: 0.875rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+  font-family: var(--font-accent);
+  font-size: 1rem; /* 16 px */
+  font-weight: var(--font-semibold);
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--hvid);
+}
+
+/* Teksten ved siden af logoet, når den står uden for logo-linket */
+.header-eyebrow {
+  margin-left: 0.75rem;
 }
 
 /* Navigation */
@@ -80,6 +112,12 @@
   font-weight: var(--font-medium);
   text-decoration: none;
   text-transform: none;
+  white-space: nowrap;
+}
+
+/* Den side, man er på, er orange i menuen */
+.navigation a[aria-current="page"] {
+  color: var(--orange);
 }
 
 /* Søgeknap */
@@ -91,9 +129,9 @@
   font-size: 1.2rem;
 }
 
-/* Burgermenu */
+/* Burgermenu – vises først, når menuen ikke kan være der (se punkt 8) */
 .menu-button {
-  display: flex;
+  display: none;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -141,6 +179,11 @@
   font-size: 1rem;
   font-weight: var(--font-medium);
   text-decoration: none;
+}
+
+/* Den side, man er på, er orange i burgermenuen */
+.burger-navigation a[aria-current="page"] {
+  color: var(--orange);
 }
 
 /* Headerens knapper */
@@ -209,7 +252,12 @@
 
 /* Tekstindhold */
 .hero-content {
-  max-width: 550px;
+  max-width: 620px;
+}
+
+/* Brødtekst i hero */
+.hero .lead {
+  font-size: var(--lead-hero);
 }
 
 /* Knapper i hero */
@@ -223,7 +271,29 @@
 /* Hero gradient baggrund på undersider */
 .hero-subpage {
   background: var(--gradient-blaa-lyseblaa);
-  min-height: 400px;
+  min-height: 520px;
+  overflow: hidden;
+}
+
+/* H1 er mindre på undersider end på forsiden */
+.hero-subpage h1 {
+  font-size: var(--h1-underside);
+}
+
+/* Vandmærke: TFDI-symbolet ligger svagt i højre side.
+   Elementet er lavere end logoet, så bogstaverne "TFDI"
+   under symbolet bliver skåret fra. */
+.hero-subpage::after {
+  content: "";
+  position: absolute;
+  left: 47.2%;
+  top: 6%;
+  width: 63.3%;
+  aspect-ratio: 488 / 478;
+  background: url("../images/logo/logo3-hvid.svg") top center / 100% auto no-repeat;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: 1;
 }
 
 /* ------------------------------------------------
@@ -272,10 +342,10 @@ main {
   position: absolute;
   left: 0;
   width: 100%;
-  height: 45px;
+  height: 94px;
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 100% 100%;
+  background-size: cover;
   pointer-events: none;
   z-index: 0;
 }
@@ -288,17 +358,17 @@ main {
 /* Mønster nederst */
 .pattern-section::after {
   bottom: 0;
-  background-image: url("../images/pattern_bottom_moerkeblaa.svg");
+  background-image: url("../images/grafik/prikmoenster-moerkeblaa.svg");
 }
 
 /* Variant 1: Orange top */
 .pattern-orange::before {
-  background-image: url("../images/pattern_top_orange.svg");
+  background-image: url("../images/grafik/prikmoenster-orange.svg");
 }
 
 /* Variant 2: Mellemblå top */
 .pattern-blue::before {
-  background-image: url("../images/pattern_top_mellemblaa.svg");
+  background-image: url("../images/grafik/prikmoenster-lyseblaa.svg");
 }
 
 /* Indhold placeres over mønsteret */
@@ -332,35 +402,45 @@ main {
     transform 0.2s ease;
 }
 
-/* 1. HERO-KNAPPER */
+/* 1. HERO-KNAPPER – 56 px høje, 17 px tekst */
 .button-hero {
-  padding: 1rem 2rem;
-  font-size: 1.1rem;
+  height: 56px;
+  padding: 0 32px;
+  font-size: 1.0625rem;
+  line-height: 1;
 }
 
-/* 2. CARD-KNAPPER */
+/* 2. CARD-KNAPPER – 40 px høje, 14 px tekst */
 .button-card {
-  padding: 0.6rem 1.2rem;
-  font-size: 0.85rem;
+  height: 40px;
+  padding: 0 18px;
+  font-size: 0.875rem;
+  line-height: 1;
 }
 
 /* 3. CARD-KNAPPER MED PIL */
 .button-card-arrow {
-  padding: 0.6rem 1.2rem;
-  font-size: 0.85rem;
+  height: 40px;
+  padding: 0 18px;
+  font-size: 0.875rem;
+  line-height: 1;
   gap: 0.6rem;
 }
 
 /* 4. ALMINDELIGE KNAPPER */
 .button-standard {
-  padding: 0.8rem 1.6rem;
-  font-size: 0.95rem;
+  height: 56px;
+  padding: 0 32px;
+  font-size: 1.0625rem;
+  line-height: 1;
 }
 
 /* 5. ALMINDELIGE KNAPPER MED PIL */
 .button-standard-arrow {
-  padding: 0.8rem 1.6rem;
-  font-size: 0.95rem;
+  height: 56px;
+  padding: 0 32px;
+  font-size: 1.0625rem;
+  line-height: 1;
   gap: 0.75rem;
 }
 /* FARVEVARIANTER */
@@ -385,12 +465,12 @@ main {
 }
 
 /* HOVER */
-.button-primary:hover {
+.button-orange:hover {
   background-color: #d95d25;
   transform: translateY(-2px);
 }
 
-.button-secondary:hover {
+.button-lyseblaa:hover {
   background-color: #76b8e2;
   transform: translateY(-2px);
 }
@@ -421,8 +501,17 @@ main {
   margin: 0 auto;
   padding: 0 2rem;
   display: grid;
-  grid-template-columns: 1.2fr 1.1fr 1.1fr 1.1fr;
+  grid-template-columns: 1.2fr 1.1fr 2.2fr;
   gap: 3rem;
+}
+
+/* Kontakt og genveje */
+.footer-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  min-width: 0;
 }
 
 /* Logo og brand */
@@ -459,6 +548,12 @@ main {
   font-weight: var(--font-bold);
   text-decoration: none;
   margin-bottom: 1.5rem;
+}
+
+.footer-logo img,
+.footer-logo-ikon {
+  height: 64px;
+  width: auto;
 }
 
 /* Footer tekstfarver */
@@ -580,8 +675,17 @@ main {
 
 .footer-bottom-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1rem 1.5rem;
+}
+
+/* Til toppen placeres på sin egen linje */
+.footer-bottom-links .back-to-top {
+  flex-basis: 100%;
+  width: fit-content;
+  justify-self: flex-start;
+  opacity: 1;
 }
 
 .back-to-top {
@@ -591,19 +695,11 @@ main {
   white-space: nowrap;
 }
 
-.footer-bottom-links .back-to-top {
-  opacity: 1;
-}
-
 /* Privatlivspolitik og cookies */
 .footer-bottom-links a:not(.back-to-top) {
   opacity: 0.5;
 }
 
-/* Til toppen */
-.footer-bottom-links .back-to-top {
-  opacity: 1;
-}
 /* Skjult label, som stadig kan læses af skærmlæsere */
 .visually-hidden {
   position: absolute;
@@ -619,38 +715,126 @@ main {
 
 /* ------------------------------------------------
    8. RESPONSIVT LAYOUT
-   Header på mobil
+   Header på tablet og mobil
    ------------------------------------------------ */
 
-@media (max-width: 767px) {
-  /* Header */
-  .header-container {
-    padding: 0.8rem 1.25rem;
-  }
-
+/* Under 1200 px er der ikke plads til hele menuen,
+   så den ligger i burgermenuen i stedet */
+@media (max-width: 1200px) {
   .navigation {
     display: none;
   }
 
-  .header-actions .button-secondary {
-    display: none;
-  }
-
-  .header-logo {
-    font-size: 1.25rem;
-  }
-
-  /* Mobilnavigation */
-  .burger-navigation {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-    padding: 1.5rem 2rem;
-    background-color: var(--moerkeblaa);
+  .header-actions {
+    margin-left: auto;
   }
 
   .menu-button {
     display: flex;
+  }
+
+  /* Burgermenuen som i prototypen: én lang liste med streger og pile */
+  .burger-navigation {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.5rem 1.25rem 1.5rem;
+  }
+
+  .burger-navigation a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .burger-navigation a::after {
+    content: "›";
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Header */
+  .header-container {
+    padding: 0.5rem 1rem;
+  }
+
+  .header-logo {
+    gap: 0.5rem;
+  }
+
+  .header-eyebrow {
+    margin-left: 0.5rem;
+  }
+
+  .header-logo img,
+  .header-logo-ikon {
+    height: 36px;
+  }
+
+  .header-logo span,
+  .header-logo-tekst,
+  .header-eyebrow {
+    padding-left: 0.5rem;
+    font-size: 0.5625rem; /* 9 px */
+  }
+
+  .header-actions {
+    gap: 0.4rem;
+    padding: 0;
+  }
+
+  /* Små knapper i headeren, så logo, knapper og menu kan være der */
+  .header-actions .button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.65rem;
+  }
+
+  /* Mobilnavigation */
+  .burger-navigation {
+    background-color: var(--moerkeblaa);
+  }
+
+  .burger-navigation a {
+    font-size: 0.875rem;
+  }
+
+  /* Hero på undersider: samme højde på alle sider, indholdet i midten */
+  .hero-subpage {
+    min-height: 291px;
+  }
+
+  .hero-container {
+    padding: 2rem 1rem 2.5rem;
+  }
+
+  /* Brødteksten i hero må ikke gå hele vejen over */
+  .hero .lead {
+    max-width: 300px;
+  }
+
+  /* Prikmønstre */
+  .pattern-section::before,
+  .pattern-section::after {
+    height: 30px;
+  }
+
+  /* Knapper */
+  .button-hero,
+  .button-standard,
+  .button-standard-arrow {
+    height: 28px;
+    padding: 0 12px;
+    font-size: 0.6875rem; /* 11 px */
+  }
+
+  .button-card,
+  .button-card-arrow {
+    height: 22px;
+    padding: 0 10px;
+    font-size: 0.5625rem; /* 9 px */
   }
 
   /* Footer på mobil */
@@ -664,10 +848,16 @@ main {
     gap: 2.5rem;
     padding: 0 1.25rem;
   }
-  /* 
-    .footer-logo img {
-      margin-bottom: 1rem;
-    } */
+
+  /* Kontakt og genveje på mobil */
+  .footer-info {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .footer-contact a {
+    overflow-wrap: anywhere;
+  }
 
   .footer-social {
     margin-top: 2rem;
@@ -694,8 +884,19 @@ main {
     align-items: flex-start;
   }
 
+  /* Footer bundlinje – mobil */
   .footer-bottom-links {
-    flex-wrap: wrap;
-    gap: 1rem;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem 1.5rem;
+  }
+
+  .footer-bottom-links .back-to-top {
+    grid-column: 1 / -1;
+    width: fit-content;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.875rem;
   }
 }
