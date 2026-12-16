@@ -20,13 +20,14 @@
    1. FÆLLES FOR SIDEN
    ------------------------------------------------ */
 
-/* Afstand under eyebrow og overskrift */
-.eyebrow {
-  margin-bottom: var(--afstand-xs);
+/* 24 px mellem eyebrow, overskrift, tekst og indhold */
+.eyebrow,
+h2 {
+  margin-bottom: 24px;
 }
 
-h2 {
-  margin-bottom: var(--afstand-sm);
+.section .lead {
+  margin-bottom: 24px;
 }
 
 /* Ikonet foran overskrifterne på kortene */
@@ -40,16 +41,27 @@ h2 {
    2. HERO
    ------------------------------------------------ */
 
+/* Hero er 592 px høj som i prototypen */
+.hero-subpage {
+  min-height: 592px;
+}
+
+/* 20 px mellem slogan, overskrift og brødtekst */
+.hero .haandskrift,
 .hero h1 {
-  margin-bottom: var(--afstand-sm);
+  margin-bottom: 20px;
+}
+
+.hero .lead {
+  margin-bottom: 0;
 }
 
 /* Knapperne i hero står på række */
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--afstand-sm);
-  margin-top: var(--afstand-md);
+  gap: 16px;
+  margin-top: 32px;
 }
 
 /* ------------------------------------------------
@@ -61,8 +73,8 @@ h2 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: start; /* kun det åbne kort bliver højere */
-  gap: var(--afstand-md);
-  margin-top: var(--afstand-md);
+  gap: 24px;
+  margin-top: 24px;
 }
 
 .behandling-card {
@@ -70,7 +82,7 @@ h2 {
   flex-direction: column;
   align-items: flex-start;
   gap: var(--afstand-xs);
-  padding: var(--afstand-md);
+  padding: 32px;
   border-radius: var(--radius-mellem);
 }
 
@@ -85,7 +97,7 @@ h2 {
 }
 
 .behandling-card .laes-mere-knap {
-  margin-top: var(--afstand-xs);
+  margin-top: 16px;
 }
 
 /* Åbent kort på desktop: den lange tekst erstatter den korte */
@@ -98,12 +110,12 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--afstand-md);
-  margin-top: var(--afstand-lg);
+  gap: 32px;
+  margin-top: 40px;
 }
 
 .behandling-afslutning p {
-  max-width: 720px;
+  max-width: 986px;
   margin-bottom: 0;
 }
 
@@ -149,8 +161,8 @@ h2 {
   position: relative;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: var(--afstand-sm);
-  margin-top: var(--afstand-lg);
+  gap: 16px;
+  margin-top: 40px;
   list-style: none;
 }
 
@@ -203,21 +215,37 @@ h2 {
 .kontakt-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--afstand-lg);
+  gap: 64px;
+}
+
+/* 20 px mellem alt i venstre kolonne */
+.kontakt-tekst {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.kontakt-tekst > * {
+  margin: 0;
 }
 
 .kontakt-mail {
   display: inline-block;
   font-weight: var(--font-semibold);
-  margin-bottom: var(--afstand-md);
+  padding-bottom: 20px;
 }
 
 .kontakt-foto {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 568 / 430;
   object-fit: cover;
   border-radius: var(--radius-mellem);
-  margin-bottom: var(--afstand-sm);
+}
+
+/* Den orange tekst under billedet */
+.kontakt-akut a {
+  color: inherit;
 }
 
 /* Formularen */
@@ -225,7 +253,8 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--afstand-md);
+  gap: 24px;
+  padding-top: 37px;
 }
 
 .anonym-valg {
@@ -245,14 +274,14 @@ h2 {
 .formular-raekke {
   display: flex;
   flex-direction: column;
-  gap: var(--afstand-md);
+  gap: 24px;
   width: 100%;
 }
 
 .formular-felt {
   display: flex;
   flex-direction: column;
-  gap: var(--afstand-xs);
+  gap: 6px;
   width: 100%;
 }
 
@@ -298,8 +327,8 @@ h2 {
 .akut-grid {
   display: grid;
   grid-template-columns: 467fr 414fr 270fr;
-  gap: var(--afstand-md);
-  margin-top: var(--afstand-md);
+  gap: 24px;
+  margin-top: 24px;
 }
 
 /* Ikon og titel på første linje, teksten under */
@@ -310,7 +339,7 @@ h2 {
   column-gap: var(--afstand-xs);
   row-gap: var(--afstand-xs);
   min-height: 213px;
-  padding: var(--afstand-md);
+  padding: 32px;
   border-radius: var(--radius-mellem);
 }
 
@@ -357,24 +386,66 @@ h2 {
    ------------------------------------------------ */
 
 @media (max-width: 767px) {
+  /* Luft i sektionerne som i prototypen */
   .section {
-    padding-top: var(--afstand-lg);
-    padding-bottom: var(--afstand-lg);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  /* Sektionerne med prikker har lidt mere luft */
+  .pattern-section {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
+  /* 12 px mellem eyebrow, overskrift, tekst og indhold */
+  .eyebrow,
+  h2 {
+    margin-bottom: 12px;
+  }
+
+  .section .lead {
+    margin-bottom: 12px;
+  }
+
+  .hero-subpage {
+    min-height: 291px;
+  }
+
+  /* Hero: 14 px mellem linjerne og lidt mere over knapperne */
+  .hero .haandskrift,
+  .hero h1 {
+    margin-bottom: 14px;
+  }
+
+  .hero .lead {
+    margin-bottom: 0;
   }
 
   .hero-buttons {
-    margin-top: var(--afstand-sm);
+    gap: 14px;
+    margin-top: 26px;
   }
 
   /* Behandlingskort – to kolonner */
   .behandling-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--afstand-xs);
+    margin-top: 0;
   }
 
   .behandling-card {
     gap: 6px;
     padding: 12px;
+    border-radius: 12px;
+  }
+
+  .behandling-card .card-heading {
+    font-size: 0.75rem;
+  }
+
+  .behandling-card .laes-mere-knap {
+    margin-top: 4px;
   }
 
   .behandling-card .card-icon {
@@ -390,12 +461,13 @@ h2 {
   .behandling-afslutning {
     flex-direction: column;
     align-items: flex-start;
-    margin-top: var(--afstand-md);
+    gap: 14px;
+    margin-top: 28px;
   }
 
   /* Vores proces – trin som rækker */
   .gratis-badge {
-    top: -1rem;
+    top: -1.375rem;
     width: 60px;
     height: 60px;
   }
@@ -411,7 +483,7 @@ h2 {
   .proces-trin {
     grid-template-columns: 1fr;
     gap: var(--afstand-xs);
-    margin-top: var(--afstand-sm);
+    margin-top: 0;
   }
 
   .proces-trin::before {
@@ -422,7 +494,7 @@ h2 {
     flex-direction: row;
     gap: 12px;
     padding: var(--afstand-xs) 12px;
-    border-radius: var(--radius-mellem);
+    border-radius: 12px;
     background-color: var(--kort-blaa);
     text-align: left;
   }
@@ -451,11 +523,19 @@ h2 {
   /* Kontaktformular – uden billede på mobil */
   .kontakt-container {
     grid-template-columns: 1fr;
-    gap: var(--afstand-sm);
+    gap: 12px;
+  }
+
+  .kontakt-tekst {
+    gap: 6px;
   }
 
   .kontakt-mail {
-    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .kontakt-formular {
+    padding-top: 0;
   }
 
   .kontakt-foto,
@@ -464,7 +544,7 @@ h2 {
   }
 
   .kontakt-formular {
-    gap: var(--afstand-sm);
+    gap: 10px;
   }
 
   /* Navn og e-mail står ved siden af hinanden */
@@ -487,6 +567,7 @@ h2 {
   .akut-grid {
     grid-template-columns: 1fr;
     gap: var(--afstand-xs);
+    margin-top: 0;
   }
 
   .akut-card {
@@ -495,6 +576,7 @@ h2 {
     gap: 12px;
     min-height: 0;
     padding: var(--afstand-xs) 12px;
+    border-radius: 12px;
     background-color: var(--kort-blaa);
   }
 

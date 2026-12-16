@@ -33,25 +33,27 @@
 
             <!-- Logo -->
             <a href="index.html" class="header-logo">
-                TFDI
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
             </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
             <!-- Navigation -->
             <nav class="navigation">
                 <a href="behandling.html">Brug for hjælp</a>
                 <a href="faggrupper.html">Faggrupper</a>
                 <a href="historier.html" aria-current="page">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html">Events</a>
                 <a href="om-tfdi.html">Om os</a>
             </nav>
 
             <!-- Knapper og ikoner -->
             <div class="header-actions">
-                <a href="akut_hjaelp.html" class="button button-orange">Akut hjælp</a>
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
                 <a href="stoet.html" class="button button-lyseblaa">Støt</a>
-
-                <button class="search-button" aria-label="Søg">
-
-                    <!-- Søgeikon indsættes senere -->
-                </button>
 
                 <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
                     <span></span>
@@ -64,12 +66,17 @@
 
         <!-- MOBILNAVIGATION -->
         <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
             <a href="behandling.html">Brug for hjælp</a>
             <a href="faggrupper.html">Faggrupper</a>
-            <a href="historier.html" aria-current="page">Historier</a>
+            <a href="historier.html" aria-current="page">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
             <a href="om-tfdi.html">Om os</a>
         </nav>
     </header>
+
 
 
 
@@ -551,70 +558,124 @@
 
     <!-- FOOTER -->
     <footer class="footer" id="footer">
+
         <div class="footer-container">
 
-            <!-- Logo og beskrivelse -->
+            <!-- LOGO OG BRAND -->
             <div class="footer-brand">
+
                 <a href="index.html" class="footer-logo">
-                    LOGO HER
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
                 </a>
 
                 <h3>Tak for din indsats</h3>
-                <p>Vi arbejder for dem, der hver dag passer på Danmark.</p>
 
-                <div class="footer-social">
-                    <h4>Følg os</h4>
-                    <div class="social-links">
-                        <a href="#" aria-label="Instagram">IG</a>
-                        <a href="#" aria-label="Facebook">FB</a>
-                        <a href="#" aria-label="LinkedIn">IN</a>
-                    </div>
-                </div>
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
             </div>
 
-            <!-- Kontakt -->
-            <div class="footer-contact">
-                <h3>Kontakt</h3>
-                <a href="mailto:info@takfordinindsats.dk">info@takfordinindsats.dk</a>
-                <a href="mailto:behandling@takfordinindsats.dk">behandling@takfordinindsats.dk</a>
-                <p>Gælder for hele Danmark</p>
-            </div>
 
-            <!-- Genveje -->
-            <div class="footer-links">
-                <h3>Genveje</h3>
-                <a href="behandling.html">Brug for hjælp</a>
-                <a href="viden.html">Viden</a>
-                <a href="stoet.html">Støt os</a>
-                <a href="oekonomi.html">Økonomi og regnskab</a>
-            </div>
-
-            <!-- Nyhedsbrev -->
+            <!-- NYHEDSBREV -->
             <div class="footer-newsletter">
+
                 <h3>Nyhedsbrev</h3>
-                <p>Få nyheder og viden direkte i din indbakke.</p>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
 
                 <form class="newsletter-form">
+
                     <label for="newsletter-email" class="visually-hidden">
                         Din e-mail
                     </label>
+
                     <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
-                    <button type="submit">Tilmeld</button>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
                 </form>
+
+            </div>
+
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
             </div>
 
         </div>
 
-        <!-- Bundlinje -->
+
+        <!-- BUNDLINJE -->
         <div class="footer-bottom">
-            <p>CVR-nr: 44823616 · © 2026 Tak for din indsats. Alle rettigheder forbeholdes.</p>
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
 
             <div class="footer-bottom-links">
+
                 <a href="privatlivspolitik.html">Privatlivspolitik</a>
                 <a href="cookies.html">Cookies</a>
                 <a href="#top" class="back-to-top">Til toppen ↑</a>
+
             </div>
+
         </div>
+
     </footer>
 
 </body>

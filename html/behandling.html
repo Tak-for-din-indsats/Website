@@ -33,25 +33,27 @@
 
             <!-- Logo -->
             <a href="index.html" class="header-logo">
-                TFDI
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
             </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
             <!-- Navigation -->
             <nav class="navigation">
                 <a href="behandling.html" aria-current="page">Brug for hjælp</a>
                 <a href="faggrupper.html">Faggrupper</a>
                 <a href="historier.html">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html">Events</a>
                 <a href="om-tfdi.html">Om os</a>
             </nav>
 
             <!-- Knapper og ikoner -->
             <div class="header-actions">
-                <a href="akut_hjaelp.html" class="button button-orange">Akut hjælp</a>
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
                 <a href="stoet.html" class="button button-lyseblaa">Støt</a>
-
-                <button class="search-button" aria-label="Søg">
-
-                    <!-- Søgeikon indsættes senere -->
-                </button>
 
                 <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
                     <span></span>
@@ -64,9 +66,13 @@
 
         <!-- MOBILNAVIGATION -->
         <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
             <a href="behandling.html" aria-current="page">Brug for hjælp</a>
             <a href="faggrupper.html">Faggrupper</a>
-            <a href="historier.html">Historier</a>
+            <a href="historier.html">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
             <a href="om-tfdi.html">Om os</a>
         </nav>
     </header>
@@ -85,15 +91,15 @@
 
                     <p class="haandskrift">Du skal ikke stå alene.</p>
 
-                    <h1>Brug for hjælp?</h1>
+                    <h1>Brug for<br>hjælp?</h1>
 
                     <p class="lead tekst-hvid">
-                        Vi hjælper frontpersonale og deres familier med behandling og støtte. Hurtigt, uden ventetid,
-                        af folk der kender din hverdag, og det er helt gratis for dig.
+                        Vi giver gratis behandling og støtte til dig og dine pårørende. Du kommer hurtigt i gang
+                        og taler med folk, der selv kender til livet i uniform.
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="#faa-hjaelp-nu" class="button button-hero button-orange">Få hjælp nu</a>
+                        <a href="#kontakt" class="button button-hero button-orange">Få hjælp</a>
                         <a href="#kontakt" class="button button-hero button-lyseblaa">Kontakt os</a>
                     </div>
 
@@ -218,8 +224,10 @@
                 <!-- Afslutning -->
                 <div class="behandling-afslutning">
                     <p class="tekst-moerkeblaa">
-                        Du kan selv vælge, hvem du vil gå hos, eller få hjælp til at finde den rette behandler.
-                        <br>Har du brug for noget andet, finder vi en løsning sammen.
+                        Du kan selv vælge, hvilken behandler du vil gå hos, eller få hjælp til at finde den rette
+                        behandler.
+                        Vi har et stort netværk af dygtige behandlere inden for området. Har du brug for noget andet,
+                        finder vi en løsning sammen.
                     </p>
 
                     <a href="#kontakt" class="button button-standard button-orange">Få hjælp</a>
@@ -264,7 +272,7 @@
                         <span class="trin-nummer bg-moerkeblaa tekst-hvid">2</span>
                         <div class="trin-tekst">
                             <h3 class="tekst-hvid">Vi lytter</h3>
-                            <p class="lille-tekst tekst-hvid">En samtale med en, der kender din hverdag.</p>
+                            <p class="lille-tekst tekst-hvid">En samtale med en, der kender til din hverdag.</p>
                         </div>
                     </li>
 
@@ -315,9 +323,9 @@
 
                     <img src="../images/billeder/brug-for-hjaelp-baggrund.webp" alt="" class="kontakt-foto">
 
-                    <p class="kontakt-akut tekst-moerkeblaa">
-                        <strong class="tekst-orange">Kan det ikke vente?</strong><br>
-                        Ring 112, lægevagten eller Livslinien på 70 201 201.
+                    <p class="kontakt-akut tekst-orange">
+                        Kan det ikke vente? Vi svarer så hurtigt, vi kan, men vi er ikke en akuttelefon.
+                        <a href="#faa-hjaelp-nu">Her kan du få hjælp med det samme.</a>
                     </p>
 
                 </div>
@@ -371,9 +379,9 @@
 
             <div class="container">
 
-                <p class="eyebrow tekst-orange">Akut hjælp</p>
+                <p class="eyebrow tekst-orange">Brug for hjælp med det samme?</p>
 
-                <h2 class="tekst-hvid">Få hjælp nu</h2>
+                <h2 class="tekst-hvid">Andre steder, du kan få hjælp</h2>
 
                 <p class="lead tekst-hvid">
                     Kan det ikke vente? Vi svarer så hurtigt, vi kan, men vi er ikke en akuttelefon.
@@ -431,70 +439,124 @@
 
     <!-- FOOTER -->
     <footer class="footer" id="footer">
+
         <div class="footer-container">
 
-            <!-- Logo og beskrivelse -->
+            <!-- LOGO OG BRAND -->
             <div class="footer-brand">
+
                 <a href="index.html" class="footer-logo">
-                    LOGO HER
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
                 </a>
 
                 <h3>Tak for din indsats</h3>
-                <p>Vi arbejder for dem, der hver dag passer på Danmark.</p>
 
-                <div class="footer-social">
-                    <h4>Følg os</h4>
-                    <div class="social-links">
-                        <a href="#" aria-label="Instagram">IG</a>
-                        <a href="#" aria-label="Facebook">FB</a>
-                        <a href="#" aria-label="LinkedIn">IN</a>
-                    </div>
-                </div>
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
             </div>
 
-            <!-- Kontakt -->
-            <div class="footer-contact">
-                <h3>Kontakt</h3>
-                <a href="mailto:info@takfordinindsats.dk">info@takfordinindsats.dk</a>
-                <a href="mailto:behandling@takfordinindsats.dk">behandling@takfordinindsats.dk</a>
-                <p>Gælder for hele Danmark</p>
-            </div>
 
-            <!-- Genveje -->
-            <div class="footer-links">
-                <h3>Genveje</h3>
-                <a href="behandling.html">Brug for hjælp</a>
-                <a href="viden.html">Viden</a>
-                <a href="stoet.html">Støt os</a>
-                <a href="oekonomi.html">Økonomi og regnskab</a>
-            </div>
-
-            <!-- Nyhedsbrev -->
+            <!-- NYHEDSBREV -->
             <div class="footer-newsletter">
+
                 <h3>Nyhedsbrev</h3>
-                <p>Få nyheder og viden direkte i din indbakke.</p>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
 
                 <form class="newsletter-form">
+
                     <label for="newsletter-email" class="visually-hidden">
                         Din e-mail
                     </label>
+
                     <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
-                    <button type="submit">Tilmeld</button>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
                 </form>
+
+            </div>
+
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
             </div>
 
         </div>
 
-        <!-- Bundlinje -->
+
+        <!-- BUNDLINJE -->
         <div class="footer-bottom">
-            <p>CVR-nr: 44823616 · © 2026 Tak for din indsats. Alle rettigheder forbeholdes.</p>
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
 
             <div class="footer-bottom-links">
+
                 <a href="privatlivspolitik.html">Privatlivspolitik</a>
                 <a href="cookies.html">Cookies</a>
                 <a href="#top" class="back-to-top">Til toppen ↑</a>
+
             </div>
+
         </div>
+
     </footer>
 
 </body>
