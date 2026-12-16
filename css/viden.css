@@ -1,0 +1,187 @@
+/* ==============================
+   HERO – WATERMARK
+   ============================== */
+
+/* Holder watermarket bag heroens indhold
+   og inden for sektionens kanter. */
+.hero-subpage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Henter watermarket fra images/grafik
+   og placerer det i højre side af heroen. */
+.hero-subpage::after {
+  content: "";
+  position: absolute;
+
+  top: 40px;
+  right: -5%;
+
+  height: 110%;
+  width: auto;
+  aspect-ratio: 960 / 733;
+
+  background-image: url("../images/grafik/watermark.webp");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  opacity: 0.4;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Tilpasser watermarket på mobil. */
+@media (max-width: 767px) {
+  .hero-subpage::after {
+    width: 85%;
+    height: auto;
+    right: -20%;
+  }
+}
+
+/* ==============================
+   KAN DU GENKENDE DET?
+   ============================== */
+
+/* ==============================
+   KAN DU GENKENDE DET?
+   ============================== */
+
+/* Afstand fra general.css.
+   Baggrund og prikmønstre tilføjes via HTML. */
+.symptom-section {
+  padding: var(--afstand-xl) 0;
+}
+
+/* Samler og centrerer indholdet.
+   Maksimal bredde og afstand fra general.css. */
+.symptom-container {
+  width: 85%;
+  max-width: var(--max-bredde);
+  margin-inline: auto;
+
+  display: grid;
+  gap: var(--afstand-sm);
+}
+
+/* Versaler og bogstavafstand.
+   Typografi og farve hentes via HTML-klasser. */
+.symptom-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Overskriftens typografi og afstand
+   tager udgangspunkt i general.css. */
+.symptom-content h2 {
+  font-size: var(--h2);
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Fjerner ekstra afstand under brødteksten,
+   da grid styrer afstanden til infoboksen. */
+.symptom-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Afrunding fra general.css.
+   Gradienten tilføjes via HTML. */
+.symptom-graphic {
+  border-radius: var(--radius-mellem);
+  overflow: hidden;
+}
+
+/* Gør SVG-illustrationen responsiv. */
+#symptom-map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Kompakt infoboks med afstand og afrunding
+   fra general.css. Indhold hentes fra Supabase. */
+.symptom-info {
+  padding: var(--afstand-sm);
+  border-radius: var(--radius-lille);
+}
+
+/* Lille afstand mellem titel og beskrivelse. */
+.symptom-info h3 {
+  margin-bottom: 0.25rem;
+}
+
+/* Responsiv skriftstørrelse fra general.css. */
+.symptom-info p {
+  margin: 0;
+  font-size: var(--lille-tekst);
+}
+
+/* SYMPTOMKORT – DESKTOP */
+
+@media (min-width: 768px) {
+  /* To kolonner og fire rækker.
+     Første og sidste række skaber lige meget
+     luft over og under venstre kolonne. */
+  .symptom-container {
+    grid-template-columns: 1fr 1.2fr;
+    grid-template-rows: 1fr auto auto 1fr;
+
+    grid-template-areas:
+      ". graphic"
+      "content graphic"
+      "info graphic"
+      ". graphic";
+
+    column-gap: var(--afstand-lg);
+  }
+
+  /* Placerer introduktionen til venstre. */
+  .symptom-content {
+    grid-area: content;
+  }
+
+  /* Tilpasser overskriften til kolonnens bredde
+     med den globale h2-størrelse som maksimum. */
+  .symptom-content h2 {
+    font-size: clamp(1.5rem, 3vw, var(--h2));
+  }
+
+  /* Illustrationen fylder alle fire rækker. */
+  .symptom-graphic {
+    grid-area: graphic;
+    align-self: center;
+  }
+
+  /* Placerer infoboksen under introduktionen. */
+  .symptom-info {
+    grid-area: info;
+  }
+}
+
+/* ==============================
+   BELASTNINGSREAKTIONER
+   ============================== */
+
+/* ==============================
+   ALARMBEREDSKAB
+   ============================== */
+
+/* ==============================
+   PTSD
+   ============================== */
+
+/* ==============================
+   FÆLLESSKAB
+   ============================== */
+
+/* ==============================
+   URO
+   ============================== */
+
+/* ==============================
+   CTA
+   ============================== */
