@@ -28,30 +28,35 @@
 <body>
 
     <!-- HEADER -->
+    <!-- HEADER – genbrugt fra index.html.
+     Styling fra layout.css og menu fra main.js. -->
     <header class="header" id="top">
         <div class="header-container">
 
             <!-- Logo -->
             <a href="index.html" class="header-logo">
-                TFDI
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
             </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
 
             <!-- Navigation -->
             <nav class="navigation">
                 <a href="behandling.html">Brug for hjælp</a>
                 <a href="faggrupper.html">Faggrupper</a>
                 <a href="historier.html">Historier</a>
+                <a href="viden.html" aria-current="page">Viden</a>
+                <a href="events.html">Events</a>
                 <a href="om-tfdi.html">Om os</a>
             </nav>
 
             <!-- Knapper og ikoner -->
             <div class="header-actions">
-                <a href="akut_hjaelp.html" class="button button-orange">Akut hjælp</a>
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
                 <a href="stoet.html" class="button button-lyseblaa">Støt</a>
-
-                <button class="search-button" aria-label="Søg">
-                    <!-- Søgeikon indsættes senere -->
-                </button>
 
                 <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
                     <span></span>
@@ -64,9 +69,13 @@
 
         <!-- MOBILNAVIGATION -->
         <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
             <a href="behandling.html">Brug for hjælp</a>
             <a href="faggrupper.html">Faggrupper</a>
-            <a href="historier.html">Historier</a>
+            <a href="historier.html">Personlige historier</a>
+            <a href="viden.html" aria-current="page">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
             <a href="om-tfdi.html">Om os</a>
         </nav>
     </header>
@@ -75,33 +84,38 @@
     <main>
 
         <!-- HERO – VIDEN -->
+        <!-- HERO – fælles layout fra layout.css.
+         Tekster fra den nyeste Figma-prototype. -->
         <section class="hero hero-subpage">
 
             <div class="hero-container">
-
                 <div class="hero-content">
 
-                    <p class="haandskrift">Du er ikke alene.</p>
+                    <p class="haandskrift">
+                        Kroppen siger fra, før hovedet gør.
+                    </p>
 
                     <h1>Viden</h1>
 
                     <p class="lead tekst-hvid">
-                        Bliv klogere på symptomer, belastningsreaktioner
-                        og kroppens reaktioner.
+                        Belastningsreaktioner og PTSD kan vise sig i
+                        både krop, hovedet og adfærd.
+                        Her kan du læse om tegnene.
                     </p>
 
                     <div class="hero-buttons">
+
                         <a href="behandling.html" class="button button-hero button-orange">
                             Få hjælp
                         </a>
 
                         <a href="#symptomer" class="button button-hero button-lyseblaa">
-                            Læs mere
+                            Se tegnene
                         </a>
+
                     </div>
 
                 </div>
-
             </div>
 
         </section>
@@ -150,112 +164,822 @@
         </section>
 
         <!-- SECTION: KROP, HOVED OG ADFÆRD -->
-        <section class="reaktioner-section bg-gradient-blaa-orange">
+        <!-- Gradient og tekstfarve fra general.css. -->
+        <section class="reaktioner-section bg-gradient-blaa-orange tekst-hvid">
+            <div class="reaktioner-container">
 
+                <!-- Overskrifter med global typografi. -->
+                <p class="eyebrow">Tegn at være opmærksom på</p>
+                <h2>Krop, hovedet og adfærd</h2>
+
+                <!-- Responsivt grid med tre symptomkategorier. -->
+                <div class="grid-3-1">
+
+                    <!-- KROPPEN -->
+                    <article class="reaktioner-card bg-kort-blaa">
+
+                        <!-- Genbrugt SVG fra gruppens grafikmappe,
+                         tilpasset med orange farve. -->
+                        <img src="../images/grafik/ikon-radio-valgt-orange.svg" class="reaktioner-cirkel" alt="">
+
+                        <div class="reaktioner-content">
+                            <h3>Kroppen</h3>
+
+                            <ul>
+                                <li>Søvnproblemer og mareridt</li>
+                                <li>Hjertebanken og uro i kroppen</li>
+                                <li>Konstant træthed</li>
+                                <li>Spændinger og smerter</li>
+                                <li>Lydfølsomhed</li>
+                                <li>Alarmberedskab i hverdagen</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+                    <!-- HOVEDET -->
+                    <article class="reaktioner-card bg-kort-blaa">
+
+                        <img src="../images/grafik/ikon-radio-valgt-orange.svg" class="reaktioner-cirkel" alt="">
+
+                        <div class="reaktioner-content">
+                            <h3>Hovedet</h3>
+
+                            <ul>
+                                <li>Tankemylder</li>
+                                <li>Koncentrationsbesvær</li>
+                                <li>Hukommelsen svigter</li>
+                                <li>Billeder der dukker op igen</li>
+                                <li>Skyld og skam</li>
+                                <li>Hovedet føles fyldt op</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+                    <!-- ADFÆRDEN -->
+                    <article class="reaktioner-card bg-kort-blaa">
+
+                        <img src="../images/grafik/ikon-radio-valgt-orange.svg" class="reaktioner-cirkel" alt="">
+
+                        <div class="reaktioner-content">
+                            <h3>Adfærden</h3>
+
+                            <ul>
+                                <li>Kortere lunte og vrede</li>
+                                <li>Isolation fra familie og venner</li>
+                                <li>Undgår steder og situationer</li>
+                                <li>Mere alkohol eller medicin</li>
+                                <li>Mister lysten til det, du plejede</li>
+                                <li>Arbejder for meget for at holde tankerne væk</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+                </div>
+            </div>
         </section>
+
 
 
         <!-- SECTION: KROPPENS ALARMBEREDSKAB -->
-        <section class="alarmberedskab-section bg-creme">
+        <section class="alarmberedskab-section bg-creme tekst-moerkeblaa pattern-section pattern-orange">
+            <div class="alarmberedskab-container">
 
+                <!-- Introduktion til nervesystemet. -->
+                <div class="alarmberedskab-intro">
+                    <p class="eyebrow tekst-orange">Nervesystemet</p>
+                    <h2>Kroppens alarmberedskab</h2>
+                    <p>
+                        Når hjernen opfanger fare, slår den alarm på en brøkdel
+                        af et sekund. Det sker automatisk og helt uden om tankerne,
+                        så kroppen kan reagere, før du når at overveje noget.
+                    </p>
+                </div>
+
+                <!-- Genanvendeligt grid med nervesystemets tre tilstande. -->
+                <div class="grid-3-1">
+
+                    <article class="alarmberedskab-card bg-moerkeblaa tekst-hvid">
+                        <span class="alarmberedskab-nummer">1</span>
+
+                        <div class="alarmberedskab-content">
+                            <h3>Ro og overblik</h3>
+                            <p>
+                                Når du føler dig tryg, kan du tænke klart, være til
+                                stede og mærke forbindelsen til andre. Kroppen kan
+                                restituere, sove og fordøje.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="alarmberedskab-card bg-moerkeblaa tekst-hvid">
+                        <span class="alarmberedskab-nummer">2</span>
+
+                        <div class="alarmberedskab-content">
+                            <h3>Kamp eller flugt</h3>
+                            <p>
+                                Ved fare aktiveres det sympatiske nervesystem.
+                                Hjertet slår hurtigere, vejrtrækningen bliver
+                                overfladisk, musklerne spændes, og stresshormoner
+                                som adrenalin gør kroppen klar til handling.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="alarmberedskab-card bg-moerkeblaa tekst-hvid">
+                        <span class="alarmberedskab-nummer">3</span>
+
+                        <div class="alarmberedskab-content">
+                            <h3>Frys og lukke ned</h3>
+                            <p>
+                                Hvis kamp eller flugt ikke er muligt, kan kroppen
+                                gå i stå. Man kan føle sig lammet, tom, fjern
+                                eller følelsesløs. Det er også en beskyttelse.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Informationsboks med uddybende forklaring. -->
+                <div class="alarmberedskab-info bg-lyseblaa">
+                    <p class="eyebrow tekst-orange">Vigtigt at forstå</p>
+                    <h3>Systemet kender ikke forskel</h3>
+
+                    <p>
+                        Hjernens alarm skelner ikke mellem en fare, der er reel,
+                        og en, der blot opleves sådan. En lyd, en lugt eller et syn,
+                        der minder om en voldsom hændelse, kan sætte gang i præcis
+                        den samme reaktion som dengang. Efter traumer kan alarmen
+                        blive ekstra følsom og blive ved med at gå i gang,
+                        længe efter at faren er ovre.
+                    </p>
+
+                    <p>
+                        <strong>
+                            Det er ikke svaghed. Det er et system, der forsøger
+                            at passe på dig. Den gode nyhed er, at nervesystemet
+                            kan lære at finde ro igen, og at behandling virker.
+                        </strong>
+                    </p>
+                </div>
+
+            </div>
         </section>
-
 
         <!-- SECTION: BELASTNINGSREAKTIONER OG PTSD -->
-        <section class="ptsd-section bg-gradient-blaa-lyseblaa">
+        <section class="ptsd-section bg-gradient-blaa-lyseblaa tekst-hvid">
+            <div class="viden-container">
 
+                <!-- Introduktion til belastningsreaktioner og PTSD. -->
+                <p class="eyebrow tekst-orange">Viden</p>
+                <h2>Hvad er belastningsreaktioner og PTSD?</h2>
+
+                <p class="viden-intro">
+                    Det er ikke et tegn på svaghed at blive påvirket.
+                    Det er en naturlig reaktion på unaturlige hændelser,
+                    og dit system reagerer præcis, som det er skabt til.
+                </p>
+
+                <!-- Responsivt grid med to informationskort. -->
+                <div class="grid-2-1">
+
+                    <article class="ptsd-card bg-moerkeblaa">
+                        <p class="eyebrow tekst-orange">
+                            Når presset bliver for stort
+                        </p>
+
+                        <h3>Belastningsreaktion</h3>
+
+                        <p>
+                            En belastningsreaktion er kroppens og psykens
+                            naturlige reaktion på voldsomme eller langvarige
+                            belastninger, fx dramatiske hændelser, trusler
+                            eller mange hårde vagter. For mange går
+                            reaktionerne over af sig selv, men nogle gange
+                            sætter de sig fast.
+                        </p>
+
+                        <ul>
+                            <li>Søvnproblemer, uro og træthed</li>
+                            <li>Irritation og kortere lunte</li>
+                            <li>Svært ved at koble af efter arbejde</li>
+                        </ul>
+                    </article>
+
+                    <article class="ptsd-card bg-moerkeblaa">
+                        <p class="eyebrow tekst-orange">
+                            Posttraumatisk belastningsreaktion
+                        </p>
+
+                        <h3>PTSD</h3>
+
+                        <p>
+                            PTSD kan opstå efter én eller flere traumatiske
+                            oplevelser, og symptomerne kan komme lang tid
+                            efter hændelsen. PTSD kan behandles, og jo
+                            tidligere man får hjælp, jo bedre.
+                        </p>
+
+                        <ul>
+                            <li>Genoplevelser og mareridt</li>
+                            <li>Undgår det, der minder om hændelsen</li>
+                            <li>Konstant alarmberedskab i kroppen</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION: DU ER IKKE ALENE / FÆLLESKAB-->
+        <section class="faellesskab-section bg-creme tekst-moerkeblaa pattern-section pattern-blue">
+            <div class="viden-container">
+
+                <!-- Introduktion til belastninger blandt frontpersonale. -->
+                <p class="eyebrow tekst-orange">Frontpersonale</p>
+                <h2>Du er ikke alene</h2>
+
+                <p class="viden-intro">
+                    Frontpersonale møder voldsomme hændelser langt oftere
+                    end de fleste. Belastningen kan komme fra én stor
+                    hændelse eller fra mange mindre, der hober sig op over tid.
+                </p>
+
+                <!-- Statistik i fire responsive kort. -->
+                <div class="grid-4-2">
+
+                    <article class="statistik-card bg-moerkeblaa tekst-hvid">
+                        <h3 class="statistik-tal tekst-orange">11,4 %</h3>
+                        <p>
+                            af fængselsbetjente, værkmestre og transportbetjente
+                            ansat i 2009 til 2019 har fået en diagnose for
+                            reaktion på svær belastning, herunder PTSD.
+                        </p>
+                        <p class="statistik-kilde">Kilde: VIVE</p>
+                    </article>
+
+                    <article class="statistik-card bg-moerkeblaa tekst-hvid">
+                        <h3 class="statistik-tal tekst-orange">3,0 %</h3>
+                        <p>
+                            af polititjenestemænd ansat i samme periode
+                            har fået en diagnose for reaktion på svær
+                            belastning, herunder PTSD.
+                        </p>
+                        <p class="statistik-kilde">Kilde: VIVE</p>
+                    </article>
+
+                    <article class="statistik-card bg-moerkeblaa tekst-hvid">
+                        <h3 class="statistik-tal tekst-orange">17 %</h3>
+                        <p>
+                            af udsendte danske soldater oplever,
+                            at de har fået varige psykiske mén
+                            af deres udsendelse.
+                        </p>
+                        <p class="statistik-kilde">Kilde: VIVE (tidl. SFI)</p>
+                    </article>
+
+                    <article class="statistik-card bg-moerkeblaa tekst-hvid">
+                        <h3 class="statistik-tal tekst-orange">1 ud af 3</h3>
+                        <p>
+                            af frontpersonale oplever stigma omkring
+                            at søge hjælp til psykiske problemer.
+                        </p>
+                        <p class="statistik-kilde">
+                            Kilde: International metaanalyse
+                        </p>
+                    </article>
+
+                </div>
+
+                <!-- Genbruger grid til tre uddybende informationskort. -->
+                <div class="grid-3-1 faellesskab-info">
+
+                    <article class="faellesskab-card bg-lyseblaa">
+                        <span class="faellesskab-ikon" aria-hidden="true"></span>
+
+                        <div>
+                            <h3>Det kan komme sent</h3>
+                            <p>
+                                Hos professionelle grupper som soldater og
+                                brandfolk kan PTSD udvikle sig mere end et
+                                halvt år efter hændelsen. Det kaldes forsinket PTSD.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faellesskab-card bg-lyseblaa">
+                        <span class="faellesskab-ikon" aria-hidden="true"></span>
+
+                        <div>
+                            <h3>Mange kommer sig</h3>
+                            <p>
+                                For de fleste går reaktionerne over af sig selv.
+                                For nogle sætter de sig fast i måneder eller år,
+                                og så er det vigtigt at få hjælp.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faellesskab-card bg-lyseblaa">
+                        <span class="faellesskab-ikon" aria-hidden="true"></span>
+
+                        <div>
+                            <h3>Behandling virker</h3>
+                            <p>
+                                Kognitiv terapi og EMDR er dokumenterede
+                                behandlinger af PTSD. Jo tidligere man får
+                                hjælp, jo bedre.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Samlede kildehenvisninger til sektionens indhold. -->
+                <p class="faellesskab-kilder">
+                    Kilder: VIVE, Psykiske belastningsreaktioner hos
+                    polititjenestemænd og fængselsbetjente (2020) og
+                    Danske hjemvendte soldater. Sundhed.dk, Lægehåndbogen
+                    og Patienthåndbogen om PTSD. Haugen m.fl. (2017),
+                    metaanalyse om stigma blandt frontpersonale.
+                </p>
+
+            </div>
         </section>
 
 
-        <!-- SECTION: DU ER IKKE ALENE -->
-        <section class="faellesskab-section bg-creme">
+        <!--SECTION: GENFIND ROEN -->
 
+        <section class="uro-section bg-gradient-blaa-orange tekst-hvid">
+            <div class="viden-container">
+
+                <p class="eyebrow tekst-orange">Nemme øvelser</p>
+                <h2>Genfind roen</h2>
+                <p>
+                    Fire øvelser, du kan lave hvor som helst.<br>
+                    De kan give ro i kroppen, når systemet larmer.
+                </p>
+
+                <!-- Slider med øvelser til at finde ro i kroppen. -->
+                <div class="viden-slider">
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">2 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Rolig vejrtrækning</h3>
+                        </div>
+
+                        <ol>
+                            <li>Træk vejret ind gennem næsen, mens du tæller til 4.</li>
+                            <li>Hold vejret, mens du tæller til 4.</li>
+                            <li>Pust langsomt ud gennem munden, mens du tæller til 6.</li>
+                            <li>Gentag 5 til 10 gange.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">3 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>5-4-3-2-1</h3>
+                        </div>
+
+                        <ol>
+                            <li>Se dig omkring og nævn 5 ting, du kan se.</li>
+                            <li>Mærk 4 ting, du rører ved.</li>
+                            <li>Lyt efter 3 lyde.</li>
+                            <li>Find 2 ting, du kan dufte, og 1, du kan smage.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Spænd og slip</h3>
+                        </div>
+
+                        <ol>
+                            <li>Træk skuldrene op mod ørerne og hold i 5 sekunder.</li>
+                            <li>Slip og mærk forskellen i 10 sekunder.</li>
+                            <li>Gør det samme med hænder, mave og ben.</li>
+                            <li>Slut med tre rolige vejrtrækninger.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">4 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Jordforbindelse</h3>
+                        </div>
+
+                        <ol>
+                            <li>Sæt fødderne fladt i gulvet.</li>
+                            <li>Mærk stolen eller underlaget under dig.</li>
+                            <li>Pres håndfladerne mod hinanden i 5 sekunder.</li>
+                            <li>Slip og træk vejret roligt.</li>
+                        </ol>
+                    </article>
+                    <!-- Ekstra øvelser til sliderens anden side. -->
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Rolig bevægelse</h3>
+                        </div>
+
+                        <ol>
+                            <li>Rejs dig op, og mærk fødderne mod gulvet.</li>
+                            <li>Rul langsomt skuldrene frem og tilbage.</li>
+                            <li>Gå lidt rundt i et roligt tempo.</li>
+                            <li>Mærk, hvordan kroppen føles bagefter.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Kropsscanning</h3>
+                        </div>
+
+                        <ol>
+                            <li>Sæt dig et sted, hvor du føler dig tryg.</li>
+                            <li>Ret opmærksomheden mod dine fødder.</li>
+                            <li>Flyt langsomt opmærksomheden op gennem kroppen.</li>
+                            <li>Læg mærke til, hvad du mærker, uden at ændre det.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">2 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>Find et holdepunkt</h3>
+                        </div>
+
+                        <ol>
+                            <li>Find en genstand i dine omgivelser.</li>
+                            <li>Læg mærke til dens farve, form og størrelse.</li>
+                            <li>Mærk dens overflade, hvis du kan.</li>
+                            <li>Ret opmærksomheden mod det sted, du er lige nu.</li>
+                        </ol>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa">
+                        <p class="viden-slider-meta tekst-orange">3 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-radio-valgt.svg" alt="">
+                            <h3>En pause til sanserne</h3>
+                        </div>
+
+                        <ol>
+                            <li>Find et sted med færre lyde og indtryk.</li>
+                            <li>Læg telefonen væk et øjeblik.</li>
+                            <li>Sænk skuldrene, og træk vejret naturligt.</li>
+                            <li>Giv dig selv et øjeblik uden krav.</li>
+                        </ol>
+                    </article>
+
+                </div>
+
+                <!-- Knapper til vandret navigation mellem kortene. -->
+                <div class="viden-slider-controls">
+                    <button class="button button-outline viden-slider-arrow prev" type="button"
+                        aria-label="Forrige øvelse">←</button>
+
+                    <button class="button button-outline viden-slider-arrow next" type="button"
+                        aria-label="Næste øvelse">→</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION: ARTIKLER OG DOKUMENTER -->
+        <section class="artikler-section bg-creme tekst-moerkeblaa pattern-section pattern-orange">
+            <div class="viden-container">
+
+                <h2 class="tekst-orange">Artikler og dokumenter</h2>
+                <p>Øvelser og artikler, der kan give lidt ro i hverdagen.</p>
+
+                <!-- Genbruger sliderens struktur og kort. -->
+                <div class="viden-slider">
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">PDF · 16 sider</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Værktøjshæfte: Ro i krop og hoved</h3>
+                        </div>
+
+                        <p>
+                            Enkle øvelser til vejrtrækning, søvn og jordforbindelse,
+                            som du kan bruge hjemme eller efter en hård vagt.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Hent pdf ↓
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Sådan virker SGB</h3>
+                        </div>
+
+                        <p>
+                            Hvad behandlingen gør ved nervesystemet,
+                            hvordan et forløb foregår, og hvem den kan hjælpe.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 4 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Når en kollega har det svært</h3>
+                        </div>
+
+                        <p>
+                            Tegn du kan lægge mærke til, og hvordan du
+                            tager en snak, der gør en forskel.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 6 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Søvn efter en hård vagt</h3>
+                        </div>
+
+                        <p>
+                            Hvorfor søvnen driller efter en svær vagt,
+                            og små greb, der hjælper kroppen til ro.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+                    <!-- Ekstra artikler til sliderens anden side. -->
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Når kroppen ikke kan finde ro</h3>
+                        </div>
+
+                        <p>
+                            Hvorfor kroppen kan blive ved med at være i alarmberedskab,
+                            selv når faren er ovre, og hvad der kan hjælpe.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 6 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>PTSD og familielivet</h3>
+                        </div>
+
+                        <p>
+                            Hvordan belastningsreaktioner kan påvirke relationerne
+                            derhjemme, og hvordan I kan støtte hinanden.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 4 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Pas på dig selv efter en hård vagt</h3>
+                        </div>
+
+                        <p>
+                            Små vaner, der kan hjælpe dig med at koble af,
+                            skabe plads til restitution og mærke dine egne grænser.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                    <article class="viden-slider-card bg-moerkeblaa tekst-hvid">
+                        <p class="viden-slider-meta tekst-orange">Artikel · 5 min</p>
+
+                        <div class="viden-slider-heading">
+                            <img src="../images/grafik/ikon-dokument.svg" alt="">
+                            <h3>Hvornår skal du søge hjælp?</h3>
+                        </div>
+
+                        <p>
+                            Bliv klogere på de tegn, du skal være opmærksom på,
+                            og hvilke muligheder der er for at få støtte og behandling.
+                        </p>
+
+                        <a href="#" class="button button-card-arrow button-lyseblaa">
+                            Læs artikel →
+                        </a>
+                    </article>
+
+                </div>
+
+                <!-- Genbruger navigationen fra øvelsessektionen. -->
+                <div class="viden-slider-controls">
+                    <button class="button button-outline viden-slider-arrow prev" type="button"
+                        aria-label="Forrige artikel">←</button>
+
+                    <button class="button button-outline viden-slider-arrow next" type="button"
+                        aria-label="Næste artikel">→</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION: AFSLUTTENDE CTA -->
+        <section class="viden-cta-section bg-gradient-blaa-lyseblaa tekst-hvid">
+            <div class="viden-container">
+
+                <h2>Genkender du flere af tegnene?</h2>
+
+                <p class="viden-intro">
+                    Det er ikke et tegn på svaghed. Det er en naturlig
+                    reaktion på det, du har været igennem. Tag fat i os,
+                    også selvom du er i tvivl.
+                </p>
+
+                <!-- Leder brugeren videre til hjælp og støtte. -->
+                <a href="#" class="button button-standard button-orange">
+                    Få hjælp
+                </a>
+
+            </div>
         </section>
 
 
-        <!-- SECTION: NÅR UROEN TAGER OVER -->
-        <section class="uro-section bg-gradient-blaa-lyseblaa">
 
-        </section>
-
-
-        <!-- SECTION: GENKENDER DU FLERE AF TEGNENE? -->
-        <section class="viden-cta-section bg-creme">
-
-        </section>
 
     </main>
 
 
     <!-- FOOTER -->
+    <!-- FOOTER – genbrugt fra index.html.
+         Styling hentes fra layout.css og general.css. -->
     <footer class="footer" id="footer">
+
         <div class="footer-container">
 
-            <!-- Logo og beskrivelse -->
+            <!-- LOGO OG BRAND -->
             <div class="footer-brand">
-                <!-- <a href="index.html" class="footer-logo">
-                    <img src="../images/tfdi-logo-hvid.svg" alt="TFDI – Tak for din indsats">
-                </a> -->
+
                 <a href="index.html" class="footer-logo">
-                    LOGO HER
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
                 </a>
 
                 <h3>Tak for din indsats</h3>
-                <p>Vi arbejder for dem, der hver dag passer på Danmark.</p>
 
-                <div class="footer-social">
-                    <h4>Følg os</h4>
-                    <div class="social-links">
-                        <a href="#" aria-label="Instagram">IG</a>
-                        <a href="#" aria-label="Facebook">FB</a>
-                        <a href="#" aria-label="LinkedIn">IN</a>
-                    </div>
-                </div>
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
             </div>
 
-            <!-- Kontakt -->
-            <div class="footer-contact">
-                <h3>Kontakt</h3>
-                <a href="mailto:info@takfordinindsats.dk">info@takfordinindsats.dk</a>
-                <a href="mailto:behandling@takfordinindsats.dk">behandling@takfordinindsats.dk</a>
-                <p>Gælder for hele Danmark</p>
-            </div>
-
-            <!-- Genveje -->
-            <div class="footer-links">
-                <h3>Genveje</h3>
-                <a href="behandling.html">Brug for hjælp</a>
-                <a href="viden.html">Viden</a>
-                <a href="stoet.html">Støt os</a>
-                <a href="oekonomi.html">Økonomi og regnskab</a>
-            </div>
-
-            <!-- Nyhedsbrev -->
+            <!-- NYHEDSBREV -->
             <div class="footer-newsletter">
+
                 <h3>Nyhedsbrev</h3>
-                <p>Få nyheder og viden direkte i din indbakke.</p>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
 
                 <form class="newsletter-form">
+
                     <label for="newsletter-email" class="visually-hidden">
                         Din e-mail
                     </label>
+
                     <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
-                    <button type="submit">Tilmeld</button>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
                 </form>
+
+            </div>
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
             </div>
 
         </div>
 
-        <!-- Bundlinje -->
+        <!-- BUNDLINJE -->
         <div class="footer-bottom">
-            <p>CVR-nr: 44823616 · © 2026 Tak for din indsats. Alle rettigheder forbeholdes.</p>
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
 
             <div class="footer-bottom-links">
+
                 <a href="privatlivspolitik.html">Privatlivspolitik</a>
                 <a href="cookies.html">Cookies</a>
                 <a href="#top" class="back-to-top">Til toppen ↑</a>
+
             </div>
+
         </div>
+
     </footer>
 
 </body>

@@ -102,3 +102,61 @@ async function initSymptomkort() {
 
 // Starter funktionen, når JavaScript-filen udføres
 initSymptomkort();
+
+// SLIDERS
+
+function initSliders() {
+  // Finder alle containere med sliders.
+  const containers = document.querySelectorAll(".viden-container");
+
+  containers.forEach((container) => {
+    const slider = container.querySelector(".viden-slider");
+    const prev = container.querySelector(".prev");
+    const next = container.querySelector(".next");
+
+    // Springer containere uden slider over.
+    if (!slider || !prev || !next) return;
+
+    const cards = slider.querySelectorAll(".viden-slider-card");
+
+    const cardsPerPage = 4;
+    const totalPages = Math.ceil(cards.length / cardsPerPage);
+
+    let currentPage = 0;
+
+    // Viser kun kortene på den aktuelle side.
+    function showPage() {
+      cards.forEach((card, index) => {
+        const start = currentPage * cardsPerPage;
+        const end = start + cardsPerPage;
+
+        card.hidden = index < start || index >= end;
+      });
+
+      // Deaktiverer pilene, når der ikke er flere sider.
+      prev.disabled = currentPage === 0;
+      next.disabled = currentPage >= totalPages - 1;
+    }
+
+    // Skifter til forrige side.
+    prev.addEventListener("click", () => {
+      if (currentPage > 0) {
+        currentPage--;
+        showPage();
+      }
+    });
+
+    // Skifter til næste side.
+    next.addEventListener("click", () => {
+      if (currentPage < totalPages - 1) {
+        currentPage++;
+        showPage();
+      }
+    });
+
+    // Viser den første side ved indlæsning.
+    showPage();
+  });
+}
+
+initSliders();

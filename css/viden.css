@@ -1,50 +1,192 @@
 /* ==============================
-   HERO – WATERMARK
+   FÆLLES LAYOUT PÅ VIDENSSIDEN
    ============================== */
 
-/* Holder watermarket bag heroens indhold
-   og inden for sektionens kanter. */
-.hero-subpage {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
+/* Centrerer indholdet og sikrer ens sidemargener på videnssiden. */
+.viden-container,
+.symptom-container,
+.reaktioner-container,
+.alarmberedskab-container {
+  width: 80%;
+  max-width: var(--max-bredde);
+  margin-inline: auto;
 }
 
-/* Henter watermarket fra images/grafik
-   og placerer det i højre side af heroen. */
-.hero-subpage::after {
-  content: "";
-  position: absolute;
+/* Begrænser tekstbredden for at forbedre læsbarheden. */
+.viden-intro {
+  max-width: 65ch;
+  margin-bottom: var(--afstand-md);
+}
 
-  top: 40px;
-  right: -5%;
+/* Responsivt grid med to kolonner. */
+.grid-2-1 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
 
-  height: 110%;
-  width: auto;
-  aspect-ratio: 960 / 733;
+/* Responsivt grid med tre kolonner. */
+.grid-3-1 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
 
-  background-image: url("../images/grafik/watermark.webp");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+/* ==============================
+   FÆLLES SLIDER
+   ============================== */
 
+/* Viser fire lige brede kort ved siden af hinanden. */
+.viden-slider {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
+
+/* Skaber luft omkring kortenes indhold og ensartet layout. */
+.viden-slider-card {
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Skjuler kortene på den side, der ikke er aktiv. */
+.viden-slider-card[hidden] {
+  display: none;
+}
+
+/* Kompakt tekst til varighed og dokumenttype. */
+.viden-slider-meta {
+  font-size: var(--lille-tekst);
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Placerer ikonerne ud for overskrifternes første linje. */
+.viden-slider-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--afstand-xs);
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Holder lange overskrifter inden for kortets bredde. */
+.viden-slider-heading h3 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* Bevarer ikonets størrelse og proportioner. */
+.viden-slider-heading img {
+  width: 1.5rem;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* Sikrer ensartet tekststørrelse i kortene. */
+.viden-slider-card p,
+.viden-slider-card li {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+}
+
+/* Centrerer navigationsknapperne under kortene. */
+.viden-slider-controls {
+  display: flex;
+  justify-content: center;
+  gap: var(--afstand-xs);
+  margin-top: var(--afstand-sm);
+}
+
+/* Giver navigationsknapperne en rund form. */
+.viden-slider-arrow {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  font-size: 1.25rem;
+}
+
+/* Nedtoner pilen, når der ikke kan bladres længere. */
+.viden-slider-arrow:disabled {
   opacity: 0.4;
-  pointer-events: none;
-  z-index: -1;
+  cursor: default;
+  transform: none;
+}
+/* Responsivt grid med fire lige brede kolonner. */
+.grid-4-2 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--afstand-sm);
 }
 
-/* Tilpasser watermarket på mobil. */
+/* Giver kortene mere plads på mindre skærme. */
+@media (max-width: 1199px) {
+  .grid-4-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Reducerer afstanden mellem kortene på mobil. */
 @media (max-width: 767px) {
-  .hero-subpage::after {
-    width: 85%;
-    height: auto;
-    right: -20%;
+  .grid-4-2 {
+    gap: var(--afstand-xs);
   }
 }
 
 /* ==============================
-   KAN DU GENKENDE DET?
+   TABLET
    ============================== */
+
+/* Viser to sliderkort pr. række på mellemstore skærme. */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .viden-slider {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==============================
+   MOBIL
+   ============================== */
+
+@media (max-width: 767px) {
+  /* Tilpasser sidemargenerne til mindre skærme. */
+  .viden-container {
+    width: calc(100% - var(--side-padding) * 2);
+  }
+
+  /* Tilpasser introduktionsteksten til mobil. */
+  .viden-intro {
+    max-width: 100%;
+    margin-bottom: var(--afstand-sm);
+  }
+
+  /* Placerer kortene under hinanden. */
+  .grid-2-1,
+  .grid-3-1,
+  .viden-slider {
+    grid-template-columns: 1fr;
+    gap: var(--afstand-xs);
+  }
+
+  /* Reducerer kortenes indvendige afstand på mobil. */
+  .viden-slider-card {
+    padding: var(--afstand-sm);
+  }
+}
+/* ==============================
+   HERO
+   ============================== */
+
+/* Genbrugt fra index.css.
+   Placerer heroens knapper ved siden af hinanden.
+   Afstand hentes fra general.css. */
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--afstand-sm);
+}
 
 /* ==============================
    KAN DU GENKENDE DET?
@@ -55,14 +197,9 @@
 .symptom-section {
   padding: var(--afstand-xl) 0;
 }
-
-/* Samler og centrerer indholdet.
-   Maksimal bredde og afstand fra general.css. */
+/* Placerer symptomsektionens indhold i et grid
+   med afstand mellem elementerne. */
 .symptom-container {
-  width: 85%;
-  max-width: var(--max-bredde);
-  margin-inline: auto;
-
   display: grid;
   gap: var(--afstand-sm);
 }
@@ -161,27 +298,606 @@
     grid-area: info;
   }
 }
+/* SYMPTOMKORT – MOBIL */
+
+@media (max-width: 767px) {
+  /* Reducerer luften over og under sektionen.
+     Afstandsvariabel fra general.css. */
+  .symptom-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  /* Genbruger den globale sideafstand.
+     Placerer indholdet i én kolonne. */
+  .symptom-container {
+    width: calc(100% - var(--side-padding) * 2);
+    grid-template-columns: 1fr;
+    gap: var(--afstand-sm);
+  }
+
+  /* Mindre og centreret symptomkort */
+  .symptom-graphic {
+    width: 75%;
+    justify-self: center;
+    border-radius: var(--radius-lille);
+  }
+
+  /* Informationsboksen fylder hele containeren.
+     Afrunding fra general.css. */
+
+  .symptom-info {
+    width: 100%;
+    border-radius: var(--radius-lille);
+  }
+  /* Bruger den globale brødtekststørrelse
+   for bedre læsbarhed på mobil. */
+  .hero-subpage .lead {
+    font-size: var(--broedtekst);
+  }
+}
 
 /* ==============================
    BELASTNINGSREAKTIONER
    ============================== */
 
+/* Sektionsafstand fra general.css.
+   Gradient tilføjes via HTML. */
+.reaktioner-section {
+  padding: var(--afstand-lg) 0;
+}
+
+/* Versaler og bogstavafstand som i symptomsektionen. */
+.reaktioner-container .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Afstand mellem overskrift og kort. */
+.reaktioner-container h2 {
+  margin-bottom: var(--afstand-md);
+}
+
+/* Afstand og afrunding fra general.css.
+   Baggrundsfarve tilføjes via HTML. */
+.reaktioner-card {
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+}
+
+/* Genbrugt SVG fra gruppens grafikmappe.
+   Bevarer illustrationens proportioner. */
+.reaktioner-cirkel {
+  display: block;
+  width: 1.5rem;
+  height: auto;
+}
+
+/* Afstand mellem overskrift og symptomliste. */
+.reaktioner-content h3 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Genskaber punktopstilling og indrykning. */
+.reaktioner-content ul {
+  list-style: disc;
+  padding-left: var(--afstand-sm);
+}
+
+/* Styrer symptomlistens skriftstørrelse,
+   linjeafstand, tekstfarve og afstand mellem punkterne. */
+.reaktioner-content li {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+  margin-bottom: var(--afstand-xs);
+  color: var(--hvid);
+}
+
+/* Ændrer listepunkternes farve og størrelse
+   uden at påvirke selve teksten. */
+.reaktioner-content li::marker {
+  color: var(--lyseblaa);
+  font-size: 1.2em;
+}
+
+/* REAKTIONER – DESKTOP */
+
+@media (min-width: 768px) {
+  /* Placerer ikonet ved siden af overskriften
+     og symptomlisten nedenunder. */
+  .reaktioner-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: var(--afstand-sm);
+    align-content: start;
+  }
+
+  /* Gør overskrift og liste til en del
+     af kortets grid. */
+  .reaktioner-content {
+    display: contents;
+  }
+
+  .reaktioner-cirkel {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+  }
+
+  .reaktioner-content h3 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  /* Listen fylder hele kortets bredde. */
+  .reaktioner-content ul {
+    grid-column: 1 / -1;
+  }
+} /* REAKTIONER – MOBIL */
+
+@media (max-width: 767px) {
+  /* Samme sektionsafstand som symptomkortet. */
+  .reaktioner-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  /* Genbruger gruppens globale sideafstand. */
+  .reaktioner-container {
+    width: calc(100% - var(--side-padding) * 2);
+  }
+
+  /* Styrer afstanden mellem overskriften
+   og det første kort. */
+  .reaktioner-container h2 {
+    margin-bottom: var(--afstand-sm);
+  }
+
+  /* Ikon til venstre og tekst til højre. */
+  .reaktioner-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: var(--afstand-sm);
+    padding: var(--afstand-sm);
+  }
+
+  /* Mindre afstand under kortets overskrift. */
+  .reaktioner-content h3 {
+    margin-bottom: var(--afstand-xs);
+  }
+
+  /* Viser symptomerne som sammenhængende tekst,
+     men bevarer listesemantikken i HTML. */
+  .reaktioner-content ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  .reaktioner-content li {
+    display: inline;
+    margin: 0;
+  }
+
+  /* Adskiller symptomerne med en prik. */
+  .reaktioner-content li:not(:last-child)::after {
+    content: " · ";
+  }
+}
+
 /* ==============================
    ALARMBEREDSKAB
    ============================== */
 
-/* ==============================
-   PTSD
-   ============================== */
+/* Samme sektionsafstand som belastningsreaktioner. */
+.alarmberedskab-section {
+  padding: var(--afstand-lg) 0;
+}
+
+/* Begrænser introduktionens linjelængde
+   og skaber afstand til kortene. */
+.alarmberedskab-intro {
+  max-width: 70%;
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Afstand under sektionens overskrift. */
+.alarmberedskab-intro h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Undgår dobbelt afstand under introduktionen. */
+.alarmberedskab-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* Indvendig afstand og afrunding af kortene. */
+.alarmberedskab-card {
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+}
+
+/* Viser cirklen som baggrund, centrerer tallet
+   og skaber afstand til overskriften. */
+.alarmberedskab-nummer {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: url("../images/grafik/cirkel-lyseblaa-36.svg") center / contain no-repeat;
+  color: var(--moerkeblaa);
+  font-weight: var(--font-bold);
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Afstand mellem overskrift og brødtekst. */
+.alarmberedskab-content h3 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Kompakt brødtekst uden ekstra bundafstand. */
+.alarmberedskab-content p {
+  font-size: var(--lille-tekst);
+  margin-bottom: 0;
+}
+
+/* Afstand til kortene, indvendig luft og afrunding. */
+.alarmberedskab-info {
+  margin-top: var(--afstand-sm);
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+}
+
+/* Afstand under informationsboksens overskrift. */
+.alarmberedskab-info h3 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Fjerner ekstra afstand nederst i boksen. */
+.alarmberedskab-info p:last-child {
+  margin-bottom: 0;
+}
 
 /* ==============================
-   FÆLLESSKAB
+   BELASTNINGSREAKTIONER OG PTSD
    ============================== */
+
+/* Skaber luft over og under sektionens indhold. */
+.ptsd-section {
+  padding: var(--afstand-xl) 0;
+}
+
+/* Skaber afstand mellem overskrift og introduktion. */
+.ptsd-section h2 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Giver kortene indvendig afstand og bløde hjørner. */
+.ptsd-card {
+  padding: var(--afstand-md);
+  border-radius: var(--radius-stor);
+}
+
+/* Skaber afstand mellem kortets overskrifter. */
+.ptsd-card .eyebrow {
+  margin-bottom: var(--afstand-xs);
+}
+
+.ptsd-card h3 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Sikrer ensartet tekststørrelse og linjeafstand. */
+.ptsd-card p:not(.eyebrow),
+.ptsd-card li {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+}
+
+/* Holder punktopstillingen inden for kortets kanter. */
+.ptsd-card ul {
+  list-style: disc;
+  padding-left: var(--afstand-sm);
+}
+
+/* Skaber afstand mellem punkterne. */
+.ptsd-card li {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Giver punkterne samme farve som i de øvrige kort. */
+/* Fremhæver punkterne med lyseblå farve og større størrelse. */
+.ptsd-card li::marker {
+  color: var(--lyseblaa);
+  font-size: 1.3em;
+}
+
+/* Fjerner overflødig afstand efter sidste punkt. */
+.ptsd-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* Giver introduktionsteksten et mere afdæmpet udtryk. */
+.ptsd-section .viden-intro {
+  color: var(--lyseblaa);
+}
+
+/* Skaber mere luft mellem kortene på store skærme. */
+@media (min-width: 1200px) {
+  .ptsd-section .grid-2-1 {
+    gap: calc(var(--afstand-sm) * 1.5);
+  }
+}
+
+/* Tilpasser afstandene på mellemstore skærme. */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .ptsd-section {
+    padding: var(--afstand-lg) 0;
+  }
+
+  .ptsd-card {
+    padding: var(--afstand-sm);
+  }
+}
+
+/* Tilpasser afstandene og placerer kortene lodret på mobil. */
+@media (max-width: 767px) {
+  .ptsd-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  .ptsd-card {
+    padding: var(--afstand-sm);
+  }
+  /* Gør punktopstillingen mere kompakt på mobil. */
+  .ptsd-card li {
+    margin-bottom: calc(var(--afstand-xs) / 2);
+  }
+
+  .ptsd-card li:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* ==============================
+   FÆLLESSKAB / DU ER IKKE ALENE
+   ============================== */
+
+/* Skaber luft omkring indholdet og prikmønstrene. */
+.faellesskab-section {
+  padding: var(--afstand-xl) 0;
+}
+
+/* Skaber afstand mellem overskrift og introduktion. */
+.faellesskab-section h2 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Giver statistikkortene ensartet form og indvendig afstand. */
+/* Skaber ensartede kort med kildehenvisninger i bunden. */
+.statistik-card {
+  padding: var(--afstand-sm);
+  border-radius: var(--radius-kort);
+  box-shadow: var(--skygge-card);
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fremhæver statistikken med store tal. */
+.statistik-tal {
+  font-size: var(--h2);
+  line-height: 1.2;
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Sikrer læsbar tekst i statistikkortene. */
+.statistik-card p {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+}
+
+/* Adskiller kildehenvisningen fra den øvrige tekst. */
+/* Placerer kildehenvisningen nederst i kortet. */
+.statistik-card .statistik-kilde {
+  font-size: 0.75em;
+  color: var(--lyseblaa);
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+/* Skaber afstand mellem statistik og informationskort. */
+.faellesskab-info {
+  margin-top: var(--afstand-md);
+}
+
+/* Giver informationskortene en ensartet form. */
+.faellesskab-card {
+  padding: var(--afstand-sm);
+  border-radius: var(--radius-kort);
+}
+
+/* Skaber afstand mellem overskrift og forklaring. */
+.faellesskab-card h3 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Holder informationsteksten kompakt. */
+.faellesskab-card p {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* Skjuler ikonerne på større skærme. */
+.faellesskab-ikon {
+  display: none;
+}
+
+/* Adskiller de samlede kilder fra hovedindholdet. */
+.faellesskab-kilder {
+  font-size: 0.75em;
+  line-height: 1.5;
+  margin-top: var(--afstand-sm);
+  margin-bottom: 0;
+}
+
+/* ==============================
+   TABLET
+   ============================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  /* Tilpasser sektionens lodrette afstand. */
+  .faellesskab-section {
+    padding: var(--afstand-lg) 0;
+  }
+}
+
+/* ==============================
+   MOBIL
+   ============================== */
+
+@media (max-width: 767px) {
+  /* Tilpasser sektionens afstande til mindre skærme. */
+  .faellesskab-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  /* Bevarer pladsen til teksten i de smalle kort. */
+  .statistik-card {
+    padding: var(--afstand-xs);
+  }
+
+  /* Fremhæver tallene uden at fylde hele kortet. */
+  .statistik-tal {
+    font-size: var(--h3);
+  }
+
+  /* Reducerer afstanden mellem de to grupper af kort. */
+  .faellesskab-info {
+    margin-top: var(--afstand-sm);
+  }
+
+  /* Placerer ikonet til venstre for informationsteksten. */
+  /* Placerer ikonet ud for overskriften og skaber luft i kortet. */
+  .faellesskab-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: var(--afstand-xs);
+    padding: var(--afstand-sm);
+  }
+  /* Holder overskrift og forklaring visuelt samlet. */
+  .faellesskab-card h3 {
+    margin-bottom: calc(var(--afstand-xs) / 2);
+  }
+  /* Viser en mørkeblå cirkel med lyseblå midte. */
+  .faellesskab-ikon {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background-color: var(--moerkeblaa);
+    position: relative;
+  }
+
+  /* Danner den lille cirkel i ikonets midte. */
+  .faellesskab-ikon::after {
+    content: "";
+    position: absolute;
+    inset: 35%;
+    border-radius: 50%;
+    background-color: var(--lyseblaa);
+  }
+}
 
 /* ==============================
    URO
    ============================== */
+/* Afstand over og under øvelsessektionen. */
+.uro-section {
+  padding: var(--afstand-lg) 0;
+}
 
+/* Afstand mellem overskrift og introduktion. */
+.uro-section h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Bevarer nummereringen af øvelsernes trin. */
+.uro-section ol {
+  list-style: decimal;
+  padding-left: var(--afstand-sm);
+}
+
+/* ==============================
+   ARTIKLER
+   ============================== */
+/* Samme sektionsafstand som øvelsessektionen. */
+.artikler-section {
+  padding: var(--afstand-lg) 0;
+}
+
+.artikler-section h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Placerer knapperne nederst i kortene
+   uden at strække dem i bredden. */
+.artikler-section .viden-slider-card .button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Tilpasser navigationsknapperne til den lyse baggrund. */
+.artikler-section .viden-slider-arrow {
+  color: var(--moerkeblaa);
+  border-color: var(--moerkeblaa);
+}
+
+/* Giver visuel feedback ved hover. */
+.artikler-section .viden-slider-arrow:hover {
+  background-color: var(--lyseblaa);
+}
 /* ==============================
    CTA
    ============================== */
+
+/* ==============================
+   AFSLUTTENDE CTA
+   ============================== */
+
+/* Centrerer indholdet og skaber luft omkring sektionen. */
+.viden-cta-section {
+  padding: var(--afstand-xl) 0;
+  text-align: center;
+}
+
+/* Skaber afstand mellem overskrift og brødtekst. */
+.viden-cta-section h2 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Centrerer introduktionsteksten og begrænser linjelængden. */
+.viden-cta-section .viden-intro {
+  margin-inline: auto;
+  margin-bottom: var(--afstand-md);
+}
+
+/* Tilpasser sektionens afstande på mellemstore skærme. */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .viden-cta-section {
+    padding: var(--afstand-lg) 0;
+  }
+}
+
+/* Tilpasser sektionens afstande på mobil. */
+@media (max-width: 767px) {
+  .viden-cta-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  .viden-cta-section .viden-intro {
+    margin-bottom: var(--afstand-sm);
+  }
+}
