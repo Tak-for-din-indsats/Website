@@ -1,0 +1,486 @@
+/* ================================================
+   TFDI — historier.css
+   ------------------------------------------------
+   Indhold:
+   1. Hero
+   2. Historier (mosaik)
+   3. Del din historie
+   4. Tablet og mobil
+   5. Pop-up med historien
+
+   Farver, fonte, tekstklasser og baggrunde kommer
+   fra general.css. Sektioner, containere, mønstre
+   og knapper kommer fra layout.css.
+   ================================================ */
+
+/* ------------------------------------------------
+   1. HERO
+   ------------------------------------------------ */
+
+.hero h1 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Knapperne i hero står på række */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--afstand-sm);
+  margin-top: var(--afstand-md);
+}
+
+/* ------------------------------------------------
+   2. HISTORIER (MOSAIK)
+   ------------------------------------------------ */
+
+/* Fire kolonner med 8 px imellem */
+.historie-mosaik {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--afstand-xs);
+}
+
+/* Fælles for begge korttyper */
+.historie-kort,
+.citat-kort {
+  position: relative;
+  height: 392px;
+  margin: 0;
+  border-radius: var(--radius-mellem);
+  overflow: hidden;
+}
+
+/* --- Kort med foto --- */
+
+/* Fotoet er lidt større end kortet */
+.historie-foto {
+  position: absolute;
+  inset: -30px;
+}
+
+.historie-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Mørk fade bag teksten */
+.historie-kort::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 260px;
+  background: linear-gradient(180deg, rgba(14, 35, 64, 0) 0%, rgba(14, 35, 64, 0.95) 100%);
+}
+
+.historie-tekst {
+  position: absolute;
+  left: var(--afstand-md);
+  right: var(--afstand-md);
+  bottom: 20px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.historie-tekst p {
+  margin-bottom: 0;
+}
+
+/* "Ny historie"-mærkat */
+.ny-maerkat {
+  position: absolute;
+  top: var(--afstand-sm);
+  left: var(--afstand-sm);
+  z-index: 1;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: var(--lille-tekst);
+  font-weight: var(--font-semibold);
+}
+
+/* --- Kort med citat --- */
+.citat-kort {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+}
+
+.citat-kort blockquote {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Det store anførselstegn */
+.citat-tegn {
+  font-size: 6rem;
+  font-weight: var(--font-bold);
+  line-height: 0.7;
+}
+
+.citat-tekst {
+  margin-bottom: 0;
+  font-size: 1.5rem;
+  font-weight: var(--font-bold);
+  line-height: 1.25;
+}
+
+.citat-kort figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.citat-streg {
+  width: 40px;
+  height: 2px;
+  background-color: var(--hvid);
+}
+
+.citat-navn {
+  font-weight: var(--font-semibold);
+}
+
+.citat-rolle {
+  opacity: 0.8;
+}
+
+/* Knappen under mosaikken */
+.vis-flere {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--afstand-lg);
+}
+
+/* Skjules, når alle historier vises */
+#vis-flere-knap[hidden] {
+  display: none;
+}
+
+/* ------------------------------------------------
+   3. DEL DIN HISTORIE
+   ------------------------------------------------ */
+
+.del-historie .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.del-historie p {
+  max-width: 640px;
+  margin-bottom: var(--afstand-md);
+}
+
+/* ------------------------------------------------
+   4. TABLET OG MOBIL
+   ------------------------------------------------ */
+
+@media (max-width: 1100px) {
+  .historie-mosaik {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobil – skriftstørrelserne bliver automatisk
+   mindre via variablerne i general.css */
+@media (max-width: 767px) {
+  .section {
+    padding-top: var(--afstand-lg);
+    padding-bottom: var(--afstand-lg);
+  }
+
+  .hero-buttons {
+    margin-top: var(--afstand-sm);
+  }
+
+  /* Kun de første 12 historier vises, indtil man klikker */
+  .historie-mosaik:not(.vis-alle) .ekstra-historie {
+    display: none;
+  }
+
+  /* De ekstra historier får en ny rækkefølge på mobil,
+     så citatkortene ikke står i samme kolonne hele vejen ned */
+  .historie-mosaik > :nth-child(15) {
+    order: 1;
+  }
+  .historie-mosaik > :nth-child(13) {
+    order: 2;
+  }
+  .historie-mosaik > :nth-child(14) {
+    order: 3;
+  }
+  .historie-mosaik > :nth-child(16) {
+    order: 4;
+  }
+  .historie-mosaik > :nth-child(18) {
+    order: 5;
+  }
+  .historie-mosaik > :nth-child(17) {
+    order: 6;
+  }
+  .historie-mosaik > :nth-child(19) {
+    order: 7;
+  }
+  .historie-mosaik > :nth-child(20) {
+    order: 8;
+  }
+  .historie-mosaik > :nth-child(21) {
+    order: 9;
+  }
+  .historie-mosaik > :nth-child(24) {
+    order: 10;
+  }
+  .historie-mosaik > :nth-child(22) {
+    order: 11;
+  }
+  .historie-mosaik > :nth-child(23) {
+    order: 12;
+  }
+
+  .historie-kort,
+  .citat-kort {
+    height: 166px;
+  }
+
+  /* Foto øverst og tekst nedenunder */
+  .historie-kort {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-bottom: var(--afstand-xs);
+  }
+
+  .historie-foto {
+    position: static;
+    height: 120px;
+    flex-shrink: 0;
+  }
+
+  /* Viser hoved og skuldre, så ansigtet ikke bliver skåret af */
+  .historie-foto img {
+    object-position: center 60%;
+  }
+
+  .historie-kort::after,
+  .historie-citat,
+  .ny-maerkat {
+    display: none;
+  }
+
+  .historie-tekst {
+    position: static;
+    gap: 0;
+    padding: 0 var(--afstand-xs);
+  }
+
+  .historie-rolle {
+    color: var(--hvid);
+    opacity: 0.75;
+  }
+
+  .citat-kort {
+    padding: 12px;
+  }
+
+  .citat-tegn,
+  .citat-streg {
+    display: none;
+  }
+
+  /* Anførselstegnet står foran teksten på mobil */
+  .citat-tekst {
+    font-size: var(--broedtekst);
+    font-weight: var(--font-semibold);
+    line-height: 1.3;
+  }
+
+  .citat-tekst::before {
+    content: "“";
+  }
+
+  /* Navn og rolle på én linje: "Søren, Ambulanceredder" */
+  .citat-kort figcaption {
+    display: block;
+    opacity: 0.75;
+  }
+
+  .citat-navn {
+    font-weight: var(--font-regular);
+  }
+
+  .citat-rolle {
+    opacity: 1;
+  }
+
+  .citat-navn::after {
+    content: ", ";
+  }
+
+  .vis-flere {
+    margin-top: var(--afstand-md);
+  }
+}
+
+/* ================================================
+   5. POP-UP MED HISTORIEN
+   ================================================ */
+
+/* Usynlig knap over hele kortet, så hele kortet kan klikkes */
+.historie-aaben {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  border: none;
+  border-radius: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.historie-aaben:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: -3px;
+}
+
+/* Kortet løfter sig lidt, når man holder musen over */
+.historie-kort,
+.citat-kort {
+  transition: transform 0.2s ease;
+}
+
+.historie-kort:hover,
+.citat-kort:hover {
+  transform: translateY(-4px);
+}
+
+/* Selve boksen */
+.historie-popup {
+  width: min(760px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  margin: auto; /* centrerer boksen på skærmen */
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-mellem);
+  background-color: var(--creme);
+  color: var(--moerkeblaa);
+  overflow: auto;
+}
+
+/* Mørk baggrund bag boksen */
+.historie-popup::backdrop {
+  background-color: rgba(14, 35, 64, 0.75);
+}
+
+/* Siden bag kan ikke scrolle, mens pop-up'en er åben */
+body:has(.historie-popup[open]) {
+  overflow: hidden;
+}
+
+.popup-indhold {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.popup-foto {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.popup-tekst {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 40px 40px 32px;
+}
+
+.popup-tekst h2 {
+  color: var(--moerkeblaa);
+}
+
+.popup-tekst p {
+  margin-bottom: 0;
+}
+
+.popup-titel {
+  margin: var(--afstand-xs) 0;
+  font-size: var(--h3);
+  font-weight: var(--font-bold);
+}
+
+.popup-historie p {
+  margin-bottom: 12px;
+}
+
+.popup-kilde {
+  opacity: 0.7;
+}
+
+.popup-knap {
+  margin-top: 8px;
+}
+
+/* Lukkeknap øverst til højre */
+.popup-luk {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--moerkeblaa);
+  color: var(--hvid);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.popup-luk:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 2px;
+}
+
+/* Pop-up på mobil: foto øverst og tekst under */
+@media (max-width: 767px) {
+  .popup-indhold {
+    grid-template-columns: 1fr;
+  }
+
+  .popup-foto {
+    height: 220px;
+    min-height: 0;
+  }
+
+  .popup-tekst {
+    padding: 20px 16px 20px;
+    gap: 6px;
+  }
+
+  .popup-luk {
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+  }
+
+  /* Ingen hover-effekt på mobil */
+  .historie-kort:hover,
+  .citat-kort:hover {
+    transform: none;
+  }
+}
