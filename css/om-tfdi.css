@@ -1,0 +1,64 @@
+/* ==============================
+   FÆLLES LAYOUT PÅ OM OS-SIDEN
+   ============================== */
+
+/* ==============================
+   FÆLLES GRIDS
+   ============================== */
+
+/* ==============================
+   FÆLLES KORTSTYLING
+   ============================== */
+
+/* ==============================
+   HERO – OM TFDI
+   ============================== */
+
+/* Genbrugt fra viden.css og oprindeligt index.css.
+   Placerer knapperne ved siden af hinanden
+   og lader dem ombryde ved pladsmangel. */
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--afstand-sm);
+}
+
+/* ==============================
+   HVEM ER VI
+   ============================== */
+
+/* ==============================
+   BESTYRELSEN
+   ============================== */
+
+/* ==============================
+   FORRETNINGSUDVALG OG FRIVILLIGE
+   ============================== */
+
+/* ==============================
+   AFSLUTTENDE CTA
+   ============================== */
+
+/* ==============================
+   DESKTOP
+   ============================== */
+
+/* ==============================
+   TABLET
+   ============================== */
+
+/* ==============================
+   MOBIL
+   ============================== */
+/* ==============================
+   MOBIL
+   ============================== */
+
+@media (max-width: 767px) {
+  /* Genbrugt fra viden.css.
+     Tilpasser heroens brødtekst til mindre skærme. */
+  .hero-subpage .lead {
+    font-size: var(--broedtekst);
+  }
+}

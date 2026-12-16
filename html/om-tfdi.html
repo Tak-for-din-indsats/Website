@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFDI Om os</title>
+
+    <!-- Google Fonts: Chakra Petch og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Fælles og sidespecifik styling -->
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/om-tfdi.css">
+
+    <!-- Fælles JavaScript -->
+    <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER – genbrugt fra viden.html.
+         Styling fra layout.css og menu fra main.js. -->
+    <header class="header" id="top">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="header-logo">
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+            </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="faggrupper.html">Faggrupper</a>
+                <a href="historier.html">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html">Events</a>
+                <a href="om-tfdi.html" aria-current="page">Om os</a>
+            </nav>
+
+            <!-- Knapper og ikoner -->
+            <div class="header-actions">
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
+                <a href="stoet.html" class="button button-lyseblaa">Støt</a>
+
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
+            <a href="behandling.html">Brug for hjælp</a>
+            <a href="faggrupper.html">Faggrupper</a>
+            <a href="historier.html">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
+            <a href="om-tfdi.html" aria-current="page">Om os</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO – OM TFDI -->
+        <!-- Genbrugt fra viden.html.
+             Fælles hero-layout og vandmærke fra layout.css. -->
+        <section class="hero hero-subpage">
+
+            <div class="hero-container">
+                <div class="hero-content">
+
+                    <p class="haandskrift">
+                        Skabt af folk i uniform.
+                    </p>
+
+                    <h1>OM TFDI</h1>
+
+                    <p class="lead tekst-hvid">
+                        Tak for din indsats er en frivillig forening,
+                        der giver behandling og støtte til frontpersonale,
+                        som er blevet belastet, syge eller har fået PTSD
+                        af deres arbejde, og til deres pårørende.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#bliv-frivillig" class="button button-hero button-orange">
+                            Bliv frivillig
+                        </a>
+
+                        <a href="#footer" class="button button-hero button-lyseblaa">
+                            Kontakt os
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SECTION: HVEM ER VI -->
+        <section class="hvem-er-vi-section">
+
+        </section>
+
+
+        <!-- SECTION: BESTYRELSEN -->
+        <section class="bestyrelse-section">
+
+        </section>
+
+
+        <!-- SECTION: FORRETNINGSUDVALG OG FRIVILLIGE -->
+        <section class="frivillige-section">
+
+            <!-- Forretningsudvalg -->
+
+
+            <!-- Frivillige -->
+
+
+        </section>
+
+
+        <!-- SECTION: AFSLUTTENDE CTA -->
+        <section class="om-cta-section" id="bliv-frivillig">
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER – genbrugt fra viden.html.
+         Styling hentes fra layout.css og general.css. -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- LOGO OG BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+                </a>
+
+                <h3>Tak for din indsats</h3>
+
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
+            </div>
+
+            <!-- NYHEDSBREV -->
+            <div class="footer-newsletter">
+
+                <h3>Nyhedsbrev</h3>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUNDLINJE -->
+        <div class="footer-bottom">
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
