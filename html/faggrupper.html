@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFDI Faggrupper</title>
+
+    <!-- Google Fonts: Chakra Petch og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/faggrupper.css">
+
+    <script src="../js/main.js" defer></script>
+</head>
+
+
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="top">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="header-logo">
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+            </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="faggrupper.html" aria-current="page">Faggrupper</a>
+                <a href="historier.html">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html">Events</a>
+                <a href="om-tfdi.html">Om os</a>
+            </nav>
+
+            <!-- Knapper og ikoner -->
+            <div class="header-actions">
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
+                <a href="stoet.html" class="button button-lyseblaa">Støt</a>
+
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
+            <a href="behandling.html">Brug for hjælp</a>
+            <a href="faggrupper.html" aria-current="page">Faggrupper</a>
+            <a href="historier.html">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
+            <a href="om-tfdi.html">Om os</a>
+        </nav>
+    </header>
+
+
+
+    <main>
+
+
+        <!-- HERO – FAGGRUPPER -->
+        <section class="hero hero-subpage">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <p class="haandskrift">Vi kender din hverdag.</p>
+
+                    <h1>Faggrupper</h1>
+
+                    <p class="lead tekst-hvid">
+                        Hver faggruppe har sin egen hverdag og sine egne belastninger. Vælg din faggruppe, og læs
+                        hvordan vi kan hjælpe.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="behandling.html#kontakt" class="button button-hero button-orange">Få hjælp</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: VÆLG DIN FAGGRUPPE -->
+        <section class="section section-light pattern-section pattern-blue faggruppe-valg-sektion">
+
+            <div class="container">
+
+                <p class="eyebrow tekst-orange">Faggrupper</p>
+
+                <h2 class="tekst-moerkeblaa">Vælg din faggruppe</h2>
+
+                <!-- Cirkler med faggrupper -->
+                <div class="faggruppe-valg">
+                    <a href="#ambulance" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-ambulance.webp" alt="" class="faggruppe-cirkel">
+                        <span>Ambulance</span>
+                    </a>
+                    <a href="#brand-redning" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-brand-redning.webp" alt="" class="faggruppe-cirkel">
+                        <span>Brand/Redning</span>
+                    </a>
+                    <a href="#politi" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-politi.webp" alt="" class="faggruppe-cirkel">
+                        <span>Politi</span>
+                    </a>
+                    <a href="#forsvar" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-forsvar.webp" alt="" class="faggruppe-cirkel">
+                        <span>Forsvar</span>
+                    </a>
+                    <a href="#faengsel" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-faengsel.webp" alt="" class="faggruppe-cirkel">
+                        <span>Fængsel</span>
+                    </a>
+                    <a href="#sygehus" class="faggruppe-link">
+                        <img src="../images/billeder/faggruppe-sygehus.webp" alt="" class="faggruppe-cirkel">
+                        <span>Sygehus</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: AMBULANCE -->
+        <section class="section bg-gradient-blaa-orange faggruppe faggruppe-moerk" id="ambulance">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-ambulance.webp" alt="Ambulanceredder ved ambulancen"
+                        class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-hvid">Faggruppe</p>
+                        <h2 class="tekst-hvid">Ambulance</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-hvid">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Akutte situationer hver dag</li>
+                            <li>Børn og unge i nød</li>
+                            <li>Pres for at handle hurtigt</li>
+                            <li>Mange indtryk på én vagt</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Behandling for PTSD</li>
+                            <li>Hjælp til søvn og hvile</li>
+                            <li>Psykoterapi</li>
+                            <li>Skriv til os via kontaktformularen</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: BRAND/REDNING -->
+        <section class="section section-light pattern-section pattern-orange faggruppe faggruppe-lys"
+            id="brand-redning">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-brand-redning.webp" alt="Brandmand foran brandbilen"
+                        class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-orange">Faggruppe</p>
+                        <h2 class="tekst-moerkeblaa">Brand/Redning</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-moerkeblaa">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Brande, ulykker og døden tæt på</li>
+                            <li>Uforudsigelige udkald</li>
+                            <li>Fysisk hårdt arbejde</li>
+                            <li>Billeder, der bliver siddende</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>SGB og Float-behandling</li>
+                            <li>Kropsterapi</li>
+                            <li>Samtaler med en kollega</li>
+                            <li>Støtte til familien</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: POLITI -->
+        <section class="section bg-gradient-blaa-lyseblaa faggruppe faggruppe-moerk" id="politi">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-politi.webp" alt="Politibetjent ved patruljevognen"
+                        class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-hvid">Faggruppe</p>
+                        <h2 class="tekst-hvid">Politi</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-hvid">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Voldsomme hændelser og ulykker</li>
+                            <li>Trusler og vold</li>
+                            <li>Lange vagter og skiftende døgnrytme</li>
+                            <li>Ofte de første på stedet</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Psykoterapi og kropsterapi</li>
+                            <li>Samtaler med en, der kender jobbet</li>
+                            <li>Støtte til familien</li>
+                            <li>Anonym kontakt</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: FORSVAR -->
+        <section class="section section-light pattern-section pattern-blue faggruppe faggruppe-lys" id="forsvar">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-forsvar.webp" alt="Soldat i uniform" class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-orange">Faggruppe</p>
+                        <h2 class="tekst-moerkeblaa">Forsvar</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-moerkeblaa">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Udsendelser og krigszoner</li>
+                            <li>Lang tid væk fra familien</li>
+                            <li>Tab af kammerater</li>
+                            <li>Svær overgang til civilt liv</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Behandling for PTSD</li>
+                            <li>Samtaler med veteraner</li>
+                            <li>Støtte til pårørende</li>
+                            <li>Hjælp til hverdagen efter tjenesten</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: FÆNGSEL -->
+        <section class="section bg-gradient-blaa-orange faggruppe faggruppe-moerk" id="faengsel">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-faengsel.webp" alt="Fængselsbetjent i uniform"
+                        class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-hvid">Faggruppe</p>
+                        <h2 class="tekst-hvid">Fængsel</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-hvid">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Trusler og konflikter</li>
+                            <li>Konstant årvågenhed</li>
+                            <li>Selvskade og kriser blandt indsatte</li>
+                            <li>Lidt anerkendelse udefra</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Hjælp til at slippe alarmberedskabet</li>
+                            <li>Psykoterapi</li>
+                            <li>Støtte til pårørende og børn</li>
+                            <li>Anonym kontakt</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: SYGEHUS -->
+        <section class="section section-light pattern-section pattern-orange faggruppe faggruppe-lys" id="sygehus">
+
+            <div class="container faggruppe-container">
+
+                <!-- Foto og overskrift -->
+                <div class="faggruppe-top">
+                    <img src="../images/billeder/faggruppe-sygehus.webp" alt="Sygeplejerske på et hospital"
+                        class="faggruppe-foto">
+
+                    <div class="faggruppe-titel">
+                        <p class="eyebrow tekst-orange">Faggruppe</p>
+                        <h2 class="tekst-moerkeblaa">Sygehus</h2>
+                    </div>
+                </div>
+
+                <!-- Din hverdag og Sådan hjælper vi -->
+                <div class="faggruppe-kolonner tekst-moerkeblaa">
+                    <div class="faggruppe-kolonne">
+                        <h3>Din hverdag</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Ansvar for liv og død</li>
+                            <li>Højt tempo og travlhed</li>
+                            <li>Pårørendes sorg og vrede</li>
+                            <li>Natarbejde</li>
+                        </ul>
+                    </div>
+
+                    <div class="faggruppe-kolonne">
+                        <h3>Sådan hjælper vi</h3>
+                        <ul class="faggruppe-liste">
+                            <li>Behandling for stress og belastning</li>
+                            <li>Klinisk genoptræning</li>
+                            <li>Samtaler i en tryg ramme</li>
+                            <li>Hjælp til at sige fra</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <a href="behandling.html#kontakt" class="button button-orange faggruppe-knap">Få hjælp</a>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- LOGO OG BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+                </a>
+
+                <h3>Tak for din indsats</h3>
+
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
+            </div>
+
+
+            <!-- NYHEDSBREV -->
+            <div class="footer-newsletter">
+
+                <h3>Nyhedsbrev</h3>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUNDLINJE -->
+        <div class="footer-bottom">
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
