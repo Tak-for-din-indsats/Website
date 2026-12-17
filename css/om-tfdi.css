@@ -1,0 +1,507 @@
+/* ==============================
+   FÆLLES LAYOUT PÅ OM OS-SIDEN
+   ============================== */
+/* Genbrugt fra viden.css.
+   Centrerer indholdet og sikrer ens sidemargener. */
+.om-container {
+  width: 80%;
+  max-width: var(--max-bredde);
+  margin-inline: auto;
+}
+
+/* Begrænser tekstbredden for bedre læsbarhed. */
+.om-intro {
+  max-width: 65ch;
+  margin-bottom: var(--afstand-md);
+}
+
+/* ==============================
+   FÆLLES GRIDS
+   ============================== */
+/* Genbrugt fra viden.css.
+   Fordeler indholdet i lige brede kolonner. */
+.grid-2-1 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
+
+.grid-3-1 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
+
+.grid-4-2 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--afstand-sm);
+}
+
+/* ==============================
+   FÆLLES KORTSTYLING
+   ============================== */
+
+/* ==============================
+   HERO – OM TFDI
+   ============================== */
+
+/* Genbrugt fra viden.css og oprindeligt index.css.
+   Placerer knapperne ved siden af hinanden
+   og lader dem ombryde ved pladsmangel. */
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--afstand-sm);
+}
+
+/* ==============================
+   HVEM ER VI
+   ============================== */
+
+/* Sektionsafstand genbrugt fra viden.css.
+   Afstandsvariabel fra general.css. */
+.hvem-er-vi-section {
+  padding: var(--afstand-xl) 0;
+}
+
+/* Centrerer tekst og video lodret i det fælles grid. */
+.hvem-er-vi-section .grid-2-1 {
+  align-items: center;
+  gap: var(--afstand-lg);
+}
+
+.hvem-er-vi-content h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Placerer værdierne ved siden af hinanden
+   og ombryder dem ved pladsmangel. */
+.vaerdier {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--afstand-xs);
+  list-style: none;
+}
+
+/* Genbruger afstande, radius og typografi fra general.css. */
+.vaerdier li {
+  padding: var(--afstand-xs) var(--afstand-sm);
+  border-radius: var(--radius-pill);
+  font-size: var(--lille-tekst);
+  font-weight: var(--font-semibold);
+}
+
+/* Giver videofeltet et liggende format
+   og genbruger afrunding fra general.css. */
+.hvem-er-vi-video {
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-kort);
+  overflow: hidden;
+  background-color: var(--moerkeblaa);
+}
+
+/* Tilpasser videoen til videofeltet
+   uden at beskære dens indhold. */
+.hvem-er-vi-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ==============================
+   FORMÅL, MISSION OG VISION
+   ============================== */
+/* ==============================
+   FORMÅL, MISSION OG VISION
+   ============================== */
+
+/* Skaber ens afstand over og under sektionen. */
+.formaal-section {
+  padding: var(--afstand-xl) 0;
+}
+
+.formaal-section h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Sikrer ens indvendig afstand og afrunding på kortene. */
+.formaal-card {
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+}
+
+/* Sikrer ens størrelse og afstand på cirkelikonerne. */
+.formaal-card img {
+  display: block;
+  width: 1.5rem;
+  height: auto;
+  margin-bottom: var(--afstand-sm);
+}
+
+.formaal-card h3 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Tilpasser tekststørrelsen til kortenes bredde. */
+.formaal-card p {
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+}
+
+/* Fremhæver de centrale budskaber i teksten. */
+.formaal-card strong {
+  color: var(--lyseblaa);
+}
+
+/* Fjerner overflødig afstand nederst i kortene. */
+.formaal-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==============================
+   BESTYRELSEN
+   ============================== */
+
+/* Skaber luft over og under sektionens indhold. */
+.bestyrelse-section {
+  padding: var(--afstand-xl) 0;
+}
+
+.bestyrelse-section h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Sikrer ens kortopbygning med afrunding og skygge. */
+.bestyrelse-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-kort);
+  box-shadow: var(--skygge-card);
+  overflow: hidden;
+}
+
+/* Danner grundlag for placering af navn
+   og rolle oven på portrætbilledet. */
+.bestyrelse-billede {
+  position: relative;
+  aspect-ratio: 1 / 1;
+}
+
+/* Sikrer ens billedstørrelser uden at forvrænge billederne. */
+.bestyrelse-billede img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Placerer navn og rolle nederst på billedet.
+   Gradienten skaber en blød overgang til kortets baggrund. */
+.bestyrelse-person {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: var(--afstand-lg) var(--afstand-sm) var(--afstand-sm);
+  background: linear-gradient(transparent, var(--moerkeblaa));
+}
+
+/* Fremhæver bestyrelsesmedlemmets rolle. */
+.bestyrelse-person p {
+  font-size: var(--lille-tekst);
+  color: var(--fersken);
+  margin-bottom: 0;
+}
+
+/* Fordeler citat og knap i kortets nederste del. */
+.bestyrelse-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--afstand-sm);
+  gap: var(--afstand-md);
+}
+
+/* Adskiller citatet visuelt fra navn og rolle. */
+.bestyrelse-content p {
+  font-size: var(--lille-tekst);
+  font-style: italic;
+  color: var(--lyseblaa);
+  margin-bottom: 0;
+}
+
+/* Placerer knapperne nederst i kortene,
+   uanset længden på citaterne. */
+.bestyrelse-content .button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* ==============================
+   FORRETNINGSUDVALG OG FRIVILLIGE
+   ============================== */
+
+/* Skaber luft over og under sektionens indhold. */
+.frivillige-section {
+  padding: var(--afstand-xl) 0;
+}
+
+.frivillige-section h2 {
+  margin-bottom: var(--afstand-xs);
+}
+
+/* Skaber afstand mellem de to grupper af personkort. */
+.frivillige {
+  margin-top: var(--afstand-lg);
+}
+
+/* Fælles kortstyling, der centrerer personernes indhold. */
+.person-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--afstand-md);
+  border-radius: var(--radius-kort);
+  gap: var(--afstand-xs);
+}
+
+/* Danner en cirkel - initialer. */
+.person-initialer {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background-color: var(--lyseblaa);
+  color: var(--moerkeblaa);
+  font-weight: var(--font-semibold);
+}
+
+/* Tilpasser navnene til de mindre personkort. */
+.person-card h3 {
+  font-size: var(--lille-tekst);
+}
+
+/* Fremhæver personens rolle. */
+.person-card p {
+  font-size: var(--lille-tekst);
+  color: var(--fersken);
+  margin-bottom: 0;
+}
+/* ==============================
+   AFSLUTTENDE CTA
+   ============================== */
+
+/* Skaber luft omkring indholdet og centrerer teksten. */
+.om-cta-section {
+  padding: var(--afstand-xl) 0;
+  text-align: center;
+}
+
+/* Skaber afstand mellem overskrift og brødtekst. */
+.om-cta-section h2 {
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Centrerer brødteksten og skaber afstand til knappen. */
+.om-cta-section .om-intro {
+  margin-inline: auto;
+  margin-bottom: var(--afstand-md);
+}
+
+/* ==============================
+   DESKTOP
+   ============================== */
+
+/* ==============================
+   TABLET
+   ============================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  /* Giver indholdet mere plads på mindre skærme. */
+  .om-container {
+    width: calc(100% - var(--side-padding) * 2);
+  }
+
+  /* Reducerer afstanden mellem sektionerne. */
+  .hvem-er-vi-section,
+  .formaal-section,
+  .bestyrelse-section,
+  .frivillige-section,
+  .om-cta-section {
+    padding: var(--afstand-lg) 0;
+  }
+
+  /* Reducerer afstanden mellem tekst og video. */
+  .hvem-er-vi-section .grid-2-1 {
+    gap: var(--afstand-md);
+  }
+
+  /* Giver de teksttunge kort mere plads. */
+  .formaal-section .grid-3-1 {
+    grid-template-columns: 1fr;
+  }
+
+  .person-card {
+    padding: var(--afstand-sm);
+    min-height: 9rem;
+  }
+}
+
+/* ==============================
+   MOBIL
+   ============================== */
+
+@media (max-width: 767px) {
+  /* Fælles sidemargener på mobil. */
+  .om-container {
+    width: calc(100% - var(--side-padding) * 2);
+  }
+
+  .om-intro {
+    max-width: 100%;
+    margin-bottom: var(--afstand-sm);
+  }
+
+  /* Reducerer afstanden mellem sektionerne. */
+  .hvem-er-vi-section,
+  .formaal-section,
+  .bestyrelse-section,
+  .frivillige-section,
+  .om-cta-section {
+    padding: var(--afstand-md) 0;
+  }
+
+  /* Tilpasser antal kolonner og afstand mellem kort. */
+  .grid-2-1,
+  .grid-3-1 {
+    grid-template-columns: 1fr;
+    gap: var(--afstand-xs);
+  }
+
+  .grid-4-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--afstand-xs);
+  }
+
+  /* HERO */
+
+  .hero-subpage .lead {
+    font-size: var(--broedtekst);
+  }
+
+  .hero-buttons {
+    gap: var(--afstand-xs);
+  }
+
+  /* HVEM ER VI */
+
+  /* Placerer videoen under teksten og værdierne. */
+  .hvem-er-vi-section .grid-2-1 {
+    gap: var(--afstand-sm);
+  }
+
+  .hvem-er-vi-video {
+    width: 100%;
+  }
+
+  .vaerdier {
+    gap: var(--afstand-xs);
+  }
+
+  .vaerdier li {
+    padding: var(--afstand-xs);
+  }
+
+  /* FORMÅL, MISSION OG VISION */
+
+  .formaal-card {
+    padding: var(--afstand-sm);
+  }
+
+  .formaal-card img {
+    width: 1.25rem;
+  }
+
+  .formaal-card p {
+    font-size: var(--broedtekst);
+  }
+
+  /* BESTYRELSEN */
+
+  /* Bevarer tre kolonner på mobil. */
+  .bestyrelse-section .grid-3-1 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Placerer navn og rolle under billedet. */
+  .bestyrelse-person {
+    position: static;
+    background: none;
+    padding: var(--afstand-xs);
+  }
+
+  .bestyrelse-billede {
+    aspect-ratio: auto;
+  }
+
+  .bestyrelse-billede img {
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .bestyrelse-person h3 {
+    font-size: var(--lille-tekst);
+    overflow-wrap: anywhere;
+  }
+
+  /* Skjuler citaterne i de kompakte kort. */
+  .bestyrelse-content > p {
+    display: none;
+  }
+
+  .bestyrelse-content {
+    padding: var(--afstand-xs);
+    gap: var(--afstand-xs);
+  }
+
+  /* FORRETNINGSUDVALG OG FRIVILLIGE */
+
+  .forretningsudvalg .grid-2-1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .frivillige .grid-4-2 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .frivillige {
+    margin-top: var(--afstand-md);
+  }
+
+  .person-card {
+    min-height: 6rem;
+    padding: var(--afstand-xs);
+  }
+
+  .person-initialer {
+    width: 2rem;
+    height: 2rem;
+    font-size: var(--lille-tekst);
+  }
+
+  .person-card h3 {
+    overflow-wrap: anywhere;
+  }
+
+  /* AFSLUTTENDE CTA */
+
+  .om-cta-section .om-intro {
+    margin-bottom: var(--afstand-sm);
+  }
+}
