@@ -99,7 +99,7 @@ const historier = {
   },
   sofie: {
     navn: "Sofie",
-    rolle: "Brand og redning i 20 år",
+    rolle: "Brandmand i 20 år",
     titel: "Når hverdagen eksploderer",
     tekst: [
       "Det skulle have været en rutineopgave, en brand i skrot og jernaffald. Min kollega var røgdykker, mens jeg stod klar udenfor. Pludselig lød et øredøvende brag, og stykker af jern fløj gennem luften.",
@@ -108,7 +108,7 @@ const historier = {
   },
   katrine: {
     navn: "Katrine",
-    rolle: "Brand og redning i 20 år",
+    rolle: "Brandmand i 20 år",
     titel: "Klar, men uden redskaber",
     tekst: [
       "En mand sad fastklemt efter en arbejdsulykke, og vi havde ikke det udstyr, der skulle til for at få ham fri. Vi måtte vente på hjælp, og tiden føltes uendelig.",
@@ -117,21 +117,21 @@ const historier = {
   },
   line: {
     navn: "Line",
-    rolle: "Forsvaret",
+    rolle: "Soldat",
     titel: "Mit liv gik i stå",
     fiktiv: true,
     tekst: ["Da jeg kom hjem fra udsendelse, gik alle andre videre med deres liv. Jeg stod stille. Jeg mistede lysten til de ting, jeg plejede at holde af.", "Det tog tid at bede om hjælp, men forløbet hos TFDI gav mig en plan og nogen at tale med. Langsomt er tingene begyndt at bevæge sig igen."],
   },
   jonas: {
     navn: "Jonas",
-    rolle: "Forsvaret",
+    rolle: "Soldat",
     titel: "Da min datter spurgte",
     fiktiv: true,
     tekst: ["Jeg kunne aldrig finde ro og søgte hele tiden det næste kick. En dag spurgte min datter, hvorfor jeg altid var vred. Det ramte mig.", "Jeg tog kontakt til TFDI samme uge. Familien har været med i forløbet, og i dag er der mere ro derhjemme, både for mig og for dem."],
   },
   anders: {
     navn: "Anders",
-    rolle: "Sygehus",
+    rolle: "Læge",
     titel: "Den, der skulle hjælpe",
     fiktiv: true,
     tekst: ["Som læge er jeg vant til at være den, andre kommer til. Det var svært at indrømme, at det var mig, der havde brug for hjælp.", "Det hjalp at møde en behandler, der forstod, hvordan hverdagen på et sygehus er. Jeg skulle ikke forklare alt fra bunden."],
@@ -152,7 +152,7 @@ const historier = {
   },
   mikkel: {
     navn: "Mikkel",
-    rolle: "Sygehus",
+    rolle: "Sygeplejerske",
     titel: "To år i stilhed",
     fiktiv: true,
     tekst: ["I to år bar jeg rundt på det alene. Jeg var bange for, hvad mine kolleger ville tænke, hvis jeg sagde, at jeg ikke havde det godt.", "Da jeg endelig sagde det højt, mødte jeg forståelse. Jeg ville ønske, jeg havde gjort det meget før."],

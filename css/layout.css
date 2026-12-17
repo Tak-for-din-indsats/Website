@@ -26,7 +26,7 @@
 
 .container {
   width: 100%;
-  max-width: var(--max-bredde);
+  max-width: calc(var(--max-bredde) + 2 * var(--side-padding));
   margin: 0 auto;
   padding-left: var(--side-padding);
   padding-right: var(--side-padding);
@@ -133,7 +133,7 @@
   text-transform: uppercase;
 }
 
-/* Burgermenu – vises først, når menuen ikke kan være der (se punkt 😎 */
+/* Burgermenu – vises først, når menuen ikke kan være der (se punkt 8) */
 .menu-button {
   display: none;
   flex-direction: column;
@@ -204,7 +204,7 @@
 /* Indholdets bredde og placering */
 .hero-container {
   width: 100%;
-  max-width: var(--max-bredde);
+  max-width: calc(var(--max-bredde) + 2 * var(--side-padding));
   margin: 0 auto;
   padding: 4rem var(--side-padding);
   position: relative;
@@ -229,11 +229,45 @@
   margin-top: 2rem;
 } */
 
-/* Hero gradient baggrund på undersider */
+/* Hero gradient baggrund på undersider.
+   Alle undersider har samme højde, så siderne ikke hopper,
+   når man skifter mellem dem. */
 .hero-subpage {
   background: var(--gradient-blaa-lyseblaa);
-  min-height: 520px;
+  min-height: 592px;
   overflow: hidden;
+}
+
+/* Indholdet i hero på undersider – samme luft på alle sider */
+.hero-subpage .hero-container {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+.hero-subpage .hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: none;
+}
+
+.hero-subpage .haandskrift,
+.hero-subpage h1,
+.hero-subpage .lead {
+  margin: 0;
+}
+
+.hero-subpage .lead {
+  max-width: 620px;
+}
+
+/* Knapperne i hero står på række */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 12px;
 }
 
 /* H1 er mindre på undersider end på forsiden */
@@ -703,7 +737,7 @@ main {
    Header, footer og fælles elementer på tablet og mobil
    ------------------------------------------------ */
 
-/* Under 1250 px er der ikke plads til hele menuen,
+/* Under 1200 px er der ikke plads til hele menuen,
    så den ligger i burgermenuen i stedet */
 @media (max-width: 1200px) {
   .navigation {
@@ -787,6 +821,18 @@ main {
 
   .hero-container {
     padding: 2rem 1rem 2.5rem;
+  }
+
+  .hero-subpage .hero-container {
+    padding: 32px 16px 40px;
+  }
+
+  .hero-subpage .hero-content {
+    gap: 14px;
+  }
+
+  .hero-buttons {
+    gap: 14px;
   }
 
   /* Brødteksten i hero må ikke gå hele vejen over */

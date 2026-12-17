@@ -178,15 +178,8 @@
    HERO
    ============================== */
 
-/* Genbrugt fra index.css.
-   Placerer heroens knapper ved siden af hinanden.
-   Afstand hentes fra general.css. */
-.hero-buttons {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: var(--afstand-sm);
-}
+/* Heroen styles samlet i layout.css (afsnit 3),
+   så alle undersider er lige høje og ens. */
 
 /* ==============================
    KAN DU GENKENDE DET?
@@ -331,9 +324,6 @@
   }
   /* Bruger den globale brødtekststørrelse
    for bedre læsbarhed på mobil. */
-  .hero-subpage .lead {
-    font-size: var(--broedtekst);
-  }
 }
 
 /* ==============================

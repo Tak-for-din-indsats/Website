@@ -24,34 +24,13 @@ html {
    2. HERO
    ------------------------------------------------ */
 
-/* 20 px mellem slogan, overskrift og brødtekst */
-.hero .haandskrift,
-.hero h1 {
-  margin-bottom: 20px;
-}
-
-.hero .lead {
-  margin-bottom: 0;
-}
+/* Heroen styles samlet i layout.css (afsnit 3),
+   så alle undersider er lige høje og ens. */
 
 /* Overskriften står på én linje som i prototypen */
-.hero-content {
-  max-width: none;
-}
 
 .hero h1 {
   white-space: nowrap;
-}
-
-.hero .lead {
-  max-width: 620px;
-}
-
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 32px;
 }
 
 /* ------------------------------------------------
@@ -107,6 +86,11 @@ html {
   height: 230px;
   object-fit: cover;
   object-position: center 65%;
+}
+
+/* Portrætbilleder vises fra toppen, så ansigtet er med */
+.nyt-foto-top {
+  object-position: center 20%;
 }
 
 .nyt-indhold {
@@ -189,24 +173,10 @@ html {
     padding-bottom: 2rem;
   }
 
-  .hero-subpage {
-    min-height: 291px;
-  }
-
   .hero h1 {
     white-space: normal;
   }
 
-  /* Hero: 14 px mellem linjerne og lidt mere over knapperne */
-  .hero .haandskrift,
-  .hero h1 {
-    margin-bottom: 14px;
-  }
-
-  .hero-buttons {
-    gap: 14px;
-    margin-top: 26px;
-  }
 
   /* Overskrifterne skifter farve på mobil som i prototypen */
   .nyt-sektion h2 {
@@ -273,6 +243,11 @@ html {
     color: var(--lyseblaa);
     font-size: 1.125rem;
     line-height: 1;
+  }
+
+  /* På mobil vises kun de fire nyeste kort, som i prototypen */
+  .nyt-kort:nth-child(n + 5) {
+    display: none;
   }
 
   /* Ingen pile at bladre med på mobil */

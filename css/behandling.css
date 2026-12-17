@@ -41,28 +41,8 @@ h2 {
    2. HERO
    ------------------------------------------------ */
 
-/* Hero er 592 px høj som i prototypen */
-.hero-subpage {
-  min-height: 592px;
-}
-
-/* 20 px mellem slogan, overskrift og brødtekst */
-.hero .haandskrift,
-.hero h1 {
-  margin-bottom: 20px;
-}
-
-.hero .lead {
-  margin-bottom: 0;
-}
-
-/* Knapperne i hero står på række */
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 32px;
-}
+/* Heroen styles samlet i layout.css (afsnit 3),
+   så alle undersider er lige høje og ens. */
 
 /* ------------------------------------------------
    3. HVILKEN HJÆLP TILBYDER TFDI
@@ -170,7 +150,7 @@ h2 {
 .proces-trin::before {
   content: "";
   position: absolute;
-  top: 60px;
+  top: 42.5px;
   left: 12.5%;
   right: 12.5%;
   height: 3px;
@@ -195,10 +175,10 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 120px;
-  height: 120px;
+  width: 88px;
+  height: 88px;
   border-radius: 50%;
-  font-size: var(--h2);
+  font-size: 2.25rem; /* 36 px */
   font-weight: var(--font-bold);
 }
 
@@ -406,25 +386,6 @@ h2 {
 
   .section .lead {
     margin-bottom: 12px;
-  }
-
-  .hero-subpage {
-    min-height: 291px;
-  }
-
-  /* Hero: 14 px mellem linjerne og lidt mere over knapperne */
-  .hero .haandskrift,
-  .hero h1 {
-    margin-bottom: 14px;
-  }
-
-  .hero .lead {
-    margin-bottom: 0;
-  }
-
-  .hero-buttons {
-    gap: 14px;
-    margin-top: 26px;
   }
 
   /* Behandlingskort – to kolonner */

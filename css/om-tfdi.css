@@ -46,15 +46,8 @@
    HERO – OM TFDI
    ============================== */
 
-/* Genbrugt fra viden.css og oprindeligt index.css.
-   Placerer knapperne ved siden af hinanden
-   og lader dem ombryde ved pladsmangel. */
-.hero-buttons {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: var(--afstand-sm);
-}
+/* Heroen styles samlet i layout.css (afsnit 3),
+   så alle undersider er lige høje og ens. */
 
 /* ==============================
    HVEM ER VI
@@ -385,16 +378,6 @@
 
   .grid-4-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--afstand-xs);
-  }
-
-  /* HERO */
-
-  .hero-subpage .lead {
-    font-size: var(--broedtekst);
-  }
-
-  .hero-buttons {
     gap: var(--afstand-xs);
   }
 

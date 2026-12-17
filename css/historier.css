@@ -17,17 +17,8 @@
    1. HERO
    ------------------------------------------------ */
 
-.hero h1 {
-  margin-bottom: var(--afstand-sm);
-}
-
-/* Knapperne i hero står på række */
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--afstand-sm);
-  margin-top: var(--afstand-md);
-}
+/* Heroen styles samlet i layout.css (afsnit 3),
+   så alle undersider er lige høje og ens. */
 
 /* ------------------------------------------------
    2. HISTORIER (MOSAIK)
@@ -199,10 +190,6 @@
   .section {
     padding-top: var(--afstand-lg);
     padding-bottom: var(--afstand-lg);
-  }
-
-  .hero-buttons {
-    margin-top: var(--afstand-sm);
   }
 
   /* Kun de første 12 historier vises, indtil man klikker */

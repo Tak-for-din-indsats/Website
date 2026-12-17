@@ -70,11 +70,11 @@ quoteDots.forEach((dot, index) => {
   });
 });
 
-// Automatisk skift hvert 6. sekund
+// Automatisk skift hvert 8. sekund
 setInterval(() => {
   const nextQuote = (currentQuote + 1) % quotes.length;
   showQuote(nextQuote);
-}, 2000);
+}, 5000);
 
 /* Beskrivelse af funktioner:
 querySelector       Finder burgermenu-knappen og navigationen i HTML

@@ -7,7 +7,7 @@ document.querySelectorAll(".stories-section").forEach((section) => {
   if (!track || !dotsContainer || !prevButton || !nextButton) return;
 
   function getPageCount() {
-    return Math.max(1, Math.ceil((track.scrollWidth - track.clientWidth) / track.clientWidth) + 1);
+    return Math.max(1, Math.round((track.scrollWidth - track.clientWidth) / track.clientWidth) + 1);
   }
 
   function updateNavigation() {
@@ -58,3 +58,28 @@ document.querySelectorAll(".stories-section").forEach((section) => {
 
   createDots();
 });
+
+// Pilene under kommende events bladrer fire kort frem eller tilbage
+const eventsListe = document.querySelector(".events-list");
+const eventsForrige = document.querySelector(".events-prev");
+const eventsNaeste = document.querySelector(".events-next");
+
+if (eventsListe && eventsForrige && eventsNaeste) {
+  function opdaterEventsPile() {
+    const maks = eventsListe.scrollWidth - eventsListe.clientWidth;
+    eventsForrige.disabled = eventsListe.scrollLeft <= 1;
+    eventsNaeste.disabled = eventsListe.scrollLeft >= maks - 1;
+  }
+
+  eventsForrige.addEventListener("click", () => {
+    eventsListe.scrollBy({ left: -eventsListe.clientWidth, behavior: "smooth" });
+  });
+
+  eventsNaeste.addEventListener("click", () => {
+    eventsListe.scrollBy({ left: eventsListe.clientWidth, behavior: "smooth" });
+  });
+
+  eventsListe.addEventListener("scroll", opdaterEventsPile);
+  window.addEventListener("resize", opdaterEventsPile);
+  opdaterEventsPile();
+}

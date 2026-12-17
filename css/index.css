@@ -697,7 +697,10 @@
 .events-arrows {
   display: none;
 }
-
+/* På mobil vises kun de fire første events */
+.event-card:nth-child(n + 5) {
+  display: none;
+}
 /* =================================================
    FORSIDEN – DESKTOP
    ================================================= */
@@ -759,12 +762,23 @@
   }
 
   .events-list {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-direction: row;
     gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
   }
 
-  .event-card {
+  .events-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .event-card,
+  .event-card:nth-child(n + 5) {
+    display: flex;
+    flex: 0 0 calc((100% - 72px) / 4);
+    scroll-snap-align: start;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -822,7 +836,13 @@
   }
 
   .quote-text {
-    font-size: var(--citat);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 22em;
+    min-height: 2.3em;
+    font-size: 2.5rem; /* 40 px */
+    text-wrap: balance;
     margin-bottom: 32px;
   }
 
@@ -1039,7 +1059,7 @@
   .process-steps::before {
     content: "";
     position: absolute;
-    top: 98.5px;
+    top: 82.5px;
     left: 12.5%;
     right: 12.5%;
     height: 3px;
@@ -1064,9 +1084,9 @@
 
   /* Nummercirkler */
   .process-number {
-    width: 120px;
-    height: 120px;
-    font-size: 3rem; /* 48 px */
+    width: 88px;
+    height: 88px;
+    font-size: 2.25rem; /* 36 px */
     background-color: var(--moerkeblaa);
     color: var(--hvid);
   }
@@ -1444,6 +1464,11 @@
     gap: 8px;
     overflow: visible;
     scroll-snap-type: none;
+  }
+
+  /* På mobil og tablet vises kun de fire første historier */
+  .story-card:nth-child(n + 5) {
+    display: none;
   }
 
   .story-card {
