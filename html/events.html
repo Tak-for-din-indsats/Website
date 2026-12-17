@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFDI Events og nyheder</title>
+
+    <!-- Google Fonts: Chakra Petch og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/events.css">
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/events.js" defer></script>
+</head>
+
+
+
+<body id="top">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="header-logo">
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+            </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="faggrupper.html">Faggrupper</a>
+                <a href="historier.html">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html" aria-current="page">Events</a>
+                <a href="om-tfdi.html">Om os</a>
+            </nav>
+
+            <!-- Knapper og ikoner -->
+            <div class="header-actions">
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
+                <a href="stoet.html" class="button button-lyseblaa">Støt</a>
+
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
+            <a href="behandling.html">Brug for hjælp</a>
+            <a href="faggrupper.html">Faggrupper</a>
+            <a href="historier.html">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html" aria-current="page">Events</a>
+            <a href="stoet.html">Støt</a>
+            <a href="om-tfdi.html">Om os</a>
+        </nav>
+    </header>
+
+
+
+    <main>
+
+
+        <!-- HERO – EVENTS OG NYHEDER -->
+        <section class="hero hero-subpage">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <p class="haandskrift">Nyt fra TFDI</p>
+
+                    <h1>Events og nyheder</h1>
+
+                    <p class="lead tekst-hvid">
+                        Webinarer, arrangementer og nyt fra TFDI, samlet ét sted.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="behandling.html" class="button button-hero button-orange">Få hjælp</a>
+                        <a href="#footer" class="button button-hero button-lyseblaa">Tilmeld nyhedsbrevet</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: KOMMENDE EVENTS -->
+        <section class="section section-light pattern-section pattern-blue nyt-sektion" id="events">
+
+            <div class="container">
+
+                <h2 class="tekst-orange">Kommende events</h2>
+
+                <p class="lead tekst-moerkeblaa">
+                    Mød os og andre fra frontlinjen til webinarer, arrangementer og indsamlinger.
+                </p>
+
+                <!-- Eventkort – links indsættes senere -->
+                <div class="nyt-liste" id="events-liste">
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/events01.webp" alt="Person der sover i en seng" class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">Webinar · 14. jan. 2027</span>
+                            <h3>Søvn og belastning</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/events02.webp" alt="Panel der taler til et publikum ved borde"
+                            class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">Arrangement · 2. feb. 2027</span>
+                            <h3>Pårørendeaften i Aarhus</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/events03.webp" alt="Løbere til et motionsløb" class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">Event · 20. feb. 2027</span>
+                            <h3>Indsamlingsløb for frontpersonale</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/events04.webp" alt="Bærbar computer med et videomøde"
+                            class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">Webinar · 8. mar. 2027</span>
+                            <h3>Når kroppen er i alarmberedskab</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                </div>
+
+                <!-- Pile til at bladre -->
+                <div class="nyt-pile">
+                    <button type="button" class="nyt-pil-knap" data-maal="events-liste" data-retning="-1"
+                        aria-label="Forrige">←</button>
+                    <button type="button" class="nyt-pil-knap" data-maal="events-liste" data-retning="1"
+                        aria-label="Næste">→</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: NYHEDER -->
+        <section class="section bg-gradient-blaa-orange nyt-sektion nyt-moerk" id="nyheder">
+
+            <div class="container">
+
+                <h2 class="tekst-hvid">Nyheder</h2>
+
+                <p class="lead tekst-hvid">
+                    Det seneste fra TFDI om behandling, politik og fællesskab.
+                </p>
+
+                <!-- Nyhedskort – links indsættes senere -->
+                <div class="nyt-liste" id="nyheder-liste">
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/nyhed1.webp" alt="Træt sygeplejerske på en nattevagt"
+                            class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">12. nov. 2026</span>
+                            <h3>TFDI får 200.000 kr. på finansloven</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/nyhed2.webp" alt="Sygeplejerske på en hospitalsgang"
+                            class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">28. okt. 2026</span>
+                            <h3>Indsamlingsaften samlede 366.000 kr. ind</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/nyhed3.webp" alt="Læge i et laboratorium" class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">3. okt. 2026</span>
+                            <h3>Webinar: Nye behandlingsformer mod PTSD</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                    <a href="#" class="nyt-kort">
+                        <img src="../images/billeder/faggruppe-politi.webp" alt="Politibetjent ved patruljevognen"
+                            class="nyt-foto">
+                        <div class="nyt-indhold">
+                            <span class="nyt-dato">15. sep. 2026</span>
+                            <h3>Ny samarbejdspartner inden for kropsterapi</h3>
+                        </div>
+                        <span class="nyt-pil" aria-hidden="true">›</span>
+                    </a>
+
+                </div>
+
+                <!-- Pile til at bladre -->
+                <div class="nyt-pile">
+                    <button type="button" class="nyt-pil-knap" data-maal="nyheder-liste" data-retning="-1"
+                        aria-label="Forrige">←</button>
+                    <button type="button" class="nyt-pil-knap" data-maal="nyheder-liste" data-retning="1"
+                        aria-label="Næste">→</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- LOGO OG BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+                </a>
+
+                <h3>Tak for din indsats</h3>
+
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
+            </div>
+
+
+            <!-- NYHEDSBREV -->
+            <div class="footer-newsletter">
+
+                <h3>Nyhedsbrev</h3>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUNDLINJE -->
+        <div class="footer-bottom">
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

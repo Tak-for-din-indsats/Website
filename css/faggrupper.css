@@ -1,0 +1,308 @@
+/* ================================================
+   TFDI — faggrupper.css
+   ------------------------------------------------
+   Indhold:
+   1. Fælles for siden
+   2. Hero
+   3. Vælg din faggruppe (cirkler)
+   4. Faggrupper (seks sektioner)
+   5. Mobil
+
+   Farver, fonte, tekstklasser og baggrunde kommer
+   fra general.css. Sektioner, containere, mønstre
+   og knapper kommer fra layout.css.
+   ================================================ */
+
+/* ------------------------------------------------
+   1. FÆLLES FOR SIDEN
+   ------------------------------------------------ */
+
+/* Siden scroller blødt ned til en faggruppe */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------------------------
+   2. HERO
+   ------------------------------------------------ */
+
+/* 20 px mellem slogan, overskrift og brødtekst */
+.hero .haandskrift,
+.hero h1 {
+  margin-bottom: 20px;
+}
+
+.hero .lead {
+  margin-bottom: 0;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* ------------------------------------------------
+   3. VÆLG DIN FAGGRUPPE
+   ------------------------------------------------ */
+
+.faggruppe-valg-sektion .eyebrow {
+  margin-bottom: 16px;
+}
+
+.section h2 {
+  margin-bottom: 0;
+}
+
+/* Seks cirkler fordelt over hele bredden */
+.faggruppe-valg {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.faggruppe-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 150px;
+  color: var(--moerkeblaa);
+  font-size: var(--h4);
+  font-weight: var(--font-bold);
+  text-align: center;
+  text-decoration: none;
+}
+
+.faggruppe-cirkel {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: left top;
+  box-shadow: 0 10px 28px rgba(46, 92, 150, 0.45);
+  transition: transform 0.2s ease;
+}
+
+.faggruppe-link:hover .faggruppe-cirkel {
+  transform: translateY(-4px);
+}
+
+.faggruppe-link:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+/* ------------------------------------------------
+   4. FAGGRUPPER
+   ------------------------------------------------ */
+
+/* Tekst til venstre og foto til højre */
+.faggruppe-container {
+  display: grid;
+  grid-template-columns: minmax(0, 840px) 280px;
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 40px;
+}
+
+/* Fotoet og overskriften ligger direkte i griddet på desktop */
+.faggruppe-top {
+  display: contents;
+}
+
+.faggruppe-foto {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  width: 280px;
+  height: 440px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.faggruppe-titel {
+  grid-column: 1;
+  padding-top: 16px;
+}
+
+.faggruppe-titel .eyebrow {
+  margin-bottom: 8px;
+}
+
+/* To kolonner med punkter */
+.faggruppe-kolonner {
+  grid-column: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.faggruppe-kolonne h3 {
+  margin-bottom: 12px;
+  color: inherit;
+}
+
+.faggruppe-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.faggruppe-liste li {
+  position: relative;
+  padding-left: 20px;
+  font-size: var(--broedtekst);
+  line-height: 1.5;
+}
+
+/* Prikken foran hvert punkt */
+.faggruppe-liste li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--orange);
+}
+
+/* Hvide prikker på de mørke sektioner */
+.faggruppe-moerk .faggruppe-liste li::before {
+  background-color: var(--hvid);
+}
+
+/* Knappen er lidt større end de andre knapper */
+.faggruppe-knap {
+  grid-column: 1;
+  justify-self: start;
+  width: 220px;
+  height: 64px;
+  font-size: 1.125rem;
+}
+
+/* ------------------------------------------------
+   5. MOBIL
+   Skriftstørrelserne bliver automatisk mindre via
+   variablerne i general.css.
+   ------------------------------------------------ */
+
+@media (max-width: 767px) {
+  /* Luft i sektionerne som i prototypen */
+  .section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .pattern-section {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
+  /* Hero: 14 px mellem linjerne og lidt mere over knappen */
+  .hero .haandskrift,
+  .hero h1 {
+    margin-bottom: 14px;
+  }
+
+  .hero-buttons {
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  /* Vælg din faggruppe – kort i tre kolonner */
+  .faggruppe-valg-sektion .eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .faggruppe-valg {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .faggruppe-link {
+    align-items: stretch;
+    gap: 6px;
+    width: auto;
+    padding-bottom: 8px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--kort-blaa);
+    color: var(--hvid);
+    font-size: 0.6875rem;
+    font-weight: var(--font-semibold);
+    text-align: left;
+  }
+
+  .faggruppe-link span {
+    padding: 0 8px;
+  }
+
+  .faggruppe-cirkel {
+    width: 100%;
+    height: 90px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  /* Faggrupper – foto ved siden af overskriften */
+  .faggruppe-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .faggruppe-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .faggruppe-foto {
+    width: 104px;
+    height: 104px;
+    flex-shrink: 0;
+    border-radius: 12px;
+  }
+
+  .faggruppe-titel {
+    padding-top: 0;
+  }
+
+  .faggruppe-titel .eyebrow {
+    margin-bottom: 4px;
+  }
+
+  .faggruppe-kolonner {
+    gap: 12px;
+  }
+
+  .faggruppe-kolonne h3 {
+    font-size: 0.75rem;
+  }
+
+  .faggruppe-liste li::before {
+    top: 3px;
+  }
+
+  .faggruppe-knap {
+    width: auto;
+    height: 28px;
+    padding: 0 12px;
+    font-size: 0.6875rem;
+  }
+
+  /* Ingen løft-effekt på mobil */
+  .faggruppe-link:hover .faggruppe-cirkel {
+    transform: none;
+  }
+}

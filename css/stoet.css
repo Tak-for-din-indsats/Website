@@ -1,0 +1,562 @@
+/* ================================================
+   TFDI — stoet.css
+   ------------------------------------------------
+   Indhold:
+   1. Fælles for siden
+   2. Hero
+   3. Vær med til at hjælpe
+   4. Bliv medlem
+   5. Giv et bidrag
+   6. Køb merch og Bliv frivillig
+   7. Mobil
+
+   Farver, fonte, tekstklasser og baggrunde kommer
+   fra general.css. Sektioner, containere, mønstre
+   og knapper kommer fra layout.css.
+   ================================================ */
+
+/* ------------------------------------------------
+   1. FÆLLES FOR SIDEN
+   ------------------------------------------------ */
+
+/* Siden scroller blødt ned, når man klikker på en knap */
+html {
+  scroll-behavior: smooth;
+}
+
+.section h2 {
+  margin-bottom: 0;
+}
+
+/* ------------------------------------------------
+   2. HERO
+   ------------------------------------------------ */
+
+/* 20 px mellem slogan, overskrift og brødtekst */
+.hero .haandskrift,
+.hero h1 {
+  margin-bottom: 20px;
+}
+
+.hero .lead {
+  margin-bottom: 0;
+}
+
+/* Hero er 562 px høj som i prototypen */
+.hero-subpage {
+  min-height: 562px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* ------------------------------------------------
+   3. VÆR MED TIL AT HJÆLPE
+   ------------------------------------------------ */
+
+/* Tekst til venstre og billede til højre */
+.stoet-container {
+  display: grid;
+  grid-template-columns: minmax(621px, 631px) minmax(0, 520px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+}
+
+.stoet-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stoet-tekst p {
+  margin-bottom: 0;
+}
+
+/* De fire knapper står altid på én linje */
+.stoet-knapper {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+/* Billedet med statistikken ovenpå */
+.stoet-billede {
+  position: relative;
+  height: 560px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.stoet-billede img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Mørk fade bag teksten */
+.stoet-billede::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 300px;
+  background: linear-gradient(180deg, rgba(14, 35, 64, 0) 0%, rgba(14, 35, 64, 0.95) 100%);
+}
+
+.stoet-statistik {
+  position: absolute;
+  left: 40px;
+  right: 40px;
+  bottom: 40px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stoet-tal {
+  color: var(--orange);
+  font-size: 3.25rem;
+  font-weight: var(--font-bold);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.stoet-statistik-tekst {
+  color: var(--hvid);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.stoet-kilde {
+  color: var(--lyseblaa);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------
+   4. BLIV MEDLEM
+   ------------------------------------------------ */
+
+.medlem-sektion {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* Priskort til venstre og tekst til højre */
+.medlem-container {
+  display: grid;
+  grid-template-columns: 420px minmax(0, 684px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 96px;
+}
+
+.priskort {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 48px;
+  border-radius: 24px;
+  background-color: var(--moerkeblaa);
+  box-shadow: 0 16px 40px rgba(14, 35, 64, 0.25);
+  text-align: center;
+}
+
+.priskort .eyebrow {
+  margin-bottom: 0;
+}
+
+.priskort-pris {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.priskort-beloeb {
+  color: var(--hvid);
+  font-size: 6.5rem;
+  font-weight: var(--font-bold);
+  line-height: 1;
+}
+
+.priskort-periode {
+  color: var(--creme);
+  font-size: var(--h3);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+}
+
+.priskort-tagline {
+  max-width: 250px;
+  margin: 20px 0 24px;
+  color: var(--orange);
+  font-family: var(--font-accent);
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: var(--font-medium);
+  line-height: 1.2;
+}
+
+.priskort-knap {
+  width: 100%;
+}
+
+.medlem-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.medlem-tekst .eyebrow {
+  margin-bottom: 0;
+}
+
+.medlem-tekst p:not(.eyebrow) {
+  margin-bottom: 0;
+  font-size: var(--lead);
+}
+
+/* ------------------------------------------------
+   5. GIV ET BIDRAG
+   ------------------------------------------------ */
+
+/* Tekst til venstre og donationsboks til højre */
+.donation-container {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) 600px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.donation-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.donation-tekst .eyebrow {
+  margin-bottom: 0;
+}
+
+.donation-tekst .lead {
+  max-width: 480px;
+  margin-bottom: 0;
+}
+
+.donation-boks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 40px;
+  border-radius: 16px;
+  background-color: var(--moerkeblaa);
+}
+
+/* Månedligt eller én gang */
+.donation-frekvens {
+  display: flex;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.frekvens-knap {
+  height: 44px;
+  padding: 0 22px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--hvid);
+  font-family: var(--font-tekst);
+  font-size: 0.9375rem;
+  font-weight: var(--font-semibold);
+  cursor: pointer;
+}
+
+.frekvens-knap.aktiv {
+  background-color: var(--orange);
+}
+
+/* De fire beløb */
+.donation-beloeb {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.beloeb-knap {
+  height: 72px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 14px;
+  background: transparent;
+  color: var(--hvid);
+  font-family: var(--font-tekst);
+  font-size: var(--h3);
+  font-weight: var(--font-bold);
+  cursor: pointer;
+}
+
+.beloeb-knap.aktiv {
+  border-color: var(--lyseblaa);
+  background-color: var(--lyseblaa);
+  color: var(--moerkeblaa);
+}
+
+.frekvens-knap:focus-visible,
+.beloeb-knap:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 2px;
+}
+
+.donation-note {
+  margin-bottom: 0;
+  color: var(--hvid);
+  font-size: 0.9375rem;
+}
+
+.donation-knap {
+  width: 100%;
+}
+
+/* ------------------------------------------------
+   6. KØB MERCH OG BLIV FRIVILLIG
+   ------------------------------------------------ */
+
+.stoet-to-kolonner {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* Overskrift til venstre og tekst til højre */
+.to-kolonner-container {
+  display: grid;
+  grid-template-columns: minmax(0, 480px) minmax(0, 640px);
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.to-kolonner-overskrift {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.to-kolonner-overskrift .eyebrow {
+  margin-bottom: 0;
+}
+
+.to-kolonner-tekst {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 36px;
+}
+
+.to-kolonner-tekst p {
+  margin-bottom: 0;
+  font-size: var(--lead);
+}
+
+.to-kolonner-tekst .button {
+  margin-top: 24px;
+}
+
+/* ------------------------------------------------
+   7. MOBIL
+   Skriftstørrelserne bliver automatisk mindre via
+   variablerne i general.css.
+   ------------------------------------------------ */
+
+@media (max-width: 1100px) {
+  .stoet-container,
+  .medlem-container,
+  .donation-container,
+  .to-kolonner-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Luft i sektionerne som i prototypen */
+  .section,
+  .medlem-sektion,
+  .stoet-to-kolonner {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .pattern-section,
+  .pattern-section.stoet-to-kolonner {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .hero-subpage {
+    min-height: 291px;
+  }
+
+  /* Hero: 14 px mellem linjerne og lidt mere over knapperne */
+  .hero .haandskrift,
+  .hero h1 {
+    margin-bottom: 14px;
+  }
+
+  .hero-buttons {
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  /* Vær med til at hjælpe – tekst over billedet */
+  .stoet-container {
+    gap: 14px;
+  }
+
+  .stoet-tekst {
+    gap: 14px;
+  }
+
+  .stoet-knapper {
+    gap: 10px;
+  }
+
+  .stoet-billede {
+    height: 180px;
+  }
+
+  .stoet-statistik {
+    left: 14px;
+    right: 14px;
+    bottom: 15px;
+  }
+
+  .stoet-tal {
+    font-size: 1.125rem;
+  }
+
+  .stoet-statistik-tekst,
+  .stoet-kilde {
+    font-size: 0.625rem;
+  }
+
+  /* Bliv medlem – tekst først og priskortet under */
+  .medlem-container {
+    gap: 16px;
+  }
+
+  .medlem-tekst {
+    order: -1;
+    gap: 14px;
+  }
+
+  .priskort {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: none;
+    text-align: left;
+  }
+
+  .priskort-label {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* Beløb og "om året" på samme linje */
+  .priskort-pris {
+    grid-column: 1;
+    grid-row: 2;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 4px;
+  }
+
+  .priskort-beloeb {
+    font-size: 1.5rem;
+  }
+
+  .priskort-periode {
+    font-size: 0.6875rem;
+  }
+
+  .priskort-knap {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: auto;
+  }
+
+  .priskort-tagline {
+    grid-column: 1 / -1;
+    max-width: none;
+    margin: 0;
+    font-size: 0.75rem;
+  }
+
+  /* Giv et bidrag */
+  .donation-container {
+    gap: 14px;
+  }
+
+  .donation-tekst {
+    gap: 14px;
+  }
+
+  .donation-boks {
+    gap: 14px;
+    padding: 19px 20px 40px;
+  }
+
+  .frekvens-knap {
+    height: 38px;
+    font-size: 0.6875rem;
+  }
+
+  .donation-beloeb {
+    gap: 10px;
+  }
+
+  .beloeb-knap {
+    height: 21px;
+    border-radius: 14px;
+    font-size: 0.6875rem;
+  }
+
+  .donation-note {
+    font-size: 0.625rem;
+  }
+
+  /* Køb merch og Bliv frivillig – overskrift over teksten */
+  .to-kolonner-container {
+    gap: 14px;
+  }
+
+  .to-kolonner-overskrift {
+    gap: 14px;
+  }
+
+  .to-kolonner-tekst {
+    gap: 14px;
+    padding-top: 10px;
+  }
+
+  .to-kolonner-tekst .button {
+    margin-top: 18px;
+  }
+}

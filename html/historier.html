@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFDI Personlige historier</title>
+
+    <!-- Google Fonts: Chakra Petch og Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/historier.css">
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/historier.js" defer></script>
+</head>
+
+
+
+<body id="top">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="header-logo">
+                <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+            </a>
+
+            <div class="header-eyebrow">
+                <span>Tak for</span>
+                <span>din indsats</span>
+            </div>
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="behandling.html">Brug for hjælp</a>
+                <a href="faggrupper.html">Faggrupper</a>
+                <a href="historier.html" aria-current="page">Historier</a>
+                <a href="viden.html">Viden</a>
+                <a href="events.html">Events</a>
+                <a href="om-tfdi.html">Om os</a>
+            </nav>
+
+            <!-- Knapper og ikoner -->
+            <div class="header-actions">
+                <a href="behandling.html" class="button button-orange">Få hjælp</a>
+                <a href="stoet.html" class="button button-lyseblaa">Støt</a>
+
+                <button class="menu-button" id="menu-button" aria-label="Åbn menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- MOBILNAVIGATION -->
+        <nav class="burger-navigation" id="burger-navigation">
+            <a href="index.html">Forside</a>
+            <a href="behandling.html">Brug for hjælp</a>
+            <a href="faggrupper.html">Faggrupper</a>
+            <a href="historier.html" aria-current="page">Personlige historier</a>
+            <a href="viden.html">Viden</a>
+            <a href="events.html">Events</a>
+            <a href="stoet.html">Støt</a>
+            <a href="om-tfdi.html">Om os</a>
+        </nav>
+    </header>
+
+
+
+
+    <main>
+
+
+        <!-- HERO – PERSONLIGE HISTORIER -->
+        <section class="hero hero-subpage">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <p class="haandskrift">Du er ikke alene.</p>
+
+                    <h1>Personlige historier</h1>
+
+                    <p class="lead tekst-hvid">
+                        Mennesker fra frontlinjen fortæller om deres vej fra de første tegn til livet efter behandling.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="behandling.html" class="button button-hero button-orange">Få hjælp</a>
+                        <a href="#del-historie" class="button button-hero button-lyseblaa">Del din historie</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: HISTORIER -->
+        <section class="section section-light pattern-section pattern-blue">
+
+            <div class="container">
+
+                <h2 class="visually-hidden">Historier</h2>
+
+                <!-- Mosaik med historier og citater -->
+                <div class="historie-mosaik" id="historie-mosaik">
+
+                    <!-- Martin -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-martin-politi.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Martin</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Politi</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg troede, jeg bare var træt.”</p>
+                        </div>
+                        <span class="ny-maerkat bg-lyseblaa tekst-moerkeblaa">Ny historie</span>
+                        <button type="button" class="historie-aaben" data-historie="martin">
+                            <span class="visually-hidden">Læs Martins historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Søren -->
+                    <figure class="citat-kort bg-gradient-blaa-lyseblaa tekst-hvid">
+                        <blockquote>
+                            <span class="citat-tegn tekst-fersken" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Til sidst kunne jeg ikke genkende mig selv, jeg var ikke rar længere.
+                            </p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Søren</span><span class="citat-rolle">Ambulanceredder</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="soeren">
+                            <span class="visually-hidden">Læs Sørens historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Sara -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-sara-ambulance.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Sara</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Ambulanceredder</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Det sætter sig i kroppen.”</p>
+                        </div>
+                        <span class="ny-maerkat bg-lyseblaa tekst-moerkeblaa">Ny historie</span>
+                        <button type="button" class="historie-aaben" data-historie="sara">
+                            <span class="visually-hidden">Læs Saras historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Thomas -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-thomas-brand.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Thomas</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Brandmand</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg holdt sammen på mig selv.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="thomas">
+                            <span class="visually-hidden">Læs Thomas' historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Line -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-line-forsvar.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Line</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Forsvaret</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Mit liv gik i stå.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="line">
+                            <span class="visually-hidden">Læs Lines historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Anders -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-anders-sygehus.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Anders</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Sygehus</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg var den, der skulle hjælpe.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="anders">
+                            <span class="visually-hidden">Læs Anders' historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Camilla -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-camilla-politi.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Camilla</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Politibetjent</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg sagde ja til alle vagter for at slippe
+                                for at tænke.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="camilla">
+                            <span class="visually-hidden">Læs Camillas historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Mette -->
+                    <figure class="citat-kort bg-gradient-blaa-orange tekst-hvid">
+                        <blockquote>
+                            <span class="citat-tegn" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Det sværeste var at bede om hjælp. Det bedste var, at jeg gjorde det.
+                            </p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Mette</span><span class="citat-rolle">Fængselsbetjent</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="mette">
+                            <span class="visually-hidden">Læs Mettes historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Citat: Jonas -->
+                    <figure class="citat-kort bg-gradient-blaa-lyseblaa tekst-hvid">
+                        <blockquote>
+                            <span class="citat-tegn tekst-fersken" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Jeg kunne aldrig finde ro, jeg søgte det ene dopamin kick, efter det
+                                andet.</p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Jonas</span><span class="citat-rolle">Forsvaret</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="jonas">
+                            <span class="visually-hidden">Læs Jonas' historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Jonas -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-jonas-forsvar.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Jonas</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Forsvaret</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Det var først, da min datter spurgte, jeg
+                                forstod det.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="jonas">
+                            <span class="visually-hidden">Læs Jonas' historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Mette -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-mette-faengsel.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Mette</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Fængselsbetjent</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg var altid på vagt, også derhjemme.”
+                            </p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="mette">
+                            <span class="visually-hidden">Læs Mettes historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Ali -->
+                    <article class="historie-kort bg-kort-blaa">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-ali-politi.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Ali</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Politibetjent</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg troede, det hørte med til jobbet.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="ali">
+                            <span class="visually-hidden">Læs Alis historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Louise -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-louise-ambulance.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Louise</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Ambulanceredder</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg tog nætterne med hjem.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="louise">
+                            <span class="visually-hidden">Læs Louises historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Søren -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-soeren-ambulance.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Søren</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Ambulanceredder</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Til sidst kunne jeg ikke genkende mig
+                                selv.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="soeren">
+                            <span class="visually-hidden">Læs Sørens historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Sara -->
+                    <figure class="citat-kort bg-gradient-blaa-orange tekst-hvid ekstra-historie">
+                        <blockquote>
+                            <span class="citat-tegn" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Det sætter sig i kroppen, som uro, en sitren og ubehag, man ikke kan
+                                kontrollere.</p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Sara</span><span class="citat-rolle">Ambulanceredder</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="sara">
+                            <span class="visually-hidden">Læs Saras historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Maria -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-maria-laege.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Maria</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Læge</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg kunne ikke slukke for vagten.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="maria">
+                            <span class="visually-hidden">Læs Marias historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Rasmus -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-rasmus-faengsel.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Rasmus</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Fængselsbetjent</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Det hjalp at tale med en, der havde været
+                                der.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="rasmus">
+                            <span class="visually-hidden">Læs Rasmus' historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Louise -->
+                    <figure class="citat-kort bg-gradient-blaa-lyseblaa tekst-hvid ekstra-historie">
+                        <blockquote>
+                            <span class="citat-tegn tekst-fersken" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Jeg kan mærke mig selv igen, og føler jeg er ved at kende mig selv
+                                igen.</p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Louise</span><span class="citat-rolle">Ambulanceredder</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="louise">
+                            <span class="visually-hidden">Læs Louises historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Sofie -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-sofie-brand.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Sofie</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Brand og redning</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Det var en kollega, der sagde det først.”
+                            </p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="sofie">
+                            <span class="visually-hidden">Læs Sofies historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Kristian -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-kristian-sygeplejerske.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Kristian</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Sygeplejerske</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg passede på alle andre end mig selv.”
+                            </p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="kristian">
+                            <span class="visually-hidden">Læs Kristians historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Katrine -->
+                    <figure class="citat-kort bg-gradient-blaa-orange tekst-hvid ekstra-historie">
+                        <blockquote>
+                            <span class="citat-tegn" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Jeg mistede stille lysten til at være social, jeg havde ikke noget
+                                tilovers.</p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Katrine</span><span class="citat-rolle">Brand og redning</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="katrine">
+                            <span class="visually-hidden">Læs Katrines historie</span>
+                        </button>
+                    </figure>
+
+                    <!-- Katrine -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-katrine-brand.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Katrine</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Brand og redning</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Lugten af røg fulgte mig hjem.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="katrine">
+                            <span class="visually-hidden">Læs Katrines historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Mikkel -->
+                    <article class="historie-kort bg-kort-blaa ekstra-historie">
+                        <div class="historie-foto">
+                            <img src="../images/billeder/historie-mikkel-sygehus.webp" alt="" loading="lazy">
+                        </div>
+                        <div class="historie-tekst">
+                            <h3 class="tekst-hvid">Mikkel</h3>
+                            <p class="lille-tekst tekst-fersken historie-rolle">Sygehus</p>
+                            <p class="lille-tekst tekst-hvid historie-citat">“Jeg ventede to år, før jeg sagde det
+                                højt.”</p>
+                        </div>
+                        <button type="button" class="historie-aaben" data-historie="mikkel">
+                            <span class="visually-hidden">Læs Mikkels historie</span>
+                        </button>
+                    </article>
+
+                    <!-- Citat: Martin -->
+                    <figure class="citat-kort bg-gradient-blaa-lyseblaa tekst-hvid ekstra-historie">
+                        <blockquote>
+                            <span class="citat-tegn tekst-fersken" aria-hidden="true">“</span>
+                            <p class="citat-tekst">Jeg troede, jeg bare var træt, det følte jeg alle sagde de var.</p>
+                        </blockquote>
+                        <figcaption class="lille-tekst">
+                            <span class="citat-streg" aria-hidden="true"></span>
+                            <span class="citat-navn">Martin</span><span class="citat-rolle">Politi</span>
+                        </figcaption>
+                        <button type="button" class="historie-aaben" data-historie="martin">
+                            <span class="visually-hidden">Læs Martins historie</span>
+                        </button>
+                    </figure>
+
+                </div>
+
+                <!-- Vis flere -->
+                <div class="vis-flere">
+                    <button type="button" class="button button-hero button-lyseblaa" id="vis-flere-knap"
+                        aria-controls="historie-mosaik">
+                        Vis flere historier ↓
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECTION: DEL DIN HISTORIE -->
+        <section class="section bg-gradient-blaa-lyseblaa del-historie" id="del-historie">
+
+            <div class="container">
+
+                <h2 class="tekst-hvid">Vil du dele din historie?</h2>
+
+                <p class="tekst-hvid">Del din historie med os, så andre kan spejle sig og vide at de ikke er alene</p>
+
+                <a href="behandling.html#kontakt" class="button button-standard button-orange">Kontakt os</a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- POP-UP MED HISTORIEN -->
+        <dialog class="historie-popup" id="historie-popup" aria-labelledby="popup-navn">
+
+            <button type="button" class="popup-luk" id="popup-luk" aria-label="Luk historien">×</button>
+
+            <div class="popup-indhold">
+
+                <img src="" alt="" class="popup-foto" id="popup-foto">
+
+                <div class="popup-tekst">
+                    <h2 id="popup-navn"></h2>
+                    <p class="popup-rolle lille-tekst tekst-orange" id="popup-rolle"></p>
+                    <p class="popup-titel" id="popup-titel"></p>
+                    <div class="popup-historie" id="popup-historie"></div>
+                    <p class="popup-kilde lille-tekst" id="popup-kilde"></p>
+                    <a href="behandling.html" class="button button-standard button-orange popup-knap">Få hjælp</a>
+                </div>
+
+            </div>
+
+        </dialog>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- LOGO OG BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="../images/logo/logo3-hvid.svg" alt="TFDI – Tak for din indsats">
+                </a>
+
+                <h3>Tak for din indsats</h3>
+
+                <p>
+                    Vi passer på dem, der passer på os.
+                </p>
+
+            </div>
+
+
+            <!-- NYHEDSBREV -->
+            <div class="footer-newsletter">
+
+                <h3>Nyhedsbrev</h3>
+
+                <p>
+                    Få nyheder og viden direkte i din indbakke.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <label for="newsletter-email" class="visually-hidden">
+                        Din e-mail
+                    </label>
+
+                    <input type="email" id="newsletter-email" placeholder="Din e-mail" required>
+
+                    <button type="submit">
+                        Tilmeld
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- KONTAKT OG GENVEJE -->
+            <div class="footer-info">
+
+                <!-- KONTAKT -->
+                <div class="footer-contact">
+
+                    <h3>Kontakt</h3>
+
+                    <a href="mailto:info@takfordinindsats.dk">
+                        info@takfordinindsats.dk
+                    </a>
+
+                    <a href="mailto:behandling@takfordinindsats.dk">
+                        behandling@takfordinindsats.dk
+                    </a>
+
+                    <p>Gælder for hele Danmark</p>
+
+
+                    <!-- SOCIALE MEDIER -->
+                    <div class="footer-social">
+
+                        <h4>Følg os</h4>
+
+                        <div class="social-links">
+
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="LinkedIn">IN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENVEJE -->
+                <div class="footer-links">
+
+                    <h3>Genveje</h3>
+
+                    <a href="behandling.html">Brug for hjælp</a>
+                    <a href="viden.html">Viden</a>
+                    <a href="stoet.html">Støt os</a>
+                    <a href="oekonomi.html">Økonomi og regnskab</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUNDLINJE -->
+        <div class="footer-bottom">
+
+            <p>
+                CVR-nr: 44823616 · © 2026 Tak for din indsats.
+                <br>
+                Alle rettigheder forbeholdes.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="privatlivspolitik.html">Privatlivspolitik</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="#top" class="back-to-top">Til toppen ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

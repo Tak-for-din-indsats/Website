@@ -1,0 +1,282 @@
+/* ================================================
+   TFDI — events.css
+   ------------------------------------------------
+   Indhold:
+   1. Fælles for siden
+   2. Hero
+   3. Kommende events og Nyheder (kort og pile)
+   4. Mobil
+
+   Farver, fonte, tekstklasser og baggrunde kommer
+   fra general.css. Sektioner, containere, mønstre
+   og knapper kommer fra layout.css.
+   ================================================ */
+
+/* ------------------------------------------------
+   1. FÆLLES FOR SIDEN
+   ------------------------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------------------------
+   2. HERO
+   ------------------------------------------------ */
+
+/* 20 px mellem slogan, overskrift og brødtekst */
+.hero .haandskrift,
+.hero h1 {
+  margin-bottom: 20px;
+}
+
+.hero .lead {
+  margin-bottom: 0;
+}
+
+/* Overskriften står på én linje som i prototypen */
+.hero-content {
+  max-width: none;
+}
+
+.hero h1 {
+  white-space: nowrap;
+}
+
+.hero .lead {
+  max-width: 620px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* ------------------------------------------------
+   3. KOMMENDE EVENTS OG NYHEDER
+   ------------------------------------------------ */
+
+/* 40 px mellem overskrift, tekst, kort og pile */
+.nyt-sektion h2,
+.nyt-sektion .lead {
+  margin-bottom: 40px;
+}
+
+/* Fire kort på række. Kommer der flere,
+   kan man bladre med pilene */
+.nyt-liste {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3 * 24px) / 4);
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.nyt-liste::-webkit-scrollbar {
+  display: none;
+}
+
+.nyt-kort {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: var(--moerkeblaa);
+  color: var(--hvid);
+  text-decoration: none;
+  scroll-snap-align: start;
+  transition: transform 0.2s ease;
+}
+
+.nyt-kort:hover {
+  transform: translateY(-4px);
+}
+
+.nyt-kort:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 3px;
+}
+
+.nyt-foto {
+  flex-shrink: 0; /* billedet bliver ikke mindre, når titlen er lang */
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  object-position: center 65%;
+}
+
+.nyt-indhold {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 28px 32px;
+}
+
+.nyt-dato {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.nyt-indhold h3 {
+  margin: 0;
+  color: var(--hvid);
+  font-size: var(--h3);
+  line-height: 1.2;
+}
+
+/* Pilen vises kun på mobil */
+.nyt-pil {
+  display: none;
+}
+
+/* De runde pile under kortene */
+.nyt-pile {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.nyt-pil-knap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--moerkeblaa);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--moerkeblaa);
+  font-size: 1.25rem;
+  font-weight: var(--font-bold);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.nyt-pil-knap:hover {
+  background-color: var(--moerkeblaa);
+  color: var(--hvid);
+}
+
+.nyt-pil-knap:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------
+   4. MOBIL
+   Skriftstørrelserne bliver automatisk mindre via
+   variablerne i general.css.
+   ------------------------------------------------ */
+
+@media (max-width: 1100px) {
+  .nyt-liste {
+    grid-auto-columns: calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 767px) {
+  /* Luft i sektionerne som i prototypen */
+  .section,
+  .pattern-section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .hero-subpage {
+    min-height: 291px;
+  }
+
+  .hero h1 {
+    white-space: normal;
+  }
+
+  /* Hero: 14 px mellem linjerne og lidt mere over knapperne */
+  .hero .haandskrift,
+  .hero h1 {
+    margin-bottom: 14px;
+  }
+
+  .hero-buttons {
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  /* Overskrifterne skifter farve på mobil som i prototypen */
+  .nyt-sektion h2 {
+    color: var(--moerkeblaa);
+  }
+
+  .nyt-moerk h2 {
+    color: var(--orange);
+  }
+
+  .nyt-sektion h2,
+  .nyt-sektion .lead {
+    margin-bottom: 12px;
+  }
+
+  /* Kortene bliver til rækker med lille foto og pil */
+  .nyt-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow: visible;
+  }
+
+  .nyt-kort {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px 8px 8px;
+    border-radius: 12px;
+    background-color: var(--kort-blaa);
+  }
+
+  .nyt-kort:hover {
+    transform: none;
+  }
+
+  .nyt-foto {
+    width: 72px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 8px;
+  }
+
+  .nyt-indhold {
+    flex: 1;
+    min-width: 0;
+    gap: 2px;
+    padding: 0;
+  }
+
+  .nyt-dato {
+    color: var(--lyseblaa);
+    font-size: 0.625rem;
+    font-weight: var(--font-semibold);
+  }
+
+  .nyt-indhold h3 {
+    font-size: 0.8125rem;
+    font-weight: var(--font-semibold);
+  }
+
+  .nyt-pil {
+    display: block;
+    color: var(--lyseblaa);
+    font-size: 1.125rem;
+    line-height: 1;
+  }
+
+  /* Ingen pile at bladre med på mobil */
+  .nyt-pile {
+    display: none;
+  }
+}
