@@ -190,7 +190,7 @@ AI-billeder: Portrætterne på historiesiden og faggruppebillederne er AI-genere
 - Genbrug af kode: ét fælles designsystem og én pop-up til alle historier.
 - `loading="lazy"` på billederne, så de først hentes, når man scroller ned til dem.
 - Kun fem rækker historier vises, indtil man klikker "Vis flere".
-- Videoen med Kamillas historie er komprimeret fra 585 MB til 89 MB og har `preload="metadata"`, så den først hentes, når man trykker play.
+- Videoen med Kamillas historie er komprimeret fra 585 MB til 89 MB og har et forsidebillede og `preload="none"`, så den først hentes, når man trykker play.
 
 Videoerne er stadig sitets tungeste filer. Det er en bevidst afvejning, fordi videohistorier gør det lettere at genkende sig selv. Lighthouse-resultater: [indsæt scorer for Performance, Accessibility, Best Practices og SEO]
 
