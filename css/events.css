@@ -255,3 +255,15 @@ html {
     display: none;
   }
 }
+
+/* AI-mærket placeres i hjørnet af billedet */
+.nyt-kort {
+  position: relative;
+}
+
+/* Billedet er for lille til mærket på mobil */
+@media (max-width: 767px) {
+  .nyt-kort .ai-maerke {
+    display: none;
+  }
+}

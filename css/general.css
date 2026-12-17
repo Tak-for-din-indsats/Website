@@ -344,3 +344,21 @@ video {
     }
   }
 }
+
+/* ------------------------------------------------
+   AI-MÆRKE PÅ BILLEDER
+   Lille tekst, der viser, at billedet er AI-genereret
+   ------------------------------------------------ */
+.ai-maerke {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: var(--font-tekst);
+  font-size: 0.4375rem; /* 7 px */
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}

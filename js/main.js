@@ -47,6 +47,9 @@ const quoteDots = document.querySelectorAll(".quote-dot");
 let currentQuote = 0;
 
 function showQuote(index) {
+  // Stopper, hvis siden ikke har citatkarrusellen
+  if (!quoteText) return;
+
   quoteText.textContent = quotes[index].text;
   quoteAuthor.textContent = quotes[index].author;
 

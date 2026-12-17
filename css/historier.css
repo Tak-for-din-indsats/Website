@@ -31,6 +31,31 @@
   gap: var(--afstand-xs);
 }
 
+/* Kun de første fem rækker vises, indtil man klikker på knappen */
+.historie-mosaik:not(.vis-alle) .ekstra-historie {
+  display: none;
+}
+
+/* Portræt og citat skifter hver anden gang. Med fire kolonner
+   byttes kortene i hver anden række, så de står som et skakbræt */
+@media (min-width: 1101px) {
+  .historie-mosaik {
+    grid-auto-flow: dense;
+  }
+  .historie-mosaik > :nth-child(8n + 5) {
+    grid-column: 2;
+  }
+  .historie-mosaik > :nth-child(8n + 6) {
+    grid-column: 1;
+  }
+  .historie-mosaik > :nth-child(8n + 7) {
+    grid-column: 4;
+  }
+  .historie-mosaik > :nth-child(8n + 8) {
+    grid-column: 3;
+  }
+}
+
 /* Fælles for begge korttyper */
 .historie-kort,
 .citat-kort {
@@ -43,10 +68,11 @@
 
 /* --- Kort med foto --- */
 
-/* Fotoet er lidt større end kortet */
+/* Fotoet er lidt større end kortet, men starter i toppen,
+   så hele hovedet er med */
 .historie-foto {
   position: absolute;
-  inset: -30px;
+  inset: 0 -30px -30px;
 }
 
 .historie-foto img {
@@ -146,6 +172,12 @@
   opacity: 0.8;
 }
 
+/* Kilden til citatet */
+.citat-kilde {
+  font-size: 0.6875rem; /* 11 px */
+  opacity: 0.7;
+}
+
 /* Knappen under mosaikken */
 .vis-flere {
   display: flex;
@@ -223,6 +255,11 @@
   .historie-mosaik {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  /* Med tre kolonner er fem rækker 15 kort */
+  .historie-mosaik:not(.vis-alle) > :nth-child(n + 16) {
+    display: none;
+  }
 }
 
 /* Videoen lægger sig under teksten på tablet og mobil */
@@ -241,50 +278,6 @@
     padding-bottom: var(--afstand-lg);
   }
 
-  /* Kun de første 12 historier vises, indtil man klikker */
-  .historie-mosaik:not(.vis-alle) .ekstra-historie {
-    display: none;
-  }
-
-  /* De ekstra historier får en ny rækkefølge på mobil,
-     så citatkortene ikke står i samme kolonne hele vejen ned */
-  .historie-mosaik > :nth-child(15) {
-    order: 1;
-  }
-  .historie-mosaik > :nth-child(13) {
-    order: 2;
-  }
-  .historie-mosaik > :nth-child(14) {
-    order: 3;
-  }
-  .historie-mosaik > :nth-child(16) {
-    order: 4;
-  }
-  .historie-mosaik > :nth-child(18) {
-    order: 5;
-  }
-  .historie-mosaik > :nth-child(17) {
-    order: 6;
-  }
-  .historie-mosaik > :nth-child(19) {
-    order: 7;
-  }
-  .historie-mosaik > :nth-child(20) {
-    order: 8;
-  }
-  .historie-mosaik > :nth-child(21) {
-    order: 9;
-  }
-  .historie-mosaik > :nth-child(24) {
-    order: 10;
-  }
-  .historie-mosaik > :nth-child(22) {
-    order: 11;
-  }
-  .historie-mosaik > :nth-child(23) {
-    order: 12;
-  }
-
   /* Kortene har samme opbygning som på desktop,
      bare mindre: foto i hele kortet med tekst ovenpå */
   .historie-kort,
@@ -294,7 +287,7 @@
   }
 
   .historie-foto {
-    inset: -10px;
+    inset: 0 -10px -10px;
   }
 
   .historie-kort::after {

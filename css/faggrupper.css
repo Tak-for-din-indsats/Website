@@ -282,3 +282,20 @@ html {
     transform: none;
   }
 }
+
+/* AI-mærket ligger oven på det store foto i hjørnet */
+.faggruppe-top .ai-maerke {
+  position: static;
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+  align-self: start;
+  margin: 8px 10px 0 0;
+}
+
+/* Fotoet er for lille til mærket på mobil */
+@media (max-width: 767px) {
+  .faggruppe-top .ai-maerke {
+    display: none;
+  }
+}

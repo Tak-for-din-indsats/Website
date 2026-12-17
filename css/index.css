@@ -1468,6 +1468,17 @@
     scroll-snap-type: none;
   }
 
+  /* Billederne er for små til mærket, så noten under kortene vises i stedet */
+  .story-card .ai-maerke {
+    display: none;
+  }
+
+  .ai-note {
+    display: block;
+    margin-top: 8px;
+    opacity: 0.7;
+  }
+
   /* På mobil og tablet vises kun de fire første historier */
   .story-card:nth-child(n + 5) {
     display: none;
@@ -1622,6 +1633,7 @@
   .symptoms-note {
     font-size: 1.3125rem; /* 21 px */
     margin-bottom: 20px;
+    white-space: nowrap;
   }
 
   .symptoms-buttons {
@@ -1634,4 +1646,16 @@
   .symptoms-content h2 {
     white-space: nowrap;
   }
+}
+
+/* Noten om AI-billeder vises kun på mobil og tablet */
+@media (min-width: 1024px) {
+  .ai-note {
+    display: none;
+  }
+}
+
+/* AI-mærket placeres i hjørnet af faggruppekortene */
+.help-card {
+  position: relative;
 }

@@ -13,25 +13,16 @@ visFlereKnap.addEventListener("click", function () {
 // Beretningerne kommer fra bogen "En hverdag i front – beretninger fra
 // first responders" (FOA, Politiforbundet, Fængselsforbundet og 3F, 2025).
 // De er genfortalt i kort form. Navnene og billederne er ændret.
-// Historierne med fiktiv: true er opdigtede eksempler.
+// Historierne med en kilde er fra vores egne interviews.
 
 const historier = {
-  martin: {
-    navn: "Martin",
+  julie: {
+    navn: "Julie",
     rolle: "Politibetjent i 29 år",
     titel: "Kulden fra havnen",
     tekst: [
       "En kold februaraften faldt en mand i havnen på vej hjem til sin familie. Folk på kajen forventede, at vi sprang i. Jeg tog pistolbæltet af og dykkede ned i det sorte, iskolde vand med min kone i tankerne.",
       "Jeg kunne se ham på bunden, men jeg var for kold til at nå ham. Min kollega fik ham op, men det var for sent. Mange på øen kendte ham. Kulden og stilheden fra vandet tog jeg med mig hjem.",
-    ],
-  },
-  kamilla: {
-    navn: "Kamilla",
-    rolle: "Ambulanceredder i 34 år",
-    titel: "Det er ikke en del af jobbet",
-    tekst: [
-      "Vi skulle hjælpe en bevidstløs mand, og det lignede en helt almindelig opgave. Pludselig vågnede han og sparkede ud. Jeg blev ramt og væltede.",
-      "Bagefter var der vrede og afmagt. Vi er der for at hjælpe, ikke for at blive angrebet. Hver gang det sker, sætter det sig, både i kroppen og i hovedet, for man begynder at tænke på næste gang.",
     ],
   },
   thomas: {
@@ -52,8 +43,8 @@ const historier = {
       "Fire ambulancer kørte derfra. Ingen af dem med nogen, der havde overlevet. Jeg havde en uro i maven og en følelse af afmagt. Det var svært at få den smukke aften og det, der skete, til at hænge sammen.",
     ],
   },
-  mette: {
-    navn: "Mette",
+  nadia: {
+    navn: "Nadia",
     rolle: "Fængselsbetjent i 20 år",
     titel: "Fanget i frygten",
     tekst: [
@@ -61,31 +52,13 @@ const historier = {
       "Bagefter blev jeg sygemeldt. Frygten sad i kroppen, især når jeg skulle ind på afdelingen igen. I dag mærker jeg den ikke længere, men jeg husker tydeligt, hvor hurtigt kontrollen kan forsvinde.",
     ],
   },
-  mikkel: {
-    navn: "Mikkel",
+  hanne: {
+    navn: "Hanne",
     rolle: "Politibetjent i 20 år",
     titel: "Underretningen",
     tekst: [
       "En ung far var omkommet i en ulykke i udlandet, og vi skulle give familien beskeden. Det endte med, at vi måtte fortælle det til flere i familien, inden vi sammen med hans kone kørte hen til deres to små piger.",
       "Pigerne var på alder med mine egne. Da jeg stod foran døren og så deres ansigter, var det, som om jeg så mine egne børn. Opgaven blev pludselig dybt personlig.",
-    ],
-  },
-  morten: {
-    navn: "Morten",
-    rolle: "Ambulanceredder i 24 år",
-    titel: "Da tanken var tom",
-    tekst: [
-      "Ved Vesterhavet forsøgte vi at genoplive en mand, der var blevet trukket op af vandet. Jeg skulle guide lægehelikopteren ind og stod et øjeblik på afstand og så det hele udefra.",
-      "Da han var kørt væk, stod jeg tilbage med en mærkelig tomhed. Der havde været for mange hændelser på kort tid, og jeg var tæt på at føle ligegyldighed. Det skræmte mig. Men det blev også et vendepunkt. Jeg lærte mig selv at kende og lærte, hvor min grænse går.",
-    ],
-  },
-  soeren: {
-    navn: "Søren",
-    rolle: "Ambulanceredder i 39 år",
-    titel: "Ordene blev siddende",
-    tekst: [
-      "En ung mor var blevet påkørt i et fodgængerfelt. Hun var hårdt kvæstet, men ved bevidsthed, og hun bad om at få sin datter at se. Vi gjorde alt, hvad vi kunne, men hun nåede det ikke.",
-      "I situationen var jeg fokuseret på opgaven. Det er sådan, vi beskytter os selv. Men bagefter kom tankerne, og hendes ord blev siddende. I dag kan en tilfældig samtale bringe det hele tilbage.",
     ],
   },
   malik: {
@@ -106,8 +79,8 @@ const historier = {
       "Min kollega slap heldigvis uskadt. Men oplevelsen lagde sig som endnu en sten i rygsækken. Vi lærer at håndtere det, men vi glemmer det aldrig.",
     ],
   },
-  katrine: {
-    navn: "Katrine",
+  rasmus: {
+    navn: "Rasmus",
     rolle: "Brandmand i 20 år",
     titel: "Klar, men uden redskaber",
     tekst: [
@@ -115,47 +88,198 @@ const historier = {
       "At stå klar til at handle uden at kunne gøre noget er noget af det mest magtesløse, jeg har oplevet. Bagefter bør det være en selvfølge at få hjælp til at tale det igennem. Ingen bør stå alene med de billeder.",
     ],
   },
-  line: {
-    navn: "Line",
-    rolle: "Soldat",
-    titel: "Mit liv gik i stå",
-    fiktiv: true,
-    tekst: ["Da jeg kom hjem fra udsendelse, gik alle andre videre med deres liv. Jeg stod stille. Jeg mistede lysten til de ting, jeg plejede at holde af.", "Det tog tid at bede om hjælp, men forløbet hos TFDI gav mig en plan og nogen at tale med. Langsomt er tingene begyndt at bevæge sig igen."],
+  mikkel: {
+    navn: "Mikkel",
+    rolle: "Politibetjent i knap 10 år",
+    titel: "Uden den blå uniform",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Billedet er AI-genereret.",
+    tekst: [
+      "“Da jeg kom hjem, kunne jeg mærke, at der var et eller andet helt galt, men jeg vidste ikke, hvad det var. […] Jeg tænkte bare, at jeg var træt, fordi jeg ikke havde fået søvn i lang tid og havde været udsat for nogle sindssyge ting uden at kunne slippe speederen.”",
+      "“Jeg føler mere, at der er trukket en hætte ned over hovedet på mig, og at jeg konstant er på 80 % energi. […] Min hjerne får så mange indtryk, at den bliver træt, og så sidder jeg bare i et hjørne som en zombie.”",
+      "“Det har været en kamp. Man skal selv råbe op hele vejen, og det er svært, når man i forvejen har det skidt. Det, der gjorde en forskel, var, at nogen rakte ud til mig.”",
+      "“Nu skal jeg finde ud af, hvad jeg er for et menneske uden den blå uniform. […] Det er faktisk okay, at jeg er der i livet, hvor jeg er lige nu.”",
+    ],
   },
-  jonas: {
-    navn: "Jonas",
-    rolle: "Soldat",
-    titel: "Da min datter spurgte",
-    fiktiv: true,
-    tekst: ["Jeg kunne aldrig finde ro og søgte hele tiden det næste kick. En dag spurgte min datter, hvorfor jeg altid var vred. Det ramte mig.", "Jeg tog kontakt til TFDI samme uge. Familien har været med i forløbet, og i dag er der mere ro derhjemme, både for mig og for dem."],
+  soeren: {
+    navn: "Søren",
+    rolle: "Ambulanceredder i 27 år",
+    titel: "Et bål, der ikke skal have mere benzin på",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Billedet er AI-genereret.",
+    tekst: [
+      "“Fire timer senere var vi på vej i ambulance til Tisvildeleje til en, der var druknet. Det var min første dag i Falck. […] Man skulle være lidt en hård hund for at være i branchen.”",
+      "“Jeg tænkte egentlig bare, at jeg blev mere hård i filten – og så begyndte jeg at undgå. […] Det er ikke tilfredsstillende, når man har ondt i maven, når man skal sætte sig ind i sit arbejdsredskab.”",
+      "“Jeg tror, det, der gjorde, at de tog det seriøst, var, at jeg brød grædende sammen til et møde. […] Jeg fik EMDR-terapi, og det hjalp mig rigtig, rigtig meget.”",
+      "“Jeg var nødt til at acceptere, at jeg nok var en blødere mand, end jeg havde forventet. Men det bekom mig egentlig godt. […] I dag har jeg det godt med at være den, jeg er.”",
+    ],
   },
-  anders: {
-    navn: "Anders",
-    rolle: "Læge",
-    titel: "Den, der skulle hjælpe",
-    fiktiv: true,
-    tekst: ["Som læge er jeg vant til at være den, andre kommer til. Det var svært at indrømme, at det var mig, der havde brug for hjælp.", "Det hjalp at møde en behandler, der forstod, hvordan hverdagen på et sygehus er. Jeg skulle ikke forklare alt fra bunden."],
+  morten: {
+    navn: "Morten",
+    rolle: "Ambulanceredder siden han var 21 år",
+    titel: "Arbejdet har en pris",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Navnet er ændret, og billedet er AI-genereret.",
+    tekst: [
+      "“Da jeg startede som elev, var kulturen meget anderledes. Dengang var holdningen nærmest, at hvis man ikke kunne klare de oplevelser, man blev udsat for, så var man måske ikke egnet til jobbet. Det var ikke noget, man talte om.”",
+      "“Jeg er blevet væsentligt mere introvert med tiden. […] Arbejdet tager noget fra én, som man ikke altid får igen.”",
+      "“Mange af os har oplevet at høre alarmtonen, selvom vi har fri. […] Jeg har også oplevet at vågne om natten, fordi jeg troede, jeg havde hørt alarmen.”",
+      "“Jeg har oplevet situationer, hvor både jeg og min makker har været så påvirkede, at vi har været nødt til at holde ind til siden og tage en pause. […] Vi har hjulpet hinanden og talt om det undervejs.”",
+    ],
+  },
+  kamilla: {
+    navn: "Kamilla",
+    rolle: "Ambulanceredder i 10 år",
+    titel: "Bag diagnosen",
+    kilde: "Citaterne er fra Kamillas videointerview. Se hele videoen længere nede på siden. Billedet er AI-genereret.",
+    tekst: [
+      "“Mit navn er Kamilla, og jeg er 33 år gammel. […] Jeg kørte ambulance i 10 år. Der stoppede jeg og fratrådte min stilling som ambulanceredder, fordi jeg fik diagnosen PTSD. Så jeg har gået med de symptomer i lang tid uden at vide, hvad det var.”",
+      "“Jeg har haft et ret voldsomt overfald på mit arbejde, hvor vi bliver overfaldet af en psykotisk patient. […] Jeg har aldrig været så bange i mit liv og måtte flytte hjem til mine forældre for en periode. Jeg kunne ikke være alene. Jeg kunne ikke komme ud ad en dør.”",
+      "“Lyden fra vores radioer er en vis frekvens, og den frekvens kan godt være på noget musik eller på en eller anden tone. Så når man også bare går ude i et supermarked, eller hvis man sidder og ser et eller andet program i tv, så kan den trigge den følelse.”",
+      "“Jeg fik også at vide, om det her fag nu var noget for mig. […] Hvis du ikke kan klare mosten, så er det nok ikke et fag for dig. Og det gør jo også, at folk ikke åbner op.”",
+      "“Så det skal virkelig være specialiserede psykologer, som forstår traumer, og som forstår krisepsykologi. […] Så kom jeg til en krisepsykolog, og hun var super dygtig og hjalp mig med at kunne komme ud af døren igen.”",
+      "“Jeg kørte hjem derfra. Jeg ringede min mor op og var bare sådan: Mor, jeg kan ikke køre ambulance.”",
+      "“Jeg tror på, at PTSD ikke er noget, vi skal være bange for. Det kan være en tilstand, men jo før vi gør noget ved det, jo nemmere kan vi også komme godt videre. […] Så håber jeg, at der er nogen, der kan genkende det. At de ved, at vi i hvert fald er to, der har det sådan her, og mange, mange flere.”",
+    ],
   },
   maria: {
     navn: "Maria",
-    rolle: "Læge",
-    titel: "Jeg kunne ikke slukke for vagten",
-    fiktiv: true,
-    tekst: ["Selv når jeg havde fri, var hovedet stadig på afdelingen. Jeg tænkte på patienterne og på det, der kunne være gået galt.", "Floating og samtaler har givet mig pauser, hvor kroppen og hovedet kan falde til ro. Jeg har lært at slukke, når jeg går hjem."],
-  },
-  kristian: {
-    navn: "Kristian",
     rolle: "Sygeplejerske",
-    titel: "Jeg passede på alle andre",
-    fiktiv: true,
-    tekst: ["Som sygeplejerske er jeg god til at se, når andre har det svært. Men jeg så ikke mig selv, før kroppen sagde stop.", "Med fysioterapi og samtaler har jeg lært at tage mine egne signaler alvorligt. Jeg passer stadig på andre, men nu også på mig selv."],
+    titel: "En usynlig kamp",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Navnet er ændret, og billedet er AI-genereret.",
+    tekst: [
+      "“Min hverdag med PTSD er som at leve med et alarmsystem i kroppen, der ikke altid forstår, at faren er forbi.”",
+      "“I starten fik jeg behandling for angst. […] Jeg troede, at der var noget helt galt med mig, men jeg kunne ikke sætte ord på, hvad der skete.”",
+      "“En god dag betyder ikke, at jeg er blevet rask. Et smil betyder ikke, at jeg ikke lider.”",
+      "“Samtalerne med psykologen var meget vigtige for mig.”",
+    ],
+  },
+  steffen: {
+    navn: "Steffen",
+    rolle: "Veteran med 19 års tjeneste",
+    titel: "Rust på en bil",
+    kilde: "Teksten er skrevet ud fra vores samtale med Steffen fra TFDI's bestyrelse. Billedet er AI-genereret.",
+    tekst: [
+      "Steffen har 19 års tjeneste i Forsvaret og har været udsendt flere gange. Han blev erklæret behandlingsresistent i Danmark og måtte til udlandet for at få den rette hjælp. I dag sidder han i TFDI's bestyrelse.",
+      "Han sammenligner en belastning med rust på en bil. Tørrer man den af i tide, kan bulen rettes, og bilen kan køre videre. Står den i garagen i 19 år, kører den ikke igen.",
+    ],
+  },
+  henrik: {
+    navn: "Henrik",
+    rolle: "Fængselsbetjent i 23 år",
+    titel: "Flammerne i cellen",
+    tekst: [
+      "“Jeg reagerer stadig på lugten af røg og synet af flammer. Det bringer mig direkte tilbage til den celle, til lydene og varmen.”",
+    ],
+  },
+  anna: {
+    navn: "Anna",
+    rolle: "Brandmand i 7 år",
+    titel: "Pigen med de lyserøde sko",
+    tekst: [
+      "“Jeg husker kun de lyserøde sko. Hun var et barn, og det kunne lige så godt have været min egen datter.”",
+    ],
+  },
+  louise: {
+    navn: "Louise",
+    rolle: "Ambulanceredder i 24 år",
+    titel: "Den lille dreng på familiecentret",
+    tekst: [
+      "“Da indsatsen var overstået, ramte stilheden hårdt.”",
+    ],
+  },
+  bo: {
+    navn: "Bo",
+    rolle: "Fængselsbetjent i 31 år",
+    titel: "Stop med de lyserøde glansbilleder",
+    tekst: [
+      "“Virkeligheden er ikke lyserød. Den er brutal, og den kan ændre et menneske på et øjeblik.”",
+    ],
+  },
+  mette: {
+    navn: "Mette",
+    rolle: "Fængselsbetjent i 20 år",
+    titel: "Når volden koger over",
+    tekst: [
+      "“I en periode kunne jeg stadig høre den indsattes skrig for mig, som et ekko fra hændelsen.”",
+    ],
+  },
+  katrine: {
+    navn: "Katrine",
+    rolle: "Brandmand i 20 år",
+    titel: "Når alt brænder på én gang",
+    tekst: [
+      "“Vi kæmpede for at skabe overblik, men situationen ændrede sig konstant.”",
+    ],
+  },
+  line: {
+    navn: "Line",
+    rolle: "Soldat",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Ikke alle sår er synlige.”",
+    ],
   },
   jesper: {
     navn: "Jesper",
     rolle: "Sygeplejerske",
-    titel: "To år i stilhed",
-    fiktiv: true,
-    tekst: ["I to år bar jeg rundt på det alene. Jeg var bange for, hvad mine kolleger ville tænke, hvis jeg sagde, at jeg ikke havde det godt.", "Da jeg endelig sagde det højt, mødte jeg forståelse. Jeg ville ønske, jeg havde gjort det meget før."],
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Det step er svært at tage, men så snart man har gjort det, bliver det nemmere.”",
+    ],
+  },
+  lene: {
+    navn: "Lene",
+    rolle: "Læge",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Jeg ville ønske, at PTSD var lige så synligt som enhver anden somatisk sygdom.”",
+    ],
+  },
+  jonas: {
+    navn: "Jonas",
+    rolle: "Soldat",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“At man er lige så stærk som alle andre, man er bare blevet ramt hårdt.”",
+    ],
+  },
+  anders: {
+    navn: "Anders",
+    rolle: "Sygeplejerske",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Bliv ved, det hjælper og bliver bedre.”",
+    ],
+  },
+  signe: {
+    navn: "Signe",
+    rolle: "Sygeplejerske",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“At man godt kan leve med det og kan få det bedre.”",
+    ],
+  },
+  eva: {
+    navn: "Eva",
+    rolle: "Læge",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Vi taler åbent om risikoen, men taler ikke om det, når vi bliver ramt.”",
+    ],
+  },
+  kenneth: {
+    navn: "Kenneth",
+    rolle: "Læge",
+    titel: "Et svar fra vores spørgeskema",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    tekst: [
+      "“Sænk paraderne – ræk ud.”",
+    ],
   },
 };
 
@@ -204,11 +328,11 @@ aabenKnapper.forEach(function (knap) {
       popupHistorie.appendChild(p);
     });
 
-    // Viser, om historien er fra bogen eller fiktiv
-    if (historie.fiktiv) {
-      popupKilde.textContent = "Historien er fiktiv og bruges som eksempel.";
+    // Viser, om historien er fra bogen eller fra vores egne interviews
+    if (historie.kilde) {
+      popupKilde.textContent = historie.kilde;
     } else {
-      popupKilde.textContent = 'Beretningen er fra bogen "En hverdag i front" (FOA, Politiforbundet, Fængselsforbundet og 3F, 2025) og er gengivet i kort form. Navn og billede er ændret.';
+      popupKilde.textContent = 'Beretningen er fra bogen "En hverdag i front" (FOA, Politiforbundet, Fængselsforbundet og 3F, 2025) og er gengivet i kort form. Navnet er ændret, og billedet er AI-genereret.';
     }
 
     popup.showModal();
@@ -237,7 +361,7 @@ dataset             Læser hvilken historie knappen hører til (data-historie)
 closest             Finder det kort, knappen sidder i
 textContent         Sætter teksten ind i pop-up'en
 createElement       Laver et nyt afsnit til historien
-if / else           Vælger kildeteksten ud fra, om historien er fiktiv
+if / else           Vælger kildeteksten ud fra, om historien er fra bogen eller et interview
 appendChild         Sætter afsnittet ind i pop-up'en
 showModal           Åbner pop-up'en oven på siden
 close               Lukker pop-up'en (Esc-tasten lukker den også)

@@ -76,6 +76,7 @@
   flex-wrap: wrap;
   gap: var(--afstand-xs);
   list-style: none;
+  max-width: 26rem; /* tre værdier på første linje og to på anden */
 }
 
 /* Genbruger afstande, radius og typografi fra general.css. */
@@ -154,6 +155,41 @@
   margin-bottom: 0;
 }
 
+/* Den korte hovedsætning øverst i hvert kort. */
+.formaal-card .formaal-lead {
+  font-size: var(--broedtekst);
+  font-weight: var(--font-semibold);
+  color: var(--lyseblaa);
+  margin-bottom: var(--afstand-sm);
+}
+
+/* Punktliste med orange prikker, så teksten er nem at skimme. */
+.formaal-liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--afstand-xs);
+}
+
+.formaal-liste li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: var(--lille-tekst);
+  line-height: 1.5;
+}
+
+.formaal-liste li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--orange);
+}
+
 /* ==============================
    BESTYRELSEN
    ============================== */
@@ -165,6 +201,13 @@
 
 .bestyrelse-section h2 {
   margin-bottom: var(--afstand-xs);
+}
+
+/* Gør bestyrelseskortene lidt smallere og centrerer dem i sektionen. */
+.bestyrelse-section .grid-3-1 {
+  max-width: 1100px;
+  margin-inline: auto;
+  margin-top: var(--afstand-md);
 }
 
 /* Sikrer ens kortopbygning med afrunding og skygge. */
@@ -230,6 +273,69 @@
 .bestyrelse-content .button {
   margin-top: auto;
   align-self: flex-start;
+}
+
+/* ==============================
+   POP-UP MED PRÆSENTATION
+   ============================== */
+
+/* Simpel tekstboks midt på skærmen */
+.bestyrelse-popup {
+  width: min(640px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  margin: auto;
+  padding: var(--afstand-md);
+  border: none;
+  border-radius: var(--radius-kort);
+  background-color: var(--creme);
+  color: var(--moerkeblaa);
+  overflow: auto;
+}
+
+/* Mørk baggrund bag boksen */
+.bestyrelse-popup::backdrop {
+  background-color: rgba(14, 35, 64, 0.75);
+}
+
+/* Siden bag kan ikke scrolle, mens pop-up'en er åben */
+body:has(.bestyrelse-popup[open]) {
+  overflow: hidden;
+}
+
+.bestyrelse-popup h2 {
+  padding-right: 48px; /* plads til krydset */
+  margin-bottom: 4px;
+}
+
+.bestyrelse-popup-tekst {
+  margin-top: var(--afstand-sm);
+}
+
+.bestyrelse-popup-tekst p {
+  font-size: var(--lille-tekst);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* Lukkeknap øverst til højre */
+.bestyrelse-popup .popup-luk {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--moerkeblaa);
+  color: var(--hvid);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.bestyrelse-popup .popup-luk:focus-visible {
+  outline: 3px solid var(--fersken);
+  outline-offset: 2px;
 }
 
 /* ==============================
