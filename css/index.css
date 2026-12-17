@@ -705,14 +705,14 @@
 @media (min-width: 768px) {
   /* Hero: 754 px høj, indholdet starter 164 px fra toppen og 120 px fra kanten */
   .hero-home {
-    min-height: 754px;
+    min-height: clamp(640px, calc(100vh - 170px), 754px);
+    align-items: center;
   }
 
   .hero-home .hero-container {
     max-width: calc(var(--max-bredde) + 2 * var(--side-padding));
-    padding: 164px var(--side-padding) 64px;
+    padding: 64px var(--side-padding);
   }
-
   /* Overlay som i prototypen: mørk fra venstre og nedefra.
      Billedet er spejlvendt, derfor går den vandrette gradient 270deg */
   .hero-home::before {
