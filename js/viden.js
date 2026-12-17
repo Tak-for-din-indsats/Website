@@ -76,11 +76,6 @@ async function initSymptomkort() {
         // Viser en hånd, når musen er over symptomet
         element.style.cursor = "pointer";
 
-        // Viser symptomet ved hover
-        element.addEventListener("mouseenter", () => {
-          showSymptom(id);
-        });
-
         // Viser symptomet ved klik, også på mobil
         element.addEventListener("click", () => {
           showSymptom(id);

@@ -25,8 +25,8 @@ const historier = {
       "Jeg kunne se ham på bunden, men jeg var for kold til at nå ham. Min kollega fik ham op, men det var for sent. Mange på øen kendte ham. Kulden og stilheden fra vandet tog jeg med mig hjem.",
     ],
   },
-  sara: {
-    navn: "Sara",
+  kamilla: {
+    navn: "Kamilla",
     rolle: "Ambulanceredder i 34 år",
     titel: "Det er ikke en del af jobbet",
     tekst: [
@@ -61,8 +61,8 @@ const historier = {
       "Bagefter blev jeg sygemeldt. Frygten sad i kroppen, især når jeg skulle ind på afdelingen igen. I dag mærker jeg den ikke længere, men jeg husker tydeligt, hvor hurtigt kontrollen kan forsvinde.",
     ],
   },
-  ali: {
-    navn: "Ali",
+  mikkel: {
+    navn: "Mikkel",
     rolle: "Politibetjent i 20 år",
     titel: "Underretningen",
     tekst: [
@@ -70,8 +70,8 @@ const historier = {
       "Pigerne var på alder med mine egne. Da jeg stod foran døren og så deres ansigter, var det, som om jeg så mine egne børn. Opgaven blev pludselig dybt personlig.",
     ],
   },
-  louise: {
-    navn: "Louise",
+  morten: {
+    navn: "Morten",
     rolle: "Ambulanceredder i 24 år",
     titel: "Da tanken var tom",
     tekst: [
@@ -88,8 +88,8 @@ const historier = {
       "I situationen var jeg fokuseret på opgaven. Det er sådan, vi beskytter os selv. Men bagefter kom tankerne, og hendes ord blev siddende. I dag kan en tilfældig samtale bringe det hele tilbage.",
     ],
   },
-  rasmus: {
-    navn: "Rasmus",
+  malik: {
+    navn: "Malik",
     rolle: "Fængselsbetjent i 23 år",
     titel: "Da truslen fik et navn",
     tekst: [
@@ -150,8 +150,8 @@ const historier = {
     fiktiv: true,
     tekst: ["Som sygeplejerske er jeg god til at se, når andre har det svært. Men jeg så ikke mig selv, før kroppen sagde stop.", "Med fysioterapi og samtaler har jeg lært at tage mine egne signaler alvorligt. Jeg passer stadig på andre, men nu også på mig selv."],
   },
-  mikkel: {
-    navn: "Mikkel",
+  jesper: {
+    navn: "Jesper",
     rolle: "Sygeplejerske",
     titel: "To år i stilhed",
     fiktiv: true,
