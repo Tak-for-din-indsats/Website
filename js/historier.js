@@ -92,61 +92,66 @@ const historier = {
     navn: "Mikkel",
     rolle: "Politibetjent i knap 10 år",
     titel: "Uden den blå uniform",
-    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Billedet er AI-genereret.",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet.",
+    note: "Billedet er AI-genereret.",
     tekst: [
-      "“Da jeg kom hjem, kunne jeg mærke, at der var et eller andet helt galt, men jeg vidste ikke, hvad det var. […] Jeg tænkte bare, at jeg var træt, fordi jeg ikke havde fået søvn i lang tid og havde været udsat for nogle sindssyge ting uden at kunne slippe speederen.”",
-      "“Jeg føler mere, at der er trukket en hætte ned over hovedet på mig, og at jeg konstant er på 80 % energi. […] Min hjerne får så mange indtryk, at den bliver træt, og så sidder jeg bare i et hjørne som en zombie.”",
+      "“Da jeg kom hjem, kunne jeg mærke, at der var et eller andet helt galt, men jeg vidste ikke, hvad det var. Jeg tænkte bare, at jeg var træt, fordi jeg ikke havde fået søvn i lang tid og havde været udsat for nogle sindssyge ting uden at kunne slippe speederen.”",
+      "“Jeg føler mere, at der er trukket en hætte ned over hovedet på mig, og at jeg konstant er på 80 % energi. Min hjerne får så mange indtryk, at den bliver træt, og så sidder jeg bare i et hjørne som en zombie.”",
       "“Det har været en kamp. Man skal selv råbe op hele vejen, og det er svært, når man i forvejen har det skidt. Det, der gjorde en forskel, var, at nogen rakte ud til mig.”",
-      "“Nu skal jeg finde ud af, hvad jeg er for et menneske uden den blå uniform. […] Det er faktisk okay, at jeg er der i livet, hvor jeg er lige nu.”",
+      "“Nu skal jeg finde ud af, hvad jeg er for et menneske uden den blå uniform. Det er faktisk okay, at jeg er der i livet, hvor jeg er lige nu.”",
     ],
   },
   soeren: {
     navn: "Søren",
     rolle: "Ambulanceredder i 27 år",
     titel: "Et bål, der ikke skal have mere benzin på",
-    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Billedet er AI-genereret.",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet.",
+    note: "Billedet er AI-genereret.",
     tekst: [
-      "“Fire timer senere var vi på vej i ambulance til Tisvildeleje til en, der var druknet. Det var min første dag i Falck. […] Man skulle være lidt en hård hund for at være i branchen.”",
-      "“Jeg tænkte egentlig bare, at jeg blev mere hård i filten – og så begyndte jeg at undgå. […] Det er ikke tilfredsstillende, når man har ondt i maven, når man skal sætte sig ind i sit arbejdsredskab.”",
-      "“Jeg tror, det, der gjorde, at de tog det seriøst, var, at jeg brød grædende sammen til et møde. […] Jeg fik EMDR-terapi, og det hjalp mig rigtig, rigtig meget.”",
-      "“Jeg var nødt til at acceptere, at jeg nok var en blødere mand, end jeg havde forventet. Men det bekom mig egentlig godt. […] I dag har jeg det godt med at være den, jeg er.”",
+      "“Fire timer senere var vi på vej i ambulance til Tisvildeleje til en, der var druknet. Det var min første dag i Falck. Man skulle være lidt en hård hund for at være i branchen.”",
+      "“Jeg tænkte egentlig bare, at jeg blev mere hård i filten – og så begyndte jeg at undgå. Det er ikke tilfredsstillende, når man har ondt i maven, når man skal sætte sig ind i sit arbejdsredskab.”",
+      "“Jeg tror, det, der gjorde, at de tog det seriøst, var, at jeg brød grædende sammen til et møde. Jeg fik EMDR-terapi, og det hjalp mig rigtig, rigtig meget.”",
+      "“Jeg var nødt til at acceptere, at jeg nok var en blødere mand, end jeg havde forventet. Men det bekom mig egentlig godt. I dag har jeg det godt med at være den, jeg er.”",
     ],
   },
   morten: {
     navn: "Morten",
     rolle: "Ambulanceredder siden han var 21 år",
     titel: "Arbejdet har en pris",
-    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Navnet er ændret, og billedet er AI-genereret.",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet.",
+    note: "Navnet er ændret, og billedet er AI-genereret.",
     tekst: [
       "“Da jeg startede som elev, var kulturen meget anderledes. Dengang var holdningen nærmest, at hvis man ikke kunne klare de oplevelser, man blev udsat for, så var man måske ikke egnet til jobbet. Det var ikke noget, man talte om.”",
-      "“Jeg er blevet væsentligt mere introvert med tiden. […] Arbejdet tager noget fra én, som man ikke altid får igen.”",
-      "“Mange af os har oplevet at høre alarmtonen, selvom vi har fri. […] Jeg har også oplevet at vågne om natten, fordi jeg troede, jeg havde hørt alarmen.”",
-      "“Jeg har oplevet situationer, hvor både jeg og min makker har været så påvirkede, at vi har været nødt til at holde ind til siden og tage en pause. […] Vi har hjulpet hinanden og talt om det undervejs.”",
+      "“Jeg er blevet væsentligt mere introvert med tiden. Arbejdet tager noget fra én, som man ikke altid får igen.”",
+      "“Mange af os har oplevet at høre alarmtonen, selvom vi har fri. Jeg har også oplevet at vågne om natten, fordi jeg troede, jeg havde hørt alarmen.”",
+      "“Jeg har oplevet situationer, hvor både jeg og min makker har været så påvirkede, at vi har været nødt til at holde ind til siden og tage en pause. Vi har hjulpet hinanden og talt om det undervejs.”",
     ],
   },
   kamilla: {
     navn: "Kamilla",
     rolle: "Ambulanceredder i 10 år",
     titel: "Bag diagnosen",
-    kilde: "Citaterne er fra Kamillas videointerview. Se hele videoen længere nede på siden. Billedet er AI-genereret.",
+    kilde: "Citaterne er fra Kamillas videointerview. Se hele videoen ovenover.",
+    note: "Billedet er AI-genereret.",
     tekst: [
-      "“Mit navn er Kamilla, og jeg er 33 år gammel. […] Jeg kørte ambulance i 10 år. Der stoppede jeg og fratrådte min stilling som ambulanceredder, fordi jeg fik diagnosen PTSD. Så jeg har gået med de symptomer i lang tid uden at vide, hvad det var.”",
-      "“Jeg har haft et ret voldsomt overfald på mit arbejde, hvor vi bliver overfaldet af en psykotisk patient. […] Jeg har aldrig været så bange i mit liv og måtte flytte hjem til mine forældre for en periode. Jeg kunne ikke være alene. Jeg kunne ikke komme ud ad en dør.”",
+      "“Mit navn er Kamilla, og jeg er 33 år gammel. Jeg kørte ambulance i 10 år. Der stoppede jeg og fratrådte min stilling som ambulanceredder, fordi jeg fik diagnosen PTSD. Så jeg har gået med de symptomer i lang tid uden at vide, hvad det var.”",
+      "“Jeg har haft et ret voldsomt overfald på mit arbejde, hvor vi bliver overfaldet af en psykotisk patient. Jeg har aldrig været så bange i mit liv og måtte flytte hjem til mine forældre for en periode. Jeg kunne ikke være alene. Jeg kunne ikke komme ud ad en dør.”",
       "“Lyden fra vores radioer er en vis frekvens, og den frekvens kan godt være på noget musik eller på en eller anden tone. Så når man også bare går ude i et supermarked, eller hvis man sidder og ser et eller andet program i tv, så kan den trigge den følelse.”",
-      "“Jeg fik også at vide, om det her fag nu var noget for mig. […] Hvis du ikke kan klare mosten, så er det nok ikke et fag for dig. Og det gør jo også, at folk ikke åbner op.”",
-      "“Så det skal virkelig være specialiserede psykologer, som forstår traumer, og som forstår krisepsykologi. […] Så kom jeg til en krisepsykolog, og hun var super dygtig og hjalp mig med at kunne komme ud af døren igen.”",
+      "“Jeg fik også at vide, om det her fag nu var noget for mig. Hvis du ikke kan klare mosten, så er det nok ikke et fag for dig. Og det gør jo også, at folk ikke åbner op.”",
+      "“Så det skal virkelig være specialiserede psykologer, som forstår traumer, og som forstår krisepsykologi. Så kom jeg til en krisepsykolog, og hun var super dygtig og hjalp mig med at kunne komme ud af døren igen.”",
       "“Jeg kørte hjem derfra. Jeg ringede min mor op og var bare sådan: Mor, jeg kan ikke køre ambulance.”",
-      "“Jeg tror på, at PTSD ikke er noget, vi skal være bange for. Det kan være en tilstand, men jo før vi gør noget ved det, jo nemmere kan vi også komme godt videre. […] Så håber jeg, at der er nogen, der kan genkende det. At de ved, at vi i hvert fald er to, der har det sådan her, og mange, mange flere.”",
+      "“Jeg tror på, at PTSD ikke er noget, vi skal være bange for. Det kan være en tilstand, men jo før vi gør noget ved det, jo nemmere kan vi også komme godt videre. Så håber jeg, at der er nogen, der kan genkende det. At de ved, at vi i hvert fald er to, der har det sådan her, og mange, mange flere.”",
     ],
   },
   maria: {
     navn: "Maria",
     rolle: "Sygeplejerske",
     titel: "En usynlig kamp",
-    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet. Navnet er ændret, og billedet er AI-genereret.",
+    kilde: "Citaterne er fra et interview, vi har lavet i forbindelse med projektet.",
+    note: "Navnet er ændret, og billedet er AI-genereret.",
     tekst: [
       "“Min hverdag med PTSD er som at leve med et alarmsystem i kroppen, der ikke altid forstår, at faren er forbi.”",
-      "“I starten fik jeg behandling for angst. […] Jeg troede, at der var noget helt galt med mig, men jeg kunne ikke sætte ord på, hvad der skete.”",
+      "“I starten fik jeg behandling for angst. Jeg troede, at der var noget helt galt med mig, men jeg kunne ikke sætte ord på, hvad der skete.”",
       "“En god dag betyder ikke, at jeg er blevet rask. Et smil betyder ikke, at jeg ikke lider.”",
       "“Samtalerne med psykologen var meget vigtige for mig.”",
     ],
@@ -155,7 +160,8 @@ const historier = {
     navn: "Steffen",
     rolle: "Veteran med 19 års tjeneste",
     titel: "Rust på en bil",
-    kilde: "Teksten er skrevet ud fra vores samtale med Steffen fra TFDI's bestyrelse. Billedet er AI-genereret.",
+    kilde: "Teksten er skrevet ud fra vores samtale med Steffen fra TFDI's bestyrelse.",
+    note: "Billedet er AI-genereret.",
     tekst: [
       "Steffen har 19 års tjeneste i Forsvaret og har været udsendt flere gange. Han blev erklæret behandlingsresistent i Danmark og måtte til udlandet for at få den rette hjælp. I dag sidder han i TFDI's bestyrelse.",
       "Han sammenligner en belastning med rust på en bil. Tørrer man den af i tide, kan bulen rettes, og bilen kan køre videre. Står den i garagen i 19 år, kører den ikke igen.",
@@ -213,7 +219,8 @@ const historier = {
     navn: "Line",
     rolle: "Soldat",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Ikke alle sår er synlige.”",
     ],
@@ -222,7 +229,8 @@ const historier = {
     navn: "Jesper",
     rolle: "Sygeplejerske",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Det step er svært at tage, men så snart man har gjort det, bliver det nemmere.”",
     ],
@@ -231,7 +239,8 @@ const historier = {
     navn: "Lene",
     rolle: "Læge",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Jeg ville ønske, at PTSD var lige så synligt som enhver anden somatisk sygdom.”",
     ],
@@ -240,7 +249,8 @@ const historier = {
     navn: "Jonas",
     rolle: "Soldat",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“At man er lige så stærk som alle andre, man er bare blevet ramt hårdt.”",
     ],
@@ -249,7 +259,8 @@ const historier = {
     navn: "Anders",
     rolle: "Sygeplejerske",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Bliv ved, det hjælper og bliver bedre.”",
     ],
@@ -258,7 +269,8 @@ const historier = {
     navn: "Signe",
     rolle: "Sygeplejerske",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“At man godt kan leve med det og kan få det bedre.”",
     ],
@@ -267,7 +279,8 @@ const historier = {
     navn: "Eva",
     rolle: "Læge",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Vi taler åbent om risikoen, men taler ikke om det, når vi bliver ramt.”",
     ],
@@ -276,7 +289,8 @@ const historier = {
     navn: "Kenneth",
     rolle: "Læge",
     titel: "Et svar fra vores spørgeskema",
-    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale. Navnet er tilføjet, og billedet er AI-genereret.",
+    kilde: "Citatet er et anonymt svar fra vores spørgeskema blandt frontpersonale.",
+    note: "Navnet er tilføjet, og billedet er AI-genereret.",
     tekst: [
       "“Sænk paraderne – ræk ud.”",
     ],
@@ -293,6 +307,7 @@ const popupRolle = document.querySelector("#popup-rolle");
 const popupTitel = document.querySelector("#popup-titel");
 const popupHistorie = document.querySelector("#popup-historie");
 const popupKilde = document.querySelector("#popup-kilde");
+const popupNote = document.querySelector("#popup-note");
 const aabenKnapper = document.querySelectorAll(".historie-aaben");
 
 // Finder et foto af personen fra et af fotokortene på siden
@@ -332,8 +347,11 @@ aabenKnapper.forEach(function (knap) {
     if (historie.kilde) {
       popupKilde.textContent = historie.kilde;
     } else {
-      popupKilde.textContent = 'Beretningen er fra bogen "En hverdag i front" (FOA, Politiforbundet, Fængselsforbundet og 3F, 2025) og er gengivet i kort form. Navnet er ændret, og billedet er AI-genereret.';
+      popupKilde.textContent = 'Beretningen er fra bogen "En hverdag i front" (FOA, Politiforbundet, Fængselsforbundet og 3F, 2025) og er gengivet i kort form.';
     }
+
+    // Lille note om navn og billede
+    popupNote.textContent = historie.note || "Navnet er ændret, og billedet er AI-genereret.";
 
     popup.showModal();
   });

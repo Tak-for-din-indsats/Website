@@ -440,6 +440,12 @@ body:has(.historie-popup[open]) {
   opacity: 0.7;
 }
 
+/* Lille, diskret note om navn og billede */
+.popup-note {
+  font-size: 0.625rem; /* 10 px */
+  opacity: 0.35;
+}
+
 .popup-knap {
   margin-top: 8px;
 }
@@ -482,6 +488,11 @@ body:has(.historie-popup[open]) {
   .popup-tekst {
     padding: 20px 16px 20px;
     gap: 6px;
+  }
+
+  /* Noten skal være mindre end resten af teksten på mobil */
+  .popup-note {
+    font-size: 0.4375rem; /* 7 px */
   }
 
   .popup-luk {
